@@ -461,6 +461,134 @@ body.locked .side,body.locked .tabbar,body.locked .top .tools>:not(#themebtn){di
 .done{text-decoration:line-through;opacity:.6}
 @media (max-width:600px){.w-calendar{grid-row:auto}.widgets{grid-template-columns:minmax(0,1fr)}}
 
+
+/* مت — دستیار مطالعه */
+.mat-av{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--blue);color:#1f2a40;border:1px solid var(--edge);flex:none}
+.mat-av svg{width:27px;height:27px}
+.mat-av.sm{width:32px;height:32px;margin-top:2px}.mat-av.sm svg{width:21px;height:21px}
+.mat-tabs{display:none}
+.mat-grid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:14px;align-items:start}
+.mat-chat{margin:0;padding:0;display:flex;flex-direction:column;height:calc(100dvh - 200px);min-height:460px;overflow:hidden}
+.mat-log{flex:1;overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:14px}
+.mm{display:flex;gap:9px;max-width:94%;align-items:flex-start}
+.mm.usr{align-self:flex-end}.mm.bot{align-self:flex-start}
+.mbody{min-width:0;flex:0 1 auto;display:flex;flex-direction:column;gap:8px}
+.mbub{padding:9px 14px;border-radius:16px;overflow-wrap:break-word;line-height:1.9}
+.mbub p{margin:0 0 6px}.mbub p:last-child{margin:0}
+.mbub ul,.mbub ol{margin:4px 0 6px;padding-inline-start:22px}
+.mbub h4{margin:6px 0 2px}
+.mbub code{background:#8883;border-radius:6px;padding:0 5px;font-size:13px}
+.mm.bot .mbub{background:var(--surface-2);border:1px solid var(--line);border-start-start-radius:4px}
+.mm.usr .mbub{background:var(--blue);color:#1f2a40;border-end-end-radius:4px}
+.typing{display:flex;gap:5px;align-items:center;height:36px}
+.typing i{width:7px;height:7px;border-radius:50%;background:var(--muted);animation:matdot 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes matdot{0%,60%,100%{opacity:.25;transform:none}30%{opacity:1;transform:translateY(-4px)}}
+.mat-compose{display:flex;gap:8px;padding:12px;border-top:1px solid var(--edge);align-items:flex-end}
+.mat-compose textarea{flex:1;max-height:140px;resize:none;line-height:1.7}
+.mat-compose .btn{min-width:46px;padding:8px 12px}
+.mat-side{display:flex;flex-direction:column;gap:14px;min-width:0}
+.mat-side .card{margin:0}
+.mchips{display:flex;flex-wrap:wrap;gap:7px}
+.mchip{padding:5px 13px;border-radius:99px;border:1px solid var(--edge);background:var(--surface);font-size:13px;text-align:start;transition:background .15s}
+.mchip:hover{background:var(--blue);color:#1f2a40}
+.mcard{background:var(--surface);border:1px solid var(--edge);border-radius:14px;padding:12px}
+.mcard details{border-top:1px dashed var(--line);padding:6px 0}
+.mcard summary,.mat-side summary{cursor:pointer;font-weight:700;font-size:14px;display:flex;justify-content:space-between;gap:8px}
+.mcard summary small,.mat-side summary small{color:var(--muted);font-weight:400}
+.mfigs{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.mfigs div{background:var(--surface);border:1px solid var(--edge);border-radius:12px;padding:8px 12px}
+.mfigs small{display:block;color:var(--muted);font-size:12px}.mfigs b{font-size:20px}
+.mtopics{display:flex;flex-direction:column;gap:8px}
+.trow{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--surface);border:1px solid var(--edge);border-radius:12px;padding:9px 12px}
+.tmain{flex:1;min-width:180px}.tmain small{display:block;color:var(--muted);font-size:12.5px}.tmain .bar{margin-top:4px}
+.mtask{display:flex;gap:8px;align-items:flex-start;padding:7px 0;border-bottom:1px dashed var(--line)}
+.mtask:last-child{border-bottom:0}
+.mtask .mt-text{flex:1;min-width:0;line-height:1.7}.mtask small{display:block;color:var(--muted);font-size:12px}
+.mtask.done .mt-text{text-decoration:line-through;opacity:.55}
+.mt-kind{font-size:11.5px;border:1px solid var(--edge);border-radius:99px;padding:0 8px;margin-inline-end:4px;font-weight:600;white-space:nowrap}
+.mtask input[type=checkbox]{margin-top:5px}
+.mk{width:8px;height:8px;border-radius:50%;background:var(--blue);margin-top:10px;flex:none}
+.mk-review{background:var(--warn)}.mk-practice{background:var(--good)}.mk-syllabus{background:var(--muted)}
+.mday{padding:8px 0;border-top:1px solid var(--line)}.mday.now{background:#8881;border-radius:10px;padding-inline:8px}
+.mlate{background:#f5c26422;border-radius:10px;padding:6px 10px;margin-top:8px}
+.mat-dash{margin-bottom:14px;transition:transform .15s}.mat-dash:hover{transform:translateY(-2px)}
+.mat-dash .row{gap:12px;align-items:center}
+.mat-fab{position:fixed;inset-inline-end:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:30;width:52px;height:52px;border-radius:50%;background:var(--blue);color:#1f2a40;display:grid;place-items:center;border:1px solid var(--edge);box-shadow:0 6px 18px #0004;transition:transform .15s}
+.mat-fab:hover{transform:scale(1.06)}.mat-fab svg{width:32px;height:32px}
+@media (min-width:1101px){.mat-fab{bottom:24px}}
+body.locked .mat-fab,body:not([data-route=home]):not([data-route=bank]):not([data-route=exam]):not([data-route=materials]):not([data-route=syllabus]):not([data-route=stats]):not([data-route=categories]):not([data-route=settings]) .mat-fab{display:none}
+@media (max-width:1000px){
+  .mat-grid{grid-template-columns:minmax(0,1fr)}
+  .mat-tabs{display:inline-flex}
+  .mat-grid[data-pane=chat] .mat-side,.mat-grid[data-pane=plan] .mat-chat{display:none}
+  .mat-chat{height:calc(100dvh - 330px);min-height:360px}
+  .mm{max-width:100%}
+}
+@media print{.mat-fab{display:none!important}}
+/* ───── برگه‌های A4 آزمون ───── */
+.a4-wrap{width:100%;min-width:0;direction:rtl}
+#a4{width:210mm;margin:0 auto;--ink:#0e1a25;--bl:#1e85d0;--bd:#d3e3ef;--tint:#edf6fd;--tx:#14679c}
+.pg{width:210mm;height:296.6mm;overflow:hidden;position:relative;display:flex;flex-direction:column;background:#fff;color:var(--ink);padding:9mm 12.7mm 14mm;margin-bottom:6mm;font-size:10.5pt;line-height:1.8;text-align:start;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.a4-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:4mm;border-bottom:.8mm solid var(--bl);margin-bottom:4mm}
+.a4-brand{display:flex;align-items:center;gap:3mm}
+.a4-brand img{width:10.5mm;height:10.5mm;border-radius:2.5mm}
+.a4-brand b{font-size:16pt;font-weight:800}
+.a4-brand span{font-size:9pt;color:#5a6670;border-inline-start:1px solid var(--bd);padding-inline-start:3mm}
+.a4-top em{font-style:normal;font-weight:700;font-size:9pt;color:var(--tx);background:var(--tint);border:1px solid var(--bd);border-radius:2mm;padding:1.5mm 3.5mm}
+.a4-cover{padding:0}
+.a4-hero{height:45mm;flex:none;background:var(--ink);border-bottom:1.6mm solid var(--bl);display:flex;justify-content:space-between;align-items:center;padding:0 12.7mm;color:#fff}
+.a4-logo{display:flex;align-items:center;gap:5mm}
+.a4-logo img{width:24mm;height:24mm;border-radius:5mm}
+.a4-logo b{display:block;font-size:30pt;font-weight:800;line-height:1.3;direction:ltr;text-align:right}
+.a4-logo span,.a4-book{color:#9fd0f5;font-size:10pt}
+.a4-book{border:1px solid #3b4d5e;border-radius:3mm;width:18mm;height:25mm;text-align:center;padding-top:2mm}
+.a4-book b{display:block;color:#fff;font-size:24pt;line-height:1.4}
+.a4-pad{padding:6mm 12.7mm 0;flex:1}
+.a4-cover h2{font-size:22pt;line-height:1.6;margin:0}
+.a4-wish{color:#5a6670;margin:0 0 4mm}
+.a4-cover h3{font-size:12pt;margin:5mm 0 2.5mm}
+.a4-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:2.6mm}
+.a4-stats div{background:var(--tint);border-radius:3mm;padding:3mm 4mm}
+.a4-stats small{display:block;color:var(--tx);font-weight:700;font-size:9pt}
+.a4-stats b{font-size:14pt}
+.a4-fields{display:grid;grid-template-columns:repeat(6,1fr);gap:2.8mm}
+.a4-field{height:14mm;border:1px solid var(--bd);border-radius:2.5mm;padding:1.5mm 4mm;font-size:9pt;color:#5a6670;font-weight:700}
+.a4-cover table{width:100%;border-collapse:collapse;font-size:9.5pt}
+.a4-cover th{background:var(--ink);color:#fff;text-align:start;padding:2mm 3.5mm}
+.a4-cover td{padding:2mm 3.5mm;border-bottom:1px solid var(--bd)}
+.a4-cover td:first-child{color:var(--tx);font-weight:800;width:14mm}
+.a4-cover th:nth-child(n+3),.a4-cover td:nth-child(n+3){width:30mm}
+.a4-cover footer{margin:0 12.7mm 7mm;border-top:1px solid var(--bd);padding-top:3mm;display:flex;justify-content:space-between;align-items:center;font-size:8.5pt;color:#5a6670;line-height:1.7}
+.a4-body{flex:1;min-height:0;display:flex;flex-direction:column}
+.a4-band{flex:none;display:flex;justify-content:space-between;align-items:center;gap:4mm;background:var(--ink);color:#fff;border-radius:2.5mm;padding:2.5mm 4.5mm;margin-bottom:4mm}
+.a4-band b{font-size:12.5pt}
+.a4-band span{font-size:8.5pt;color:#9fd0f5}
+.a4-cols{flex:1;min-height:0;display:flex;gap:9mm}
+.a4-cols>div{flex:1;min-width:0;height:100%;overflow:hidden}
+.a4-cols.two>div+div{border-inline-start:1px solid var(--bd);padding-inline-start:4.5mm;margin-inline-start:-4.5mm}
+.a4-cols .p-q{margin:0;padding-bottom:4mm;display:flow-root}
+.a4-cols .p-q img{max-height:105mm;max-width:100%}
+.a4-num{position:absolute;bottom:4mm;left:12.7mm;right:12.7mm;border-top:.5mm solid var(--tint);text-align:center;font-weight:700;color:#5a6670;font-size:10pt;padding-top:1mm}
+.pg>h2{font-size:17pt;margin:0 0 2mm}
+.a4-hint{display:flex;justify-content:space-between;background:var(--tint);border-radius:2.5mm;padding:2mm 4mm;margin-top:3mm;font-size:8.5pt}
+.a4-omr{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin-top:4mm;align-items:start}
+.a4-omr>div{border:1px solid var(--bd);border-radius:2.5mm;padding:1.5mm}
+.a4-omr p{display:flex;justify-content:space-between;align-items:center;height:6.6mm;margin:0;padding:0 1.5mm;border-radius:1.5mm}
+.a4-omr p:nth-child(10n+6),.a4-omr p:nth-child(10n+7),.a4-omr p:nth-child(10n+8),.a4-omr p:nth-child(10n+9),.a4-omr p:nth-child(10n){background:var(--tint)}
+.a4-omr b{width:8mm;font-size:8.5pt}
+.a4-omr i{font-style:normal;width:4.8mm;height:4.8mm;border:1px solid var(--tx);border-radius:50%;display:grid;place-items:center;font-size:6.5pt;line-height:1;color:#5a6670}
+.a4-omr i.k{background:var(--ink);border-color:var(--ink);color:#fff}
+@media print{
+  body:has(#a4){background:#fff}
+  body:has(#a4) #app,body:has(#a4) main,body:has(#a4) .view{display:block;margin:0;padding:0;max-width:none;min-height:0}
+  body:has(#a4) .mat-fab,body:has(#a4) .top,body:has(#a4) .tabbar{display:none!important}
+  #a4{zoom:1!important;margin:0}
+  .pg{margin:0;break-after:page;break-inside:avoid}
+  .pg:last-child{break-after:auto}
+  @page{size:A4;margin:0}
+}
 </style>
   <script>try { var t = localStorage.getItem('studious-theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
   <link rel="manifest" href="manifest.webmanifest">
@@ -470,7 +598,7 @@ body.locked .side,body.locked .tabbar,body.locked .top .tools>:not(#themebtn){di
 <body>
   <noscript>برای اجرای Studious باید جاوااسکریپت فعال باشد.</noscript>
   <div id="app"></div>
-<script>window.STUDIOUS_SINGLE = true;</script>
+
 <script type="text/plain" id="lib-pdf-worker">(()=>{var Ww={9306(e,t,n){var s=n(4901),a=n(6823),i=TypeError;e.exports=function(o){if(s(o))return o;throw new i(a(o)+" is not a function")}},3506(e,t,n){var s=n(3925),a=String,i=TypeError;e.exports=function(o){if(s(o))return o;throw new i("Can't set "+a(o)+" as a prototype")}},7080(e,t,n){var s=n(4402).has;e.exports=function(a){return s(a),a}},3463(e){var t=TypeError;e.exports=function(n){if(typeof n=="string")return n;throw new t("Argument is not a string")}},4328(e,t,n){var s=n(4995),a=new s.WeakMap,i=s.set,o=s.remove;e.exports=function(r){return i(a,r,1),o(a,r),r}},6557(e,t,n){var s=n(4995).has;e.exports=function(a){return s(a),a}},6469(e,t,n){var s=n(8227),a=n(2360),i=n(4913).f,o=s("unscopables"),r=Array.prototype;r[o]===void 0&&i(r,o,{configurable:!0,value:a(null)}),e.exports=function(l){r[o][l]=!0}},679(e,t,n){var s=n(1625),a=TypeError;e.exports=function(i,o){if(s(o,i))return i;throw new a("Incorrect invocation")}},3972(e,t,n){var s=n(34),a=String,i=TypeError;e.exports=function(o){if(o===void 0||s(o))return o;throw new i(a(o)+" is not an object or undefined")}},8551(e,t,n){var s=n(34),a=String,i=TypeError;e.exports=function(o){if(s(o))return o;throw new i(a(o)+" is not an object")}},4154(e,t,n){var s=n(6955),a=TypeError;e.exports=function(i){if(s(i)==="Uint8Array")return i;throw new a("Argument is not an Uint8Array")}},7811(e){e.exports=typeof ArrayBuffer<"u"&&typeof DataView<"u"},7394(e,t,n){var s=n(4576),a=n(6706),i=n(2195),o=s.ArrayBuffer,r=s.TypeError;e.exports=o&&a(o.prototype,"byteLength","get")||function(l){if(i(l)!=="ArrayBuffer")throw new r("ArrayBuffer expected");return l.byteLength}},3238(e,t,n){var s=n(4576),a=n(7811),i=n(7394),o=s.DataView;e.exports=function(r){if(!a||i(r)!==0)return!1;try{return new o(r),!1}catch{return!0}}},5169(e,t,n){var s=n(3238),a=TypeError;e.exports=function(i){if(s(i))throw new a("ArrayBuffer is detached");return i}},4644(e,t,n){var s,a,i,o=n(7811),r=n(3724),l=n(4576),f=n(4901),c=n(34),h=n(9297),u=n(6955),m=n(6823),p=n(6699),d=n(6840),g=n(2106),b=n(1625),w=n(2787),j=n(2967),q=n(8227),y=n(3392),v=n(1181),x=v.enforce,S=v.get,I=l.Int8Array,A=I&&I.prototype,R=l.Uint8ClampedArray,U=R&&R.prototype,D=I&&w(I),W=A&&w(A),H=Object.prototype,N=l.TypeError,L=q("toStringTag"),C=y("TYPED_ARRAY_TAG"),B="TypedArrayConstructor",K=o&&!!j&&u(l.opera)!=="Opera",Q=!1,P={Int8Array:1,Uint8Array:1,Uint8ClampedArray:1,Int16Array:2,Uint16Array:2,Int32Array:4,Uint32Array:4,Float32Array:4,Float64Array:8},z={BigInt64Array:8,BigUint64Array:8},it=function(E){var mt=w(E);if(c(mt)){var et=S(mt);return et&&h(et,B)?et[B]:it(mt)}},ft=function(E){if(!c(E))return!1;var mt=u(E);return h(P,mt)||h(z,mt)};for(s in P)(i=(a=l[s])&&a.prototype)?x(i)[B]=a:K=!1;for(s in z)(i=(a=l[s])&&a.prototype)&&(x(i)[B]=a);if((!K||!f(D)||D===Function.prototype)&&(D=function(){throw new N("Incorrect invocation")},K))for(s in P)l[s]&&j(l[s],D);if((!K||!W||W===H)&&(W=D.prototype,K))for(s in P)l[s]&&j(l[s].prototype,W);if(K&&w(U)!==W&&j(U,W),r&&!h(W,L)){Q=!0,g(W,L,{configurable:!0,get:function(){return c(this)?this[C]:void 0}});for(s in P)l[s]&&p(l[s].prototype,C,s)}e.exports={NATIVE_ARRAY_BUFFER_VIEWS:K,TYPED_ARRAY_TAG:Q&&C,aTypedArray:function(E){if(ft(E))return E;throw new N("Target is not a typed array")},aTypedArrayConstructor:function(E){if(f(E)&&(!j||b(D,E)))return E;throw new N(m(E)+" is not a typed array constructor")},exportTypedArrayMethod:function(E,mt,et,gt){if(r){if(et)for(var vt in P){var $=l[vt];if($&&h($.prototype,E))try{delete $.prototype[E]}catch{try{$.prototype[E]=mt}catch{}}}W[E]&&!et||d(W,E,et?mt:K&&A[E]||mt,gt)}},exportTypedArrayStaticMethod:function(E,mt,et){var gt,vt;if(r){if(j){if(et){for(gt in P)if((vt=l[gt])&&h(vt,E))try{delete vt[E]}catch{}}if(D[E]&&!et)return;try{return d(D,E,et?mt:K&&D[E]||mt)}catch{}}for(gt in P)!(vt=l[gt])||vt[E]&&!et||d(vt,E,mt)}},getTypedArrayConstructor:it,isView:function(mt){if(!c(mt))return!1;var et=u(mt);return et==="DataView"||h(P,et)||h(z,et)},isTypedArray:ft,TypedArray:D,TypedArrayPrototype:W}},5370(e,t,n){var s=n(6198);e.exports=function(a,i,o){for(var r=0,l=arguments.length>2?o:s(i),f=new a(l);l>r;)f[r]=i[r++];return f}},9617(e,t,n){var s=n(5397),a=n(5610),i=n(6198),o=function(r){return function(l,f,c){var h=s(l),u=i(h);if(u===0)return!r&&-1;var m,p=a(c,u);if(r&&f!=f){for(;u>p;)if((m=h[p++])!=m)return!0}else for(;u>p;p++)if((r||p in h)&&h[p]===f)return r||p||0;return!r&&-1}};e.exports={includes:o(!0),indexOf:o(!1)}},4527(e,t,n){var s=n(3724),a=n(4376),i=TypeError,o=Object.getOwnPropertyDescriptor,r=s&&!(function(){if(this!==void 0)return!0;try{Object.defineProperty([],"length",{writable:!1}).length=1}catch(l){return l instanceof TypeError}})();e.exports=r?function(l,f){if(a(l)&&!o(l,"length").writable)throw new i("Cannot set read only .length");return l.length=f}:function(l,f){return l.length=f}},7680(e,t,n){var s=n(9504);e.exports=s([].slice)},2804(e){var t="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",n=t+"+/",s=t+"-_",a=function(i){for(var o={},r=0;r<64;r++)o[i.charAt(r)]=r;return o};e.exports={i2c:n,c2i:a(n),i2cUrl:s,c2iUrl:a(s)}},6319(e,t,n){var s=n(8551),a=n(9539);e.exports=function(i,o,r,l){try{return l?o(s(r)[0],r[1]):o(r)}catch(f){a(i,"throw",f)}}},2195(e,t,n){var s=n(9504),a=s({}.toString),i=s("".slice);e.exports=function(o){return i(a(o),8,-1)}},6955(e,t,n){var s=n(2140),a=n(4901),i=n(2195),o=n(8227)("toStringTag"),r=Object,l=i((function(){return arguments})())==="Arguments";e.exports=s?i:function(f){var c,h,u;return f===void 0?"Undefined":f===null?"Null":typeof(h=(function(m,p){try{return m[p]}catch{}})(c=r(f),o))=="string"?h:l?i(c):(u=i(c))==="Object"&&a(c.callee)?"Arguments":u}},7740(e,t,n){var s=n(9297),a=n(5031),i=n(7347),o=n(4913);e.exports=function(r,l,f){for(var c=a(l),h=o.f,u=i.f,m=0;m<c.length;m++){var p=c[m];s(r,p)||f&&s(f,p)||h(r,p,u(l,p))}}},2211(e,t,n){var s=n(9039);e.exports=!s(function(){function a(){}return a.prototype.constructor=null,Object.getPrototypeOf(new a)!==a.prototype})},2529(e){e.exports=function(t,n){return{value:t,done:n}}},6699(e,t,n){var s=n(3724),a=n(4913),i=n(6980);e.exports=s?function(o,r,l){return a.f(o,r,i(1,l))}:function(o,r,l){return o[r]=l,o}},6980(e){e.exports=function(t,n){return{enumerable:!(1&t),configurable:!(2&t),writable:!(4&t),value:n}}},4659(e,t,n){var s=n(3724),a=n(4913),i=n(6980);e.exports=function(o,r,l){s?a.f(o,r,i(0,l)):o[r]=l}},2106(e,t,n){var s=n(283),a=n(4913);e.exports=function(i,o,r){return r.get&&s(r.get,o,{getter:!0}),r.set&&s(r.set,o,{setter:!0}),a.f(i,o,r)}},6840(e,t,n){var s=n(4901),a=n(4913),i=n(283),o=n(9433);e.exports=function(r,l,f,c){c||(c={});var h=c.enumerable,u=c.name!==void 0?c.name:l;if(s(f)&&i(f,u,c),c.global)h?r[l]=f:o(l,f);else{try{c.unsafe?r[l]&&(h=!0):delete r[l]}catch{}h?r[l]=f:a.f(r,l,{value:f,enumerable:!1,configurable:!c.nonConfigurable,writable:!c.nonWritable})}return r}},6279(e,t,n){var s=n(6840);e.exports=function(a,i,o){for(var r in i)s(a,r,i[r],o);return a}},9433(e,t,n){var s=n(4576),a=Object.defineProperty;e.exports=function(i,o){try{a(s,i,{value:o,configurable:!0,writable:!0})}catch{s[i]=o}return o}},3724(e,t,n){var s=n(9039);e.exports=!s(function(){return Object.defineProperty({},1,{get:function(){return 7}})[1]!==7})},4055(e,t,n){var s=n(4576),a=n(34),i=s.document,o=a(i)&&a(i.createElement);e.exports=function(r){return o?i.createElement(r):{}}},6837(e){var t=TypeError;e.exports=function(n){if(n>9007199254740991)throw new t("Maximum allowed index exceeded");return n}},8727(e){e.exports=["constructor","hasOwnProperty","isPrototypeOf","propertyIsEnumerable","toLocaleString","toString","valueOf"]},2839(e,t,n){var s=n(4576).navigator,a=s&&s.userAgent;e.exports=a?String(a):""},9519(e,t,n){var s,a,i=n(4576),o=n(2839),r=i.process,l=i.Deno,f=r&&r.versions||l&&l.version,c=f&&f.v8;c&&(a=(s=c.split("."))[0]>0&&s[0]<4?1:+(s[0]+s[1])),!a&&o&&(!(s=o.match(/Edge\/(\d+)/))||s[1]>=74)&&(s=o.match(/Chrome\/(\d+)/))&&(a=+s[1]),e.exports=a},6518(e,t,n){var s=n(4576),a=n(7347).f,i=n(6699),o=n(6840),r=n(9433),l=n(7740),f=n(2796);e.exports=function(c,h){var u,m,p,d,g,b=c.target,w=c.global,j=c.stat;if(u=w?s:j?s[b]||r(b,{}):s[b]&&s[b].prototype)for(m in h){if(d=h[m],p=c.dontCallGetSet?(g=a(u,m))&&g.value:u[m],!f(w?m:b+(j?".":"#")+m,c.forced)&&p!==void 0){if(typeof d==typeof p)continue;l(d,p)}(c.sham||p&&p.sham)&&i(d,"sham",!0),o(u,m,d,c)}}},9039(e){e.exports=function(t){try{return!!t()}catch{return!0}}},8745(e,t,n){var s=n(616),a=Function.prototype,i=a.apply,o=a.call;e.exports=typeof Reflect=="object"&&Reflect.apply||(s?o.bind(i):function(){return o.apply(i,arguments)})},6080(e,t,n){var s=n(7476),a=n(9306),i=n(616),o=s(s.bind);e.exports=function(r,l){return a(r),l===void 0?r:i?o(r,l):function(){return r.apply(l,arguments)}}},616(e,t,n){var s=n(9039);e.exports=!s(function(){var a=function(){}.bind();return typeof a!="function"||a.hasOwnProperty("prototype")})},9565(e,t,n){var s=n(616),a=Function.prototype.call;e.exports=s?a.bind(a):function(){return a.apply(a,arguments)}},350(e,t,n){var s=n(3724),a=n(9297),i=Function.prototype,o=s&&Object.getOwnPropertyDescriptor,r=a(i,"name"),l=r&&function(){}.name==="something",f=r&&(!s||s&&o(i,"name").configurable);e.exports={EXISTS:r,PROPER:l,CONFIGURABLE:f}},6706(e,t,n){var s=n(9504),a=n(9306);e.exports=function(i,o,r){try{return s(a(Object.getOwnPropertyDescriptor(i,o)[r]))}catch{}}},7476(e,t,n){var s=n(2195),a=n(9504);e.exports=function(i){if(s(i)==="Function")return a(i)}},9504(e,t,n){var s=n(616),a=Function.prototype,i=a.call,o=s&&a.bind.bind(i,i);e.exports=s?o:function(r){return function(){return i.apply(r,arguments)}}},944(e){var t=TypeError;e.exports=function(n){var s=n&&n.alphabet;if(s===void 0||s==="base64"||s==="base64url")return s||"base64";throw new t("Incorrect `alphabet` option")}},7751(e,t,n){var s=n(4576),a=n(4901);e.exports=function(i,o){return arguments.length<2?(r=s[i],a(r)?r:void 0):s[i]&&s[i][o];var r}},1767(e){e.exports=function(t){return{iterator:t,next:t.next,done:!1}}},8646(e,t,n){var s=n(9565),a=n(8551),i=n(1767),o=n(851);e.exports=function(r,l){l&&typeof r=="string"||a(r);var f=o(r);return i(a(f!==void 0?s(f,r):r))}},851(e,t,n){var s=n(6955),a=n(5966),i=n(4117),o=n(6269),r=n(8227)("iterator");e.exports=function(l){if(!i(l))return a(l,r)||a(l,"@@iterator")||o[s(l)]}},81(e,t,n){var s=n(9565),a=n(9306),i=n(8551),o=n(6823),r=n(851),l=TypeError;e.exports=function(f,c){var h=arguments.length<2?r(f):c;if(a(h))return i(s(h,f));throw new l(o(f)+" is not iterable")}},5966(e,t,n){var s=n(9306),a=n(4117);e.exports=function(i,o){var r=i[o];return a(r)?void 0:s(r)}},3789(e,t,n){var s=n(9306),a=n(8551),i=n(9565),o=n(1291),r=n(1767),l="Invalid size",f=RangeError,c=TypeError,h=Math.max,u=function(m,p){this.set=m,this.size=h(p,0),this.has=s(m.has),this.keys=s(m.keys)};u.prototype={getIterator:function(){return r(a(i(this.keys,this.set)))},includes:function(m){return i(this.has,this.set,m)}},e.exports=function(m){a(m);var p=+m.size;if(p!=p)throw new c(l);var d=o(p);if(d<0)throw new f(l);return new u(m,d)}},4576(e){var t=function(n){return n&&n.Math===Math&&n};e.exports=t(typeof globalThis=="object"&&globalThis)||t(typeof window=="object"&&window)||t(typeof self=="object"&&self)||t(typeof global=="object"&&global)||t(typeof this=="object"&&this)||(function(){return this})()||Function("return this")()},9297(e,t,n){var s=n(9504),a=n(8981),i=s({}.hasOwnProperty);e.exports=Object.hasOwn||function(r,l){return i(a(r),l)}},421(e){e.exports={}},397(e,t,n){var s=n(7751);e.exports=s("document","documentElement")},5917(e,t,n){var s=n(3724),a=n(9039),i=n(4055);e.exports=!s&&!a(function(){return Object.defineProperty(i("div"),"a",{get:function(){return 7}}).a!==7})},7055(e,t,n){var s=n(9504),a=n(9039),i=n(2195),o=Object,r=s("".split);e.exports=a(function(){return!o("z").propertyIsEnumerable(0)})?function(l){return i(l)==="String"?r(l,""):o(l)}:o},3706(e,t,n){var s=n(9504),a=n(4901),i=n(7629),o=s(Function.toString);a(i.inspectSource)||(i.inspectSource=function(r){return o(r)}),e.exports=i.inspectSource},1181(e,t,n){var s,a,i,o=n(8622),r=n(4576),l=n(34),f=n(6699),c=n(9297),h=n(7629),u=n(6119),m=n(421),p="Object already initialized",d=r.TypeError,g=r.WeakMap;if(o||h.state){var b=h.state||(h.state=new g);b.get=b.get,b.has=b.has,b.set=b.set,s=function(j,q){if(b.has(j))throw new d(p);return q.facade=j,b.set(j,q),q},a=function(j){return b.get(j)||{}},i=function(j){return b.has(j)}}else{var w=u("state");m[w]=!0,s=function(j,q){if(c(j,w))throw new d(p);return q.facade=j,f(j,w,q),q},a=function(j){return c(j,w)?j[w]:{}},i=function(j){return c(j,w)}}e.exports={set:s,get:a,has:i,enforce:function(j){return i(j)?a(j):s(j,{})},getterFor:function(j){return function(q){var y;if(!l(q)||(y=a(q)).type!==j)throw new d("Incompatible receiver, "+j+" required");return y}}}},4209(e,t,n){var s=n(8227),a=n(6269),i=s("iterator"),o=Array.prototype;e.exports=function(r){return r!==void 0&&(a.Array===r||o[i]===r)}},4376(e,t,n){var s=n(2195);e.exports=Array.isArray||function(i){return s(i)==="Array"}},1108(e,t,n){var s=n(6955);e.exports=function(a){var i=s(a);return i==="BigInt64Array"||i==="BigUint64Array"}},4901(e){var t=typeof document=="object"&&document.all;e.exports=t===void 0&&t!==void 0?function(n){return typeof n=="function"||n===t}:function(n){return typeof n=="function"}},2796(e,t,n){var s=n(9039),a=n(4901),i=/#|\.prototype\./,o=function(h,u){var m=l[r(h)];return m===c||m!==f&&(a(u)?s(u):!!u)},r=o.normalize=function(h){return String(h).replace(i,".").toLowerCase()},l=o.data={},f=o.NATIVE="N",c=o.POLYFILL="P";e.exports=o},4117(e){e.exports=function(t){return t==null}},34(e,t,n){var s=n(4901);e.exports=function(a){return typeof a=="object"?a!==null:s(a)}},3925(e,t,n){var s=n(34);e.exports=function(a){return s(a)||a===null}},6395(e){e.exports=!1},5810(e,t,n){var s=n(34),a=n(1181).get;e.exports=function(o){if(!s(o))return!1;var r=a(o);return!!r&&r.type==="RawJSON"}},757(e,t,n){var s=n(7751),a=n(4901),i=n(1625),o=n(7040),r=Object;e.exports=o?function(l){return typeof l=="symbol"}:function(l){var f=s("Symbol");return a(f)&&i(f.prototype,r(l))}},507(e,t,n){var s=n(9565);e.exports=function(a,i,o){for(var r,l,f=o?a:a.iterator,c=a.next;!(r=s(c,f)).done;)if((l=i(r.value))!==void 0)return l}},2652(e,t,n){var s=n(6080),a=n(9565),i=n(8551),o=n(6823),r=n(4209),l=n(6198),f=n(1625),c=n(81),h=n(851),u=n(9539),m=TypeError,p=function(g,b){this.stopped=g,this.result=b},d=p.prototype;e.exports=function(g,b,w){var j,q,y,v,x,S,I,A=w&&w.that,R=!(!w||!w.AS_ENTRIES),U=!(!w||!w.IS_RECORD),D=!(!w||!w.IS_ITERATOR),W=!(!w||!w.INTERRUPTED),H=s(b,A),N=function(B){var K=j;return j=void 0,K&&u(K,"normal"),new p(!0,B)},L=function(B){return R?(i(B),W?H(B[0],B[1],N):H(B[0],B[1])):W?H(B,N):H(B)};if(U)j=g.iterator;else if(D)j=g;else{if(!(q=h(g)))throw new m(o(g)+" is not iterable");if(r(q)){for(y=0,v=l(g);v>y;y++)if((x=L(g[y]))&&f(d,x))return x;return new p(!1)}j=c(g,q)}for(S=U?g.next:j.next;!(I=a(S,j)).done;){var C=I.value;try{x=L(C)}catch(B){if(!j)throw B;u(j,"throw",B)}if(typeof x=="object"&&x&&f(d,x))return x}return new p(!1)}},1385(e,t,n){var s=n(9539);e.exports=function(a,i,o){for(var r=a.length-1;r>=0;r--)if(a[r]!==void 0)try{o=s(a[r].iterator,i,o)}catch(l){i="throw",o=l}if(i==="throw")throw o;return o}},9539(e,t,n){var s=n(9565),a=n(8551),i=n(5966);e.exports=function(o,r,l){var f,c;a(o);try{if(!(f=i(o,"return"))){if(r==="throw")throw l;return l}f=s(f,o)}catch(h){c=!0,f=h}if(r==="throw")throw l;if(c)throw f;return a(f),l}},9462(e,t,n){var s=n(9565),a=n(2360),i=n(6699),o=n(6279),r=n(8227),l=n(1181),f=n(5966),c=n(7657).IteratorPrototype,h=n(2529),u=n(9539),m=n(1385),p=r("toStringTag"),d="IteratorHelper",g="WrapForValidIterator",b="normal",w="throw",j=l.set,q=function(x){var S=l.getterFor(x?g:d);return o(a(c),{next:function(){var A=S(this);if(x)return A.nextHandler();if(A.done)return h(void 0,!0);try{var R=A.nextHandler();return A.returnHandlerResult?R:h(R,A.done)}catch(U){throw A.done=!0,U}},return:function(){var I=S(this),A=I.iterator,R=I.done;if(I.done=!0,x){var U=f(A,"return");return U?s(U,A):h(void 0,!0)}if(R)return h(void 0,!0);if(I.inner)try{u(I.inner.iterator,b)}catch(D){return u(A,w,D)}if(I.openIters)try{m(I.openIters,b)}catch(D){if(A)return u(A,w,D);throw D}return A&&u(A,b),h(void 0,!0)}})},y=q(!0),v=q(!1);i(v,p,"Iterator Helper"),e.exports=function(x,S,I){var A=function(U,D){D?(D.iterator=U.iterator,D.next=U.next):D=U,D.type=S?g:d,D.returnHandlerResult=!!I,D.nextHandler=x,D.counter=0,D.done=!1,j(this,D)};return A.prototype=S?y:v,A}},684(e){e.exports=function(t,n){var s=typeof Iterator=="function"&&Iterator.prototype[t];if(s)try{s.call({next:null},n).next()}catch{return!0}}},4549(e,t,n){var s=n(4576);e.exports=function(a,i){var o=s.Iterator,r=o&&o.prototype,l=r&&r[a],f=!1;if(l)try{l.call({next:function(){return{done:!0}},return:function(){f=!0}},-1)}catch(c){c instanceof i||(f=!1)}if(!f)return l}},7657(e,t,n){var s,a,i,o=n(9039),r=n(4901),l=n(34),f=n(2360),c=n(2787),h=n(6840),u=n(8227),m=n(6395),p=u("iterator"),d=!1;[].keys&&("next"in(i=[].keys())?(a=c(c(i)))!==Object.prototype&&(s=a):d=!0),!l(s)||o(function(){var g={};return s[p].call(g)!==g})?s={}:m&&(s=f(s)),r(s[p])||h(s,p,function(){return this}),e.exports={IteratorPrototype:s,BUGGY_SAFARI_ITERATORS:d}},6269(e){e.exports={}},6198(e,t,n){var s=n(8014);e.exports=function(a){return s(a.length)}},283(e,t,n){var s=n(9504),a=n(9039),i=n(4901),o=n(9297),r=n(3724),l=n(350).CONFIGURABLE,f=n(3706),c=n(1181),h=c.enforce,u=c.get,m=String,p=Object.defineProperty,d=s("".slice),g=s("".replace),b=s([].join),w=r&&!a(function(){return p(function(){},"length",{value:8}).length!==8}),j=String(String).split("String"),q=e.exports=function(y,v,x){d(m(v),0,7)==="Symbol("&&(v="["+g(m(v),/^Symbol\(([^)]*)\).*$/,"$1")+"]"),x&&x.getter&&(v="get "+v),x&&x.setter&&(v="set "+v),(!o(y,"name")||l&&y.name!==v)&&(r?p(y,"name",{value:v,configurable:!0}):y.name=v),w&&x&&o(x,"arity")&&y.length!==x.arity&&p(y,"length",{value:x.arity});try{x&&o(x,"constructor")&&x.constructor?r&&p(y,"prototype",{writable:!1}):y.prototype&&(y.prototype=void 0)}catch{}var S=h(y);return o(S,"source")||(S.source=b(j,typeof v=="string"?v:"")),y};Function.prototype.toString=q(function(){return i(this)&&u(this).source||f(this)},"toString")},2248(e,t,n){var s=n(9504),a=Map.prototype;e.exports={Map,set:s(a.set),get:s(a.get),has:s(a.has),remove:s(a.delete),proto:a}},741(e){var t=Math.ceil,n=Math.floor;e.exports=Math.trunc||function(a){var i=+a;return(i>0?n:t)(i)}},7819(e,t,n){var s=n(9039);e.exports=!s(function(){var a="9007199254740993",i=JSON.rawJSON(a);return!JSON.isRawJSON(i)||JSON.stringify(i)!==a})},6043(e,t,n){var s=n(9306),a=TypeError,i=function(o){var r,l;this.promise=new o(function(f,c){if(r!==void 0||l!==void 0)throw new a("Bad Promise constructor");r=f,l=c}),this.resolve=s(r),this.reject=s(l)};e.exports.f=function(o){return new i(o)}},2360(e,t,n){var s,a=n(8551),i=n(6801),o=n(8727),r=n(421),l=n(397),f=n(4055),c=n(6119),h="prototype",u="script",m=c("IE_PROTO"),p=function(){},d=function(w){return"<"+u+">"+w+"</"+u+">"},g=function(w){w.write(d("")),w.close();var j=w.parentWindow.Object;return w=null,j},b=function(){try{s=new ActiveXObject("htmlfile")}catch{}b=typeof document<"u"?document.domain&&s?g(s):(function(){var j,q=f("iframe"),y="java"+u+":";return q.style.display="none",l.appendChild(q),q.src=String(y),(j=q.contentWindow.document).open(),j.write(d("document.F=Object")),j.close(),j.F})():g(s);for(var w=o.length;w--;)delete b[h][o[w]];return b()};r[m]=!0,e.exports=Object.create||function(j,q){var y;return j!==null?(p[h]=a(j),y=new p,p[h]=null,y[m]=j):y=b(),q===void 0?y:i.f(y,q)}},6801(e,t,n){var s=n(3724),a=n(8686),i=n(4913),o=n(8551),r=n(5397),l=n(1072);t.f=s&&!a?Object.defineProperties:function(c,h){o(c);for(var u,m=r(h),p=l(h),d=p.length,g=0;d>g;)i.f(c,u=p[g++],m[u]);return c}},4913(e,t,n){var s=n(3724),a=n(5917),i=n(8686),o=n(8551),r=n(6969),l=TypeError,f=Object.defineProperty,c=Object.getOwnPropertyDescriptor,h="enumerable",u="configurable",m="writable";t.f=s?i?function(d,g,b){if(o(d),g=r(g),o(b),typeof d=="function"&&g==="prototype"&&"value"in b&&m in b&&!b[m]){var w=c(d,g);w&&w[m]&&(d[g]=b.value,b={configurable:u in b?b[u]:w[u],enumerable:h in b?b[h]:w[h],writable:!1})}return f(d,g,b)}:f:function(d,g,b){if(o(d),g=r(g),o(b),a)try{return f(d,g,b)}catch{}if("get"in b||"set"in b)throw new l("Accessors not supported");return"value"in b&&(d[g]=b.value),d}},7347(e,t,n){var s=n(3724),a=n(9565),i=n(8773),o=n(6980),r=n(5397),l=n(6969),f=n(9297),c=n(5917),h=Object.getOwnPropertyDescriptor;t.f=s?h:function(m,p){if(m=r(m),p=l(p),c)try{return h(m,p)}catch{}if(f(m,p))return o(!a(i.f,m,p),m[p])}},8480(e,t,n){var s=n(1828),a=n(8727).concat("length","prototype");t.f=Object.getOwnPropertyNames||function(o){return s(o,a)}},3717(e,t){t.f=Object.getOwnPropertySymbols},2787(e,t,n){var s=n(9297),a=n(4901),i=n(8981),o=n(6119),r=n(2211),l=o("IE_PROTO"),f=Object,c=f.prototype;e.exports=r?f.getPrototypeOf:function(h){var u=i(h);if(s(u,l))return u[l];var m=u.constructor;return a(m)&&u instanceof m?m.prototype:u instanceof f?c:null}},1625(e,t,n){var s=n(9504);e.exports=s({}.isPrototypeOf)},1828(e,t,n){var s=n(9504),a=n(9297),i=n(5397),o=n(9617).indexOf,r=n(421),l=s([].push);e.exports=function(f,c){var h,u=i(f),m=0,p=[];for(h in u)!a(r,h)&&a(u,h)&&l(p,h);for(;c.length>m;)a(u,h=c[m++])&&(~o(p,h)||l(p,h));return p}},1072(e,t,n){var s=n(1828),a=n(8727);e.exports=Object.keys||function(o){return s(o,a)}},8773(e,t){var n={}.propertyIsEnumerable,s=Object.getOwnPropertyDescriptor,a=s&&!n.call({1:2},1);t.f=a?function(o){var r=s(this,o);return!!r&&r.enumerable}:n},2967(e,t,n){var s=n(6706),a=n(34),i=n(7750),o=n(3506);e.exports=Object.setPrototypeOf||("__proto__"in{}?(function(){var r,l=!1,f={};try{(r=s(Object.prototype,"__proto__","set"))(f,[]),l=f instanceof Array}catch{}return function(h,u){return i(h),o(u),a(h)&&(l?r(h,u):h.__proto__=u),h}})():void 0)},4270(e,t,n){var s=n(9565),a=n(4901),i=n(34),o=TypeError;e.exports=function(r,l){var f,c;if(l==="string"&&a(f=r.toString)&&!i(c=s(f,r))||a(f=r.valueOf)&&!i(c=s(f,r))||l!=="string"&&a(f=r.toString)&&!i(c=s(f,r)))return c;throw new o("Can't convert object to primitive value")}},5031(e,t,n){var s=n(7751),a=n(9504),i=n(8480),o=n(3717),r=n(8551),l=a([].concat);e.exports=s("Reflect","ownKeys")||function(c){var h=i.f(r(c)),u=o.f;return u?l(h,u(c)):h}},8235(e,t,n){var s=n(9504),a=n(9297),i=SyntaxError,o=parseInt,r=String.fromCharCode,l=s("".charAt),f=s("".slice),c=s(/./.exec),h={'\\"':'"',"\\\\":"\\","\\/":"/","\\b":"\b","\\f":"\f","\\n":`
 `,"\\r":"\r","\\t":"	"},u=/^[\da-f]{4}$/i,m=/^[\u0000-\u001F]$/;e.exports=function(p,d){for(var g=!0,b="";d<p.length;){var w=l(p,d);if(w==="\\"){var j=f(p,d,d+2);if(a(h,j))b+=h[j],d+=2;else{if(j!=="\\u")throw new i('Unknown escape sequence: "'+j+'"');var q=f(p,d+=2,d+4);if(!c(u,q))throw new i("Bad Unicode escape at: "+d);b+=r(o(q,16)),d+=4}}else{if(w==='"'){g=!1,d++;break}if(c(m,w))throw new i("Bad control character in string literal at: "+d);b+=w,d++}}if(g)throw new i("Unterminated string at: "+d);return{value:b,end:d}}},1103(e){e.exports=function(t){try{return{error:!1,value:t()}}catch(n){return{error:!0,value:n}}}},7750(e,t,n){var s=n(4117),a=TypeError;e.exports=function(i){if(s(i))throw new a("Can't call method on "+i);return i}},9286(e,t,n){var s=n(4402),a=n(8469),i=s.Set,o=s.add;e.exports=function(r){var l=new i;return a(r,function(f){o(l,f)}),l}},3440(e,t,n){var s=n(7080),a=n(4402),i=n(9286),o=n(5170),r=n(3789),l=n(8469),f=n(507),c=a.has,h=a.remove;e.exports=function(m){var p=s(this),d=r(m),g=i(p);return o(g)<=d.size?l(g,function(b){d.includes(b)&&h(g,b)}):f(d.getIterator(),function(b){c(g,b)&&h(g,b)}),g}},4402(e,t,n){var s=n(9504),a=Set.prototype;e.exports={Set,add:s(a.add),has:s(a.has),remove:s(a.delete),proto:a}},8750(e,t,n){var s=n(7080),a=n(4402),i=n(5170),o=n(3789),r=n(8469),l=n(507),f=a.Set,c=a.add,h=a.has;e.exports=function(m){var p=s(this),d=o(m),g=new f;return i(p)>d.size?l(d.getIterator(),function(b){h(p,b)&&c(g,b)}):r(p,function(b){d.includes(b)&&c(g,b)}),g}},4449(e,t,n){var s=n(7080),a=n(4402).has,i=n(5170),o=n(3789),r=n(8469),l=n(507),f=n(9539);e.exports=function(h){var u=s(this),m=o(h);if(i(u)<=m.size)return r(u,function(d){if(m.includes(d))return!1},!0)!==!1;var p=m.getIterator();return l(p,function(d){if(a(u,d))return f(p.iterator,"normal",!1)})!==!1}},3838(e,t,n){var s=n(7080),a=n(5170),i=n(8469),o=n(3789);e.exports=function(l){var f=s(this),c=o(l);return!(a(f)>c.size)&&i(f,function(h){if(!c.includes(h))return!1},!0)!==!1}},8527(e,t,n){var s=n(7080),a=n(4402).has,i=n(5170),o=n(3789),r=n(507),l=n(9539);e.exports=function(c){var h=s(this),u=o(c);if(i(h)<u.size)return!1;var m=u.getIterator();return r(m,function(p){if(!a(h,p))return l(m.iterator,"normal",!1)})!==!1}},8469(e,t,n){var s=n(9504),a=n(507),i=n(4402),o=i.Set,r=i.proto,l=s(r.forEach),f=s(r.keys),c=f(new o).next;e.exports=function(h,u,m){return m?a({iterator:f(h),next:c},u):l(h,u)}},4916(e,t,n){var s=n(7751),a=function(o){return{size:o,has:function(){return!1},keys:function(){return{next:function(){return{done:!0}}}}}},i=function(o){return{size:o,has:function(){return!0},keys:function(){throw new Error("e")}}};e.exports=function(o,r){var l=s("Set");try{new l()[o](a(0));try{return new l()[o](a(-1)),!1}catch{if(!r)return!0;try{return new l()[o](i(-1/0)),!1}catch{return r(new l([1,2])[o](i(1/0)))}}}catch{return!1}}},9835(e){e.exports=function(t){try{var n=new Set,s={size:0,has:function(){return!0},keys:function(){return Object.defineProperty({},"next",{get:function(){return n.clear(),n.add(4),function(){return{done:!0}}}})}},a=n[t](s);return a.size===1&&a.values().next().value===4}catch{return!1}}},5170(e,t,n){var s=n(6706),a=n(4402);e.exports=s(a.proto,"size","get")||function(i){return i.size}},3650(e,t,n){var s=n(7080),a=n(4402),i=n(9286),o=n(3789),r=n(507),l=a.add,f=a.has,c=a.remove;e.exports=function(u){var m=s(this),p=o(u).getIterator(),d=i(m);return r(p,function(g){f(m,g)?c(d,g):l(d,g)}),d}},4204(e,t,n){var s=n(7080),a=n(4402).add,i=n(9286),o=n(3789),r=n(507);e.exports=function(f){var c=s(this),h=o(f).getIterator(),u=i(c);return r(h,function(m){a(u,m)}),u}},6119(e,t,n){var s=n(5745),a=n(3392),i=s("keys");e.exports=function(o){return i[o]||(i[o]=a(o))}},7629(e,t,n){var s=n(6395),a=n(4576),i=n(9433),o="__core-js_shared__",r=e.exports=a[o]||i(o,{});(r.versions||(r.versions=[])).push({version:"3.49.0",mode:s?"pure":"global",copyright:"\xA9 2013\u20132025 Denis Pushkarev (zloirock.ru), 2025\u20132026 CoreJS Company (core-js.io). All rights reserved.",license:"https://github.com/zloirock/core-js/blob/v3.49.0/LICENSE",source:"https://github.com/zloirock/core-js"})},5745(e,t,n){var s=n(7629);e.exports=function(a,i){return s[a]||(s[a]=i||{})}},4495(e,t,n){var s=n(9519),a=n(9039),i=n(4576).String;e.exports=!!Object.getOwnPropertySymbols&&!a(function(){var o=Symbol("symbol detection");return!i(o)||!(Object(o)instanceof Symbol)||!Symbol.sham&&s&&s<41})},5610(e,t,n){var s=n(1291),a=Math.max,i=Math.min;e.exports=function(o,r){var l=s(o);return l<0?a(l+r,0):i(l,r)}},5854(e,t,n){var s=n(2777),a=TypeError;e.exports=function(i){var o=s(i,"number");if(typeof o=="number")throw new a("Can't convert number to bigint");return BigInt(o)}},5397(e,t,n){var s=n(7055),a=n(7750);e.exports=function(i){return s(a(i))}},1291(e,t,n){var s=n(741);e.exports=function(a){var i=+a;return i!=i||i===0?0:s(i)}},8014(e,t,n){var s=n(1291),a=Math.min;e.exports=function(i){var o=s(i);return o>0?a(o,9007199254740991):0}},8981(e,t,n){var s=n(7750),a=Object;e.exports=function(i){return a(s(i))}},2777(e,t,n){var s=n(9565),a=n(34),i=n(757),o=n(5966),r=n(4270),l=n(8227),f=TypeError,c=l("toPrimitive");e.exports=function(h,u){if(!a(h)||i(h))return h;var m,p=o(h,c);if(p){if(u===void 0&&(u="default"),m=s(p,h,u),!a(m)||i(m))return m;throw new f("Can't convert object to primitive value")}return u===void 0&&(u="number"),r(h,u)}},6969(e,t,n){var s=n(2777),a=n(757);e.exports=function(i){var o=s(i,"string");return a(o)?o:o+""}},2140(e,t,n){var s={};s[n(8227)("toStringTag")]="z",e.exports=String(s)==="[object z]"},655(e,t,n){var s=n(6955),a=String;e.exports=function(i){if(s(i)==="Symbol")throw new TypeError("Cannot convert a Symbol value to a string");return a(i)}},6823(e){var t=String;e.exports=function(n){try{return t(n)}catch{return"Object"}}},3392(e,t,n){var s=n(9504),a=0,i=Math.random(),o=s(1.1.toString);e.exports=function(r){return"Symbol("+(r===void 0?"":r)+")_"+o(++a+i,36)}},9143(e,t,n){var s=n(4576),a=n(9504),i=n(3972),o=n(3463),r=n(9297),l=n(2804),f=n(944),c=n(5169),h=l.c2i,u=l.c2iUrl,m=s.SyntaxError,p=s.TypeError,d=a("".charAt),g=function(j,q){for(var y=j.length;q<y;q++){var v=d(j,q);if(v!==" "&&v!=="	"&&v!==`
 `&&v!=="\f"&&v!=="\r")break}return q},b=function(j,q,y){var v=j.length;v<4&&(j+=v===2?"AA":"A");var x=(q[d(j,0)]<<18)+(q[d(j,1)]<<12)+(q[d(j,2)]<<6)+q[d(j,3)],S=[x>>16&255,x>>8&255,255&x];if(v===2){if(y&&S[1]!==0)throw new m("Extra bits");return[S[0]]}if(v===3){if(y&&S[2]!==0)throw new m("Extra bits");return[S[0],S[1]]}return S},w=function(j,q,y){for(var v=q.length,x=0;x<v;x++)j[y+x]=q[x];return y+v};e.exports=function(j,q,y,v){o(j),i(q);var x=f(q)==="base64"?h:u,S=q?q.lastChunkHandling:void 0;if(S===void 0&&(S="loose"),S!=="loose"&&S!=="strict"&&S!=="stop-before-partial")throw new p("Incorrect `lastChunkHandling` option");y&&c(y.buffer);var I=j.length,A=y||[],R=0,U=0,D="",W=0;if(v)for(;;){if((W=g(j,W))===I){if(D.length>0){if(S==="stop-before-partial")break;if(S!=="loose")throw new m("Missing padding");if(D.length===1)throw new m("Malformed padding: exactly one additional character");R=w(A,b(D,x,!1),R)}U=I;break}var H=d(j,W);if(++W,H==="="){if(D.length<2)throw new m("Padding is too early");if(W=g(j,W),D.length===2){if(W===I){if(S==="stop-before-partial")break;throw new m("Malformed padding: only one =")}d(j,W)==="="&&(++W,W=g(j,W))}if(W<I)throw new m("Unexpected character after padding");R=w(A,b(D,x,S==="strict"),R),U=I;break}if(!r(x,H))throw new m("Unexpected character");var N=v-R;if(N===1&&D.length===2||N===2&&D.length===3||(D+=H).length===4&&(R=w(A,b(D,x,!1),R),D="",U=W,R===v))break}return{bytes:A,read:U,written:R}}},2303(e,t,n){var s=n(4576),a=n(9504),i=s.Uint8Array,o=s.SyntaxError,r=Math.min,l=a("".match);e.exports=function(f,c){var h=f.length;if(h%2!=0)throw new o("String should be an even number of characters");for(var u=c?r(c.length,h/2):h/2,m=c||new i(u),p=l(f,/.{2}/g),d=0;d<u;d++){var g=+("0x"+p[d]+"0");if(g!=g)throw new o("String should only contain hex characters");m[d]=g>>4}return{bytes:m,read:d<<1}}},7416(e,t,n){var s=n(9039),a=n(8227),i=n(3724),o=n(6395),r=a("iterator");e.exports=!s(function(){var l=new URL("b?a=1&b=2&c=3","https://a"),f=l.searchParams,c=new URLSearchParams("a=1&a=2&b=3"),h="";return l.pathname="c%20d",f.forEach(function(u,m){f.delete("b"),h+=m+u}),c.delete("a",2),c.delete("b",void 0),o&&(!l.toJSON||!c.has("a",1)||c.has("a",2)||!c.has("a",void 0)||c.has("b"))||!f.size&&(o||!i)||!f.sort||l.href!=="https://a/c%20d?a=1&c=3"||f.get("c")!=="3"||String(new URLSearchParams("?a=1"))!=="a=1"||!f[r]||new URL("https://a@b").username!=="a"||new URLSearchParams(new URLSearchParams("a=b")).get("a")!=="b"||new URL("https://\u0442\u0435\u0441\u0442").host!=="xn--e1aybc"||new URL("https://a#\u0431").hash!=="#%D0%B1"||h!=="a1c3"||new URL("https://x",void 0).host!=="x"})},7040(e,t,n){var s=n(4495);e.exports=s&&!Symbol.sham&&typeof Symbol.iterator=="symbol"},8686(e,t,n){var s=n(3724),a=n(9039);e.exports=s&&a(function(){return Object.defineProperty(function(){},"prototype",{value:42,writable:!1}).prototype!==42})},2812(e){var t=TypeError;e.exports=function(n,s){if(n<s)throw new t("Not enough arguments");return n}},8622(e,t,n){var s=n(4576),a=n(4901),i=s.WeakMap;e.exports=a(i)&&/native code/.test(String(i))},4995(e,t,n){var s=n(9504),a=WeakMap.prototype;e.exports={WeakMap,set:s(a.set),get:s(a.get),has:s(a.has),remove:s(a.delete)}},8227(e,t,n){var s=n(4576),a=n(5745),i=n(9297),o=n(3392),r=n(4495),l=n(7040),f=s.Symbol,c=a("wks"),h=l?f.for||f:f&&f.withoutSetter||o;e.exports=function(u){return i(c,u)||(c[u]=r&&i(f,u)?f[u]:h("Symbol."+u)),c[u]}},4423(e,t,n){var s=n(6518),a=n(9617).includes,i=n(9039),o=n(6469),r=i(function(){return!Array(1).includes()}),l=i(function(){return[,1].includes(void 0,1)});s({target:"Array",proto:!0,forced:r||l},{includes:function(c){return a(this,c,arguments.length>1?arguments[1]:void 0)}}),o("includes")},4114(e,t,n){var s=n(6518),a=n(8981),i=n(6198),o=n(4527),r=n(6837);s({target:"Array",proto:!0,arity:1,forced:n(9039)(function(){return[].push.call({length:4294967296},1)!==4294967297})||!(function(){try{Object.defineProperty([],"length",{writable:!1}).push()}catch(l){return l instanceof TypeError}})()},{push:function(f){var c=a(this),h=i(c),u=arguments.length;r(h+u);for(var m=0;m<u;m++)c[h]=arguments[m],h++;return o(c,h),h}})},8111(e,t,n){var s=n(6518),a=n(4576),i=n(679),o=n(8551),r=n(4901),l=n(2787),f=n(2106),c=n(4659),h=n(9039),u=n(9297),m=n(8227),p=n(7657).IteratorPrototype,d=n(3724),g=n(6395),b="constructor",w="Iterator",j=m("toStringTag"),q=TypeError,y=a[w],v=g||!r(y)||y.prototype!==p||!h(function(){y({})}),x=function(){if(i(this,p),l(this)===p)throw new q("Abstract class Iterator not directly constructable")},S=function(I,A){d?f(p,I,{configurable:!0,get:function(){return A},set:function(R){if(o(this),this===p)throw new q("You can't redefine this property");u(this,I)?this[I]=R:c(this,I,R)}}):p[I]=A};u(p,j)||S(j,w),!v&&u(p,b)&&p[b]!==Object||S(b,x),x.prototype=p,s({global:!0,constructor:!0,forced:v},{Iterator:x})},1148(e,t,n){var s=n(6518),a=n(9565),i=n(2652),o=n(9306),r=n(8551),l=n(1767),f=n(9539),c=n(4549)("every",TypeError);s({target:"Iterator",proto:!0,real:!0,forced:c},{every:function(u){r(this);try{o(u)}catch(d){f(this,"throw",d)}if(c)return a(c,this,u);var m=l(this),p=0;return!i(m,function(d,g){if(!u(d,p++))return g()},{IS_RECORD:!0,INTERRUPTED:!0}).stopped}})},2489(e,t,n){var s=n(6518),a=n(9565),i=n(9306),o=n(8551),r=n(1767),l=n(9462),f=n(6319),c=n(6395),h=n(9539),u=n(684),m=n(4549),p=!c&&!u("filter",function(){}),d=!c&&!p&&m("filter",TypeError),g=c||p||d,b=l(function(){for(var w,j,q=this.iterator,y=this.predicate,v=this.next;;){if(w=o(a(v,q)),this.done=!!w.done)return;if(j=w.value,f(q,y,[j,this.counter++],!0))return j}});s({target:"Iterator",proto:!0,real:!0,forced:g},{filter:function(j){o(this);try{i(j)}catch(q){h(this,"throw",q)}return d?a(d,this,j):new b(r(this),{predicate:j})}})},116(e,t,n){var s=n(6518),a=n(9565),i=n(2652),o=n(9306),r=n(8551),l=n(1767),f=n(9539),c=n(4549)("find",TypeError);s({target:"Iterator",proto:!0,real:!0,forced:c},{find:function(u){r(this);try{o(u)}catch(d){f(this,"throw",d)}if(c)return a(c,this,u);var m=l(this),p=0;return i(m,function(d,g){if(u(d,p++))return g(d)},{IS_RECORD:!0,INTERRUPTED:!0}).result}})},531(e,t,n){var s=n(6518),a=n(9565),i=n(9306),o=n(8551),r=n(1767),l=n(8646),f=n(9462),c=n(9539),h=n(6395),u=n(684),m=n(4549),p=!h&&!u("flatMap",function(){}),d=!h&&!p&&m("flatMap",TypeError),g=h||p||d||(function(){try{var j=Iterator.prototype.flatMap.call(new Map([[4,5]]).entries(),function(q){return q});j.next(),j.return()}catch{return!0}})(),b=f(function(){for(var w,j,q=this.iterator,y=this.mapper;;){if(j=this.inner)try{if(!(w=o(a(j.next,j.iterator))).done)return w.value;this.inner=null}catch(v){c(q,"throw",v)}if(w=o(a(this.next,q)),this.done=!!w.done)return;try{this.inner=l(y(w.value,this.counter++),!1)}catch(v){c(q,"throw",v)}}});s({target:"Iterator",proto:!0,real:!0,forced:g},{flatMap:function(j){o(this);try{i(j)}catch(q){c(this,"throw",q)}return d?a(d,this,j):new b(r(this),{mapper:j,inner:null})}})},7588(e,t,n){var s=n(6518),a=n(9565),i=n(2652),o=n(9306),r=n(8551),l=n(1767),f=n(9539),c=n(4549)("forEach",TypeError);s({target:"Iterator",proto:!0,real:!0,forced:c},{forEach:function(u){r(this);try{o(u)}catch(d){f(this,"throw",d)}if(c)return a(c,this,u);var m=l(this),p=0;i(m,function(d){u(d,p++)},{IS_RECORD:!0})}})},1701(e,t,n){var s=n(6518),a=n(9565),i=n(9306),o=n(8551),r=n(1767),l=n(9462),f=n(6319),c=n(9539),h=n(684),u=n(4549),m=n(6395),p=!m&&!h("map",function(){}),d=!m&&!p&&u("map",TypeError),g=m||p||d,b=l(function(){var w=this.iterator,j=o(a(this.next,w));if(!(this.done=!!j.done))return f(w,this.mapper,[j.value,this.counter++],!0)});s({target:"Iterator",proto:!0,real:!0,forced:g},{map:function(j){o(this);try{i(j)}catch(q){c(this,"throw",q)}return d?a(d,this,j):new b(r(this),{mapper:j})}})},3579(e,t,n){var s=n(6518),a=n(9565),i=n(2652),o=n(9306),r=n(8551),l=n(1767),f=n(9539),c=n(4549)("some",TypeError);s({target:"Iterator",proto:!0,real:!0,forced:c},{some:function(u){r(this);try{o(u)}catch(d){f(this,"throw",d)}if(c)return a(c,this,u);var m=l(this),p=0;return i(m,function(d,g){if(u(d,p++))return g()},{IS_RECORD:!0,INTERRUPTED:!0}).stopped}})},1806(e,t,n){var s=n(6518),a=n(8551),i=n(4659),o=n(2652),r=n(1767);s({target:"Iterator",proto:!0,real:!0},{toArray:function(){var f=[],c=0;return o(r(a(this)),function(h){i(f,c++,h)},{IS_RECORD:!0}),f}})},3110(e,t,n){var s=n(6518),a=n(7751),i=n(8745),o=n(9565),r=n(9504),l=n(9039),f=n(4376),c=n(4901),h=n(5810),u=n(757),m=n(2195),p=n(655),d=n(7680),g=n(8235),b=n(3392),w=n(4495),j=n(7819),q=String,y=a("JSON","stringify"),v=r(/./.exec),x=r("".charAt),S=r("".charCodeAt),I=r("".replace),A=r("".slice),R=r([].push),U=r(1.1.toString),D=/[\uD800-\uDFFF]/g,W=/^[\uD800-\uDBFF]$/,H=/^[\uDC00-\uDFFF]$/,N=b(),L=N.length,C=!w||l(function(){var z=a("Symbol")("stringify detection");return y([z])!=="[null]"||y({a:z})!=="{}"||y(Object(z))!=="{}"}),B=l(function(){return y("\uDF06\uD834")!=='"\\udf06\\ud834"'||y("\uDEAD")!=='"\\udead"'}),K=C?function(z,it){var ft=d(arguments),E=P(it);if(c(E)||z!==void 0&&!u(z))return ft[1]=function(mt,et){if(c(E)&&(et=o(E,this,q(mt),et)),!u(et))return et},i(y,null,ft)}:y,Q=function(z,it,ft){var E=x(ft,it-1),mt=x(ft,it+1);return v(W,z)&&!v(H,mt)||v(H,z)&&!v(W,E)?"\\u"+U(S(z,0),16):z},P=function(z){if(c(z))return z;if(f(z)){for(var it=z.length,ft=[],E=0;E<it;E++){var mt=z[E];typeof mt=="string"?R(ft,mt):typeof mt!="number"&&m(mt)!=="Number"&&m(mt)!=="String"||R(ft,p(mt))}var et=ft.length,gt=!0;return function(vt,$){if(gt)return gt=!1,$;if(f(this))return $;for(var X=0;X<et;X++)if(ft[X]===vt)return $}}};y&&s({target:"JSON",stat:!0,arity:3,forced:C||B||!j},{stringify:function(it,ft,E){var mt=P(ft),et=[],gt=K(it,function(pt,It){var Tt=c(mt)?o(mt,this,q(pt),It):It;return!j&&h(Tt)?N+(R(et,Tt.rawJSON)-1):Tt},E);if(typeof gt!="string"||(B&&(gt=I(gt,D,Q)),j))return gt;for(var vt="",$=gt.length,X=0;X<$;X++){var Z=x(gt,X);if(Z==='"'){var ht=g(gt,++X).end-1,ot=A(gt,X,ht);vt+=A(ot,0,L)===N?et[A(ot,L)]:'"'+ot+'"',X=ht}else vt+=Z}return vt}})},2731(e,t,n){var s=n(6518),a=n(9306),i=n(2248),o=n(6395),r=i.get,l=i.has,f=i.set;s({target:"Map",proto:!0,real:!0,forced:o},{getOrInsertComputed:function(h,u){var m=l(this,h);if(a(u),m)return r(this,h);h===0&&1/h==-1/0&&(h=0);var p=u(h);return f(this,h,p),p}})},5367(e,t,n){var s=n(6518),a=n(2248),i=n(6395),o=a.get,r=a.has,l=a.set;s({target:"Map",proto:!0,real:!0,forced:i},{getOrInsert:function(c,h){return r(this,c)?o(this,c):(l(this,c,h),h)}})},3068(e,t,n){var s=n(6518),a=n(9504),i=n(2652),o=RangeError,r=TypeError,l=1/0,f=Math.abs,c=Math.pow,h=a([].push),u=c(2,1023),m=c(2,53)-1,p=Number.MAX_VALUE,d=c(2,971),g={},b={},w={},j={},q={},y=function(v,x){var S=v+x;return{hi:S,lo:x-(S-v)}};s({target:"Math",stat:!0},{sumPrecise:function(x){var S=[],I=0,A=j;switch(i(x,function(ft){if(++I>m)throw new o("Maximum allowed index exceeded");if(typeof ft!="number")throw new r("Value is not a number");A!==g&&(ft!=ft?A=g:ft===l?A=A===b?g:w:ft===-1/0?A=A===w?g:b:ft===0&&1/ft!==l||A!==j&&A!==q||(A=q,h(S,ft)))}),A){case g:return NaN;case b:return-1/0;case w:return l;case j:return-0}for(var R,U,D,W,H,N,L=[],C=0,B=0;B<S.length;B++){R=S[B];for(var K=0,Q=0;Q<L.length;Q++){if(U=L[Q],f(R)<f(U)&&(N=R,R=U,U=N),W=(D=y(R,U)).hi,H=D.lo,f(W)===l){var P=W===l?1:-1;C+=P,f(R=R-P*u-P*u)<f(U)&&(N=R,R=U,U=N),W=(D=y(R,U)).hi,H=D.lo}H!==0&&(L[K++]=H),R=W}L.length=K,R!==0&&h(L,R)}var z=L.length-1;if(W=0,H=0,C!==0){var it=z>=0?L[z]:0;if(z--,f(C)>1||C>0&&it>0||C<0&&it<0)return C>0?l:-1/0;if(W=(D=y(C*u,it/2)).hi,H=D.lo,H*=2,f(2*W)===l)return W>0?W===u&&H===-d/2&&z>=0&&L[z]<0?p:l:W===-u&&H===d/2&&z>=0&&L[z]>0?-p:-1/0;H!==0&&(L[++z]=H,H=0),W*=2}for(;z>=0&&(W=(D=y(W,L[z--])).hi,(H=D.lo)===0););return z>=0&&(H<0&&L[z]<0||H>0&&L[z]>0)&&(U=2*H)===(R=W+U)-W&&(W=R),W}})},1689(e,t,n){var s=n(6518),a=n(4576),i=n(8745),o=n(7680),r=n(6043),l=n(9306),f=n(1103),c=a.Promise,h=!1;s({target:"Promise",stat:!0,forced:!c||!c.try||f(function(){c.try(function(u){h=u===8},8)}).error||!h},{try:function(u){var m=arguments.length>1?o(arguments,1):[],p=r.f(this),d=f(function(){return i(l(u),void 0,m)});return(d.error?p.reject:p.resolve)(d.value),p.promise}})},4628(e,t,n){var s=n(6518),a=n(6043);s({target:"Promise",stat:!0},{withResolvers:function(){var o=a.f(this);return{promise:o.promise,resolve:o.resolve,reject:o.reject}}})},7642(e,t,n){var s=n(6518),a=n(3440),i=n(9039);s({target:"Set",proto:!0,real:!0,forced:!n(4916)("difference",function(o){return o.size===0})||i(function(){var o={size:1,has:function(){return!0},keys:function(){var l=0;return{next:function(){var f=l++>1;return r.has(1)&&r.clear(),{done:f,value:2}}}}},r=new Set([1,2,3,4]);return r.difference(o).size!==3})},{difference:a})},8004(e,t,n){var s=n(6518),a=n(9039),i=n(8750);s({target:"Set",proto:!0,real:!0,forced:!n(4916)("intersection",function(o){return o.size===2&&o.has(1)&&o.has(2)})||a(function(){return String(Array.from(new Set([1,2,3]).intersection(new Set([3,2]))))!=="3,2"})},{intersection:i})},3853(e,t,n){var s=n(6518),a=n(4449);s({target:"Set",proto:!0,real:!0,forced:!n(4916)("isDisjointFrom",function(i){return!i})},{isDisjointFrom:a})},5876(e,t,n){var s=n(6518),a=n(3838);s({target:"Set",proto:!0,real:!0,forced:!n(4916)("isSubsetOf",function(i){return i})},{isSubsetOf:a})},2475(e,t,n){var s=n(6518),a=n(8527);s({target:"Set",proto:!0,real:!0,forced:!n(4916)("isSupersetOf",function(i){return!i})},{isSupersetOf:a})},5024(e,t,n){var s=n(6518),a=n(3650),i=n(9835);s({target:"Set",proto:!0,real:!0,forced:!n(4916)("symmetricDifference")||!i("symmetricDifference")},{symmetricDifference:a})},1698(e,t,n){var s=n(6518),a=n(4204),i=n(9835);s({target:"Set",proto:!0,real:!0,forced:!n(4916)("union")||!i("union")},{union:a})},9577(e,t,n){var s=n(4644),a=n(1108),i=n(6198),o=n(1291),r=n(5854),l=s.aTypedArray,f=s.getTypedArrayConstructor,c=s.exportTypedArrayMethod,h=RangeError,u=(function(){try{new Int8Array(1).with(2,{valueOf:function(){throw 8}})}catch(p){return p===8}})(),m=u&&(function(){try{new Int8Array(1).with(-.5,1)}catch{return!0}})();c("with",function(p,d){var g=l(this),b=i(g),w=o(p),j=w<0?b+w:w,q=a(g)?r(d):+d;if(j>=b||j<0)throw new h("Incorrect index");for(var y=new(f(g))(b),v=0;v<b;v++)y[v]=v===j?q:g[v];return y},!u||m)},5213(e,t,n){var s=n(6518),a=n(4576),i=n(5370),o=n(9143),r=a.Uint8Array,l=!r||!r.fromBase64||!(function(){try{r.fromBase64("a");return}catch{}try{r.fromBase64("",null)}catch{return!0}})();r&&s({target:"Uint8Array",stat:!0,forced:l},{fromBase64:function(c){var h=o(c,arguments.length>1?arguments[1]:void 0,null,9007199254740991);return i(r,h.bytes)}})},6632(e,t,n){var s=n(6518),a=n(4576),i=n(9143),o=n(4154),r=a.Uint8Array,l=!r||!r.prototype.setFromBase64||!(function(){var f=new r([255,255,255,255,255]);try{f.setFromBase64("",null);return}catch{}try{f.setFromBase64("a");return}catch{}try{f.setFromBase64("MjYyZg===")}catch{return f[0]===50&&f[1]===54&&f[2]===50&&f[3]===255&&f[4]===255}})();r&&s({target:"Uint8Array",proto:!0,forced:l},{setFromBase64:function(c){o(this);var h=i(c,arguments.length>1?arguments[1]:void 0,this,this.length);return{read:h.read,written:h.written}}})},4226(e,t,n){var s=n(6518),a=n(4576),i=n(3463),o=n(4154),r=n(5169),l=n(2303);a.Uint8Array&&s({target:"Uint8Array",proto:!0,forced:(function(){try{var c=new ArrayBuffer(16,{maxByteLength:1024});new Uint8Array(c).setFromHex("cafed00d")}catch{return!0}})()},{setFromHex:function(c){o(this),i(c),r(this.buffer);var h=l(c,this).read;return{read:h,written:h/2}}})},9486(e,t,n){var s=n(6518),a=n(4576),i=n(9504),o=n(3972),r=n(4154),l=n(5169),f=n(2804),c=n(944),h=f.i2c,u=f.i2cUrl,m=i("".charAt),p=a.Uint8Array,d=!p||!p.prototype.toBase64||!(function(){try{new p().toBase64(null)}catch{return!0}})();p&&s({target:"Uint8Array",proto:!0,forced:d},{toBase64:function(){var b=r(this),w=arguments.length?o(arguments[0]):void 0,j=c(w)==="base64"?h:u,q=!!w&&!!w.omitPadding;l(this.buffer);for(var y,v="",x=0,S=b.length,I=function(A){return m(j,y>>6*A&63)};x+2<S;x+=3)y=(b[x]<<16)+(b[x+1]<<8)+b[x+2],v+=I(3)+I(2)+I(1)+I(0);return x+2===S?(y=(b[x]<<16)+(b[x+1]<<8),v+=I(3)+I(2)+I(1)+(q?"":"=")):x+1===S&&(y=b[x]<<16,v+=I(3)+I(2)+(q?"":"==")),v}})},456(e,t,n){var s=n(6518),a=n(4576),i=n(9504),o=n(4154),r=n(5169),l=i(1.1.toString),f=i([].join),c=Array,h=a.Uint8Array,u=!h||!h.prototype.toHex||!(function(){try{return new h([255,255,255,255,255,255,255,255]).toHex()==="ffffffffffffffff"}catch{return!1}})();h&&s({target:"Uint8Array",proto:!0,forced:u},{toHex:function(){o(this),r(this.buffer);for(var p=c(this.length),d=0,g=this.length;d<g;d++){var b=l(this[d],16);p[d]=b.length===1?"0"+b:b}return f(p,"")}})},9452(e,t,n){var s=n(6518),a=n(9306),i=n(6557),o=n(4328),r=n(4995),l=n(6395),f=r.get,c=r.has,h=r.set;s({target:"WeakMap",proto:!0,real:!0,forced:l||!(function(){try{WeakMap.prototype.getOrInsertComputed&&new WeakMap().getOrInsertComputed(1,function(){throw 1})}catch(u){return u instanceof TypeError}})()},{getOrInsertComputed:function(m,p){if(l||i(this),o(m),a(p),c(this,m))return f(this,m);var d=p(m);return h(this,m,d),d}})},8454(e,t,n){var s=n(6518),a=n(4995),i=n(6395),o=a.get,r=a.has,l=a.set;s({target:"WeakMap",proto:!0,real:!0,forced:i},{getOrInsert:function(c,h){return r(this,c)?o(this,c):(l(this,c,h),h)}})},3611(e,t,n){var s=n(6518),a=n(4576),i=n(2106),o=n(3724),r=TypeError,l=Object.defineProperty,f=a.self!==a;try{if(o){var c=Object.getOwnPropertyDescriptor(a,"self");!f&&c&&c.get&&c.enumerable||i(a,"self",{get:function(){return a},set:function(u){if(this!==a)throw new r("Illegal invocation");l(a,"self",{value:u,writable:!0,configurable:!0,enumerable:!0})},configurable:!0,enumerable:!0})}else s({global:!0,simple:!0,forced:f},{self:a})}catch{}},5781(e,t,n){var s=n(6518),a=n(7751),i=n(2812),o=n(655),r=n(7416),l=a("URL");s({target:"URL",stat:!0,forced:!r},{parse:function(c){var h=i(arguments.length,1),u=o(c),m=h<2||arguments[1]===void 0?void 0:o(arguments[1]);try{return new l(u,m)}catch{return null}}})}},Zg={};function te(e){let t=Zg[e];if(t!==void 0)return t.exports;let n=Zg[e]={exports:{}};return Ww[e].call(n.exports,n,n.exports,te),n.exports}te.d=(e,t)=>{if(Array.isArray(t))for(var n=0;n<t.length;){var s=t[n++],a=t[n++];te.o(e,s)?a===0&&n++:a===0?Object.defineProperty(e,s,{enumerable:!0,value:t[n++]}):Object.defineProperty(e,s,{enumerable:!0,get:a})}else for(var s in t)te.o(t,s)&&!te.o(e,s)&&Object.defineProperty(e,s,{enumerable:!0,get:t[s]})};te.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t);te(4114),te(8111),te(2489),te(1701),te(3579),te(5367),te(2731),te(4628),te(7642),te(8004),te(3853),te(5876),te(2475),te(5024),te(1698),te(9577),te(6632),te(4226),te(9486),te(456),te(3611),te(4423),te(5781);var Kw=!(typeof process!="object"||process+""!="[object process]"||process.versions.nw||process.versions.electron&&process.type&&process.type!=="browser"),Es=[1/0,1/0,-1/0,-1/0],To=new Float32Array(Es),ua=[.001,0,0,.001,0,0],t2=.35/1.35,ma="http://www.w3.org/2000/svg",e2=1,nr=2,n2=4,s2=8,mf=16,Vw=64,$w=128,Gw=256,i9="pdfjs_internal_editor_",a2=3,i2=9,r2=13,o2=15,l2=101,f2={PRINT:4,MODIFY_CONTENTS:8,COPY:16,MODIFY_ANNOTATIONS:32,FILL_INTERACTIVE_FORMS:256,COPY_FOR_ACCESSIBILITY:512,ASSEMBLE:1024,PRINT_HIGH_QUALITY:2048},oc=1,sr=2,Hf=3,Xw=0,Yw=4,Bo=1,Oi=2,ms=3,r9={TEXT:1,LINK:2,FREETEXT:3,LINE:4,SQUARE:5,CIRCLE:6,POLYGON:7,POLYLINE:8,HIGHLIGHT:9,UNDERLINE:10,SQUIGGLY:11,STRIKEOUT:12,STAMP:13,CARET:14,INK:15,POPUP:16,FILEATTACHMENT:17,SOUND:18,MOVIE:19,WIDGET:20,SCREEN:21,PRINTERMARK:22,TRAPNET:23,WATERMARK:24,THREED:25,REDACT:26,RICHMEDIA:27},o9="Group",Jw="R",Qw=0,Zw=4,eo=1,Rs=2,za=4,t5=16,Va=32,e5=128,n5=512,s5=1,a5=2,i5=4096,r5=8192,o5=32768,l5=65536,f5=131072,c5=1048576,h5=2097152,u5=8388608,m5=16777216,c2=1,p5=2,d5=3,g5=4,b5=5,l9={E:"Mouse Enter",X:"Mouse Exit",D:"Mouse Down",U:"Mouse Up",Fo:"Focus",Bl:"Blur",PO:"PageOpen",PC:"PageClose",PV:"PageVisible",PI:"PageInvisible",K:"Keystroke",F:"Format",V:"Validate",C:"Calculate"},w5={WC:"WillClose",WS:"WillSave",DS:"DidSave",WP:"WillPrint",DP:"DidPrint"},j5={O:"PageOpen",C:"PageClose"},f9=1,lc=5,k5=1,c9=2,q5=3,y5=4,v5=5,h9=6,u9=7,x5=8,Os=9,Wn=10,kn=11,vs=12,Ro=13,fc=14,cc=15,hc=16,uc=17,mc=18,pc=19,wg=20,Fo=21,dc=22,m9=23,jg=24,kg=25,Mo=26,zo=27,gc=28,S5=29,A5=30,Do=31,Oo=32,bc=33,wc=34,p9=35,d9=36,_s=37,g9=38,b9=39,w9=40,j9=41,qa=42,qo=43,ds=44,No=45,_o=46,Po=47,k9=48,jc=49,qg=50,pf=51,yg=52,Eo=53,df=54,Uo=55,vg=56,Kr=57,Fs=58,Xn=59,xg=60,Vr=61,Lo=62,I5=63,C5=64,q9=65,kc=66,y9=67,v9=68,x9=69,Yn=70,ei=71,S9=72,A9=73,qc=74,h2=75,I9=76,H5=77,Sg=80,C9=81,ni=83,T5=84,yc=85,Wo=86,H9=87,B5=88,R5=89,F5=90,pa=91,M5=92,z5=93,D5=94,oa=0,Pn=1,Ni=2,O5=3,Fi=4,vc=1,N5=2,gf=f9;function _5(){return gf}function ee(e){gf>=lc&&console.info(`Info: ${e}`)}function M(e){gf>=f9&&console.warn(`Warning: ${e}`)}function Vt(e){throw new Error(e)}function de(e,t){e||Vt(t)}function Ko(e,t=null,n=null){if(!e)return null;if(n&&typeof e=="string"&&(n.addDefaultProtocol&&e.startsWith("www.")&&e.match(/\./g)?.length>=2&&(e=`http://${e}`),n.tryConvertEncoding))try{e=si(e)}catch{}let s=t?URL.parse(e,t):URL.parse(e);return(function(i){switch(i?.protocol){case"http:":case"https:":case"ftp:":case"mailto:":case"tel:":return!0;default:return!1}})(s)?s:null}function wt(e,t,n,s=!1){return Object.defineProperty(e,t,{value:n,enumerable:!s,configurable:!0,writable:!1}),n}var ln=(function(){function t(n,s){this.message=n,this.name=s}return t.prototype=new Error,t.constructor=t,t})(),Ln=class extends ln{constructor(t,n){super(t,"PasswordException"),this.code=n}},_i=class extends ln{constructor(t,n){super(t,"UnknownErrorException"),this.details=n}},ya=class extends ln{constructor(t){super(t,"InvalidPDFException")}},Vo=class extends ln{constructor(t,n,s){super(t,"ResponseException"),this.status=n,this.missing=s}},st=class extends ln{constructor(t){super(t,"FormatError")}},De=class extends ln{constructor(t){super(t,"AbortException")}};function rn(e){typeof e=="object"&&e?.length!==void 0||Vt("Invalid argument for bytesToString");let t=e.length,n=8192;if(t<n)return String.fromCharCode.apply(null,e);let s=[];for(let a=0;a<t;a+=n){let i=Math.min(a+n,t),o=e.subarray(a,i);s.push(String.fromCharCode.apply(null,o))}return s.join("")}function be(e){typeof e!="string"&&Vt("Invalid argument for stringToBytes");let t=e.length,n=new Uint8Array(t);for(let s=0;s<t;++s)n[s]=255&e.charCodeAt(s);return n}var $e=class{static get isLittleEndian(){let t=new Uint8Array(4);return t[0]=1,wt(this,"isLittleEndian",new Uint32Array(t.buffer,0,1)[0]===1)}static get isOffscreenCanvasSupported(){return wt(this,"isOffscreenCanvasSupported",typeof OffscreenCanvas<"u")}static get isImageDecoderSupported(){return wt(this,"isImageDecoderSupported",typeof ImageDecoder<"u")}static get isFloat16ArraySupported(){return wt(this,"isFloat16ArraySupported",typeof Float16Array<"u")}static get isSanitizerSupported(){return wt(this,"isSanitizerSupported",typeof Sanitizer<"u")}static get platform(){let{platform:t,userAgent:n}=navigator;return wt(this,"platform",{isAndroid:n.includes("Android"),isLinux:t.includes("Linux"),isMac:t.includes("Mac"),isWindows:t.includes("Win"),isFirefox:n.includes("Firefox")})}static get isCanvasFilterSupported(){let t;return this.isOffscreenCanvasSupported&&(t=new OffscreenCanvas(1,1).getContext("2d")),wt(this,"isCanvasFilterSupported",t?.filter!==void 0)}static get isAlphaColorInputSupported(){return wt(this,"isAlphaColorInputSupported",!1)}static get isBackdropFilterSupported(){return wt(this,"isBackdropFilterSupported",typeof CSS<"u"&&CSS.supports("backdrop-filter","blur(1px)"))}},Yt=class{static get hexNums(){return wt(this,"hexNums",Array.from(Array(256).keys(),t=>t.toString(16).padStart(2,"0")))}static makeHexColor(t,n,s){return`#${this.hexNums[t]}${this.hexNums[n]}${this.hexNums[s]}`}static transform(t,n){return[t[0]*n[0]+t[2]*n[1],t[1]*n[0]+t[3]*n[1],t[0]*n[2]+t[2]*n[3],t[1]*n[2]+t[3]*n[3],t[0]*n[4]+t[2]*n[5]+t[4],t[1]*n[4]+t[3]*n[5]+t[5]]}static multiplyByDOMMatrix(t,n){return[t[0]*n.a+t[2]*n.b,t[1]*n.a+t[3]*n.b,t[0]*n.c+t[2]*n.d,t[1]*n.c+t[3]*n.d,t[0]*n.e+t[2]*n.f+t[4],t[1]*n.e+t[3]*n.f+t[5]]}static applyTransform(t,n,s=0){let a=t[s],i=t[s+1];t[s]=a*n[0]+i*n[2]+n[4],t[s+1]=a*n[1]+i*n[3]+n[5]}static applyTransformToBezier(t,n,s=0){let a=n[0],i=n[1],o=n[2],r=n[3],l=n[4],f=n[5];for(let c=0;c<6;c+=2){let h=t[s+c],u=t[s+c+1];t[s+c]=h*a+u*o+l,t[s+c+1]=h*i+u*r+f}}static applyInverseTransform(t,n){let s=t[0],a=t[1],i=n[0]*n[3]-n[1]*n[2];t[0]=(s*n[3]-a*n[2]+n[2]*n[5]-n[4]*n[3])/i,t[1]=(-s*n[1]+a*n[0]+n[4]*n[1]-n[5]*n[0])/i}static axialAlignedBoundingBox(t,n,s){let a=n[0],i=n[1],o=n[2],r=n[3],l=n[4],f=n[5],c=t[0],h=t[1],u=t[2],m=t[3],p=a*c+l,d=p,g=a*u+l,b=g,w=r*h+f,j=w,q=r*m+f,y=q;if(i!==0||o!==0){let v=i*c,x=i*u,S=o*h,I=o*m;p+=S,b+=S,g+=I,d+=I,w+=v,y+=v,q+=x,j+=x}s[0]=Math.min(s[0],p,g,d,b),s[1]=Math.min(s[1],w,q,j,y),s[2]=Math.max(s[2],p,g,d,b),s[3]=Math.max(s[3],w,q,j,y)}static inverseTransform(t){let n=t[0]*t[3]-t[1]*t[2];return[t[3]/n,-t[1]/n,-t[2]/n,t[0]/n,(t[2]*t[5]-t[4]*t[3])/n,(t[4]*t[1]-t[5]*t[0])/n]}static singularValueDecompose2dScale(t,n){let s=t[0],a=t[1],i=t[2],o=t[3],r=s**2+a**2,l=s*i+a*o,f=i**2+o**2,c=(r+f)/2,h=Math.sqrt(c**2-(r*f-l**2));n[0]=Math.sqrt(c+h||1),n[1]=Math.sqrt(c-h||1)}static normalizeRect(t){let n=t.slice(0);return t[0]>t[2]&&(n[0]=t[2],n[2]=t[0]),t[1]>t[3]&&(n[1]=t[3],n[3]=t[1]),n}static intersect(t,n){let s=Math.max(Math.min(t[0],t[2]),Math.min(n[0],n[2])),a=Math.min(Math.max(t[0],t[2]),Math.max(n[0],n[2]));if(s>a)return null;let i=Math.max(Math.min(t[1],t[3]),Math.min(n[1],n[3])),o=Math.min(Math.max(t[1],t[3]),Math.max(n[1],n[3]));return i>o?null:[s,i,a,o]}static pointBoundingBox(t,n,s){s[0]=Math.min(s[0],t),s[1]=Math.min(s[1],n),s[2]=Math.max(s[2],t),s[3]=Math.max(s[3],n)}static rectBoundingBox(t,n,s,a,i){i[0]=Math.min(i[0],t,s),i[1]=Math.min(i[1],n,a),i[2]=Math.max(i[2],t,s),i[3]=Math.max(i[3],n,a)}static#e(t,n,s,a,i,o,r,l,f,c){if(f<=0||f>=1)return;let h=1-f,u=f*f,m=u*f,p=h*(h*(h*t+3*f*n)+3*u*s)+m*a,d=h*(h*(h*i+3*f*o)+3*u*r)+m*l;c[0]=Math.min(c[0],p),c[1]=Math.min(c[1],d),c[2]=Math.max(c[2],p),c[3]=Math.max(c[3],d)}static#t(t,n,s,a,i,o,r,l,f,c,h,u){if(Math.abs(f)<1e-12){Math.abs(c)>=1e-12&&this.#e(t,n,s,a,i,o,r,l,-h/c,u);return}let m=c**2-4*h*f;if(m<0)return;let p=Math.sqrt(m),d=2*f;this.#e(t,n,s,a,i,o,r,l,(-c+p)/d,u),this.#e(t,n,s,a,i,o,r,l,(-c-p)/d,u)}static bezierBoundingBox(t,n,s,a,i,o,r,l,f){f[0]=Math.min(f[0],t,r),f[1]=Math.min(f[1],n,l),f[2]=Math.max(f[2],t,r),f[3]=Math.max(f[3],n,l),this.#t(t,s,i,r,n,a,o,l,3*(3*(s-i)-t+r),6*(t-2*s+i),3*(s-t),f),this.#t(t,s,i,r,n,a,o,l,3*(3*(a-o)-n+l),6*(n-2*a+o),3*(a-n),f)}};function si(e){return decodeURIComponent(escape(e))}function xc(e){return unescape(encodeURIComponent(e))}function va(e,t){if(e.length!==t.length)return!1;for(let n=0,s=e.length;n<s;n++)if(e[n]!==t[n])return!1;return!0}var Tf=null,u2=null,xa=()=>[],P5=()=>new Map,E5=()=>Object.create(null),T9=()=>new Set;typeof Blob.prototype.bytes!="function"&&(Blob.prototype.bytes=async function(){return new Uint8Array(await this.arrayBuffer())});typeof Response.prototype.bytes!="function"&&(Response.prototype.bytes=async function(){return new Uint8Array(await this.arrayBuffer())});typeof Iterator.prototype.join!="function"&&(Iterator.prototype.join=function(e){return[...this].join(e)});te(1148);var U5=Symbol("CIRCULAR_REF"),We=Symbol("EOF"),B9=Object.create(null),R9=Object.create(null),yo=Object.create(null),at=class e{constructor(t){this.name=t}static get(t){return R9[t]||=new e(t)}},Re=class e{constructor(t){this.cmd=t}static get(t){return B9[t]||=new e(t)}},F9=function(){return F9},F=class e{__nonSerializable__=F9;#e=new Map;objId=null;suppressEncryption=!1;xref;constructor(t=null){this.xref=t}assignXref(t){this.xref=t}get size(){return this.#e.size}#t(t,n,s,a){let i=this.#e.get(n);return i===void 0&&s!==void 0&&(i=this.#e.get(s),i===void 0&&a!==void 0&&(i=this.#e.get(a))),i instanceof rt&&this.xref?t?this.xref.fetchAsync(i,this.suppressEncryption):this.xref.fetch(i,this.suppressEncryption):i}get(t,n,s){return this.#t(!1,t,n,s)}async getAsync(t,n,s){return this.#t(!0,t,n,s)}getArray(t,n,s){let a=this.#t(!1,t,n,s);if(Array.isArray(a)){a=a.slice();for(let i=0,o=a.length;i<o;i++)a[i]instanceof rt&&this.xref&&(a[i]=this.xref.fetch(a[i],this.suppressEncryption))}return a}getRaw(t){return this.#e.get(t)}getKeys(){return this.#e.keys()}getRawValues(){return this.#e.values()}getRawEntries(){return this.#e.entries()}set(t,n){this.#e.set(t,n)}setIfNotExists(t,n){this.has(t)||this.set(t,n)}setIfNumber(t,n){typeof n=="number"&&this.set(t,n)}setIfArray(t,n){(Array.isArray(n)||ArrayBuffer.isView(n))&&this.set(t,n)}setIfDefined(t,n){n!=null&&this.set(t,n)}setIfName(t,n){typeof n=="string"?this.set(t,at.get(n)):n instanceof at&&this.set(t,n)}setIfDict(t,n){n instanceof e&&this.set(t,n)}has(t){return this.#e.has(t)}*[Symbol.iterator](){for(let[t,n]of this.#e)yield[t,n instanceof rt&&this.xref?this.xref.fetch(n,this.suppressEncryption):n]}static get empty(){let t=new e(null);return t.set=(n,s)=>{Vt("Should not call `set` on the empty dictionary.")},wt(this,"empty",t)}static merge({xref:t,dictArray:n,mergeSubDicts:s=!1}){let a=new e(t),i=new Map;for(let o of n)if(o instanceof e)for(let[r,l]of o.getRawEntries()){let f=i.getOrInsertComputed(r,xa);(!f.length||s&&l instanceof e)&&f.push(l)}for(let[o,r]of i){if(r.length===1||!(r[0]instanceof e)){a.set(o,r[0]);continue}let l=new e(t);for(let f of r)for(let[c,h]of f.getRawEntries())l.setIfNotExists(c,h);l.size>0&&a.set(o,l)}return i.clear(),a.size>0?a:e.empty}clone(){let t=new e(this.xref);for(let[n,s]of this.#e)t.set(n,s);return t}delete(t){this.#e.delete(t)}},rt=class e{#e;constructor(t,n,s){this.#e=t,this.num=n,this.gen=s}toString(){return this.#e}static fromString(t){let n=yo[t];if(n)return n;let s=/^(\d+)R(\d*)$/.exec(t);if(!s||s[1]==="0")return null;let a=parseInt(s[1],10),i=s[2]?parseInt(s[2],10):0;return yo[t]=new e(t,a,i)}static get(t,n){let s=n===0?`${t}R`:`${t}R${n}`;return yo[s]||=new e(s,t,n)}},oe=class{constructor(t=null){this._set=new Set(t?._set)}has(t){return this._set.has(t.toString())}put(t){this._set.add(t.toString())}remove(t){this._set.delete(t.toString())}[Symbol.iterator](){return this._set.values()}clear(){this._set.clear()}},Se=class{_map=new Map;get size(){return this._map.size}get(t){return this._map.get(t.toString())}has(t){return this._map.has(t.toString())}put(t,n){this._map.set(t.toString(),n)}putAlias(t,n){this._map.set(t.toString(),this.get(n))}getOrPutComputed(t,n){let s=this._map,a=t.toString();return s.has(a)||s.set(a,n(t)),s.get(a)}[Symbol.iterator](){return this._map.values()}clear(){this._map.clear()}*values(){yield*this._map.values()}*items(){for(let[t,n]of this._map)yield[rt.fromString(t),n]}*keys(){for(let t of this._map.keys())yield rt.fromString(t)}};function Pt(e,t){return e instanceof at&&(t===void 0||e.name===t)}function Oe(e,t){return e instanceof Re&&(t===void 0||e.cmd===t)}function ai(e,t){return e instanceof F&&(t===void 0||Pt(e.get("Type"),t))}function ii(e,t){return e.num===t.num&&e.gen===t.gen}var Nt=class{get length(){Vt("Abstract getter `length` accessed")}get isEmpty(){Vt("Abstract getter `isEmpty` accessed")}get isDataLoaded(){return wt(this,"isDataLoaded",!0)}getByte(){Vt("Abstract method `getByte` called")}getBytes(t){Vt("Abstract method `getBytes` called")}async getImageData(t,n){return this.getBytes(t,n)}async asyncGetBytes(){Vt("Abstract method `asyncGetBytes` called")}get isAsync(){return!1}get isAsyncDecoder(){return!1}get isImageStream(){return!1}get canAsyncDecodeImageFromBuffer(){return!1}async getTransferableImage(){return null}peekByte(){let t=this.getByte();return t!==-1&&this.pos--,t}peekBytes(t){let n=this.getBytes(t);return this.pos-=n.length,n}getUint16(){let t=this.getByte(),n=this.getByte();return t===-1||n===-1?-1:(t<<8)+n}getInt32(){return(this.getByte()<<24)+(this.getByte()<<16)+(this.getByte()<<8)+this.getByte()}getByteRange(t,n){Vt("Abstract method `getByteRange` called")}getString(t){return rn(this.getBytes(t))}skip(t){this.pos+=t||1}reset(){Vt("Abstract method `reset` called")}moveStart(){Vt("Abstract method `moveStart` called")}makeSubStream(t,n,s=null){Vt("Abstract method `makeSubStream` called")}clone(){Vt("Abstract method `clone` called")}getBaseStreams(){return null}getOriginalStream(){return this.stream?.getOriginalStream()||this}};function Ne(e){return e==null||(function(n){return typeof n=="string"&&(!n||/^[\x00-\x7F]*$/.test(n))})(e)?e:M9(e,!0)}function L5(e){let t=[];for(let n=0,s=e.length;n<s;n++){let a=e.charCodeAt(n);t.push(Yt.hexNums[a>>8&255],Yt.hexNums[255&a])}return t.join("")}function M9(e,t=!1){let n=[];t&&n.push("\xFE\xFF");for(let s=0,a=e.length;s<a;s++){let i=e.charCodeAt(s);n.push(String.fromCharCode(i>>8&255),String.fromCharCode(255&i))}return n.join("")}var W5=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,728,711,710,729,733,731,730,732,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,8226,8224,8225,8230,8212,8211,402,8260,8249,8250,8722,8240,8222,8220,8221,8216,8217,8218,8482,64257,64258,321,338,352,376,381,305,322,339,353,382,0,8364];function Kt(e,t=!1){if(e[0]>="\xEF"){let s;if(e[0]==="\xFE"&&e[1]==="\xFF"?(s="utf-16be",e.length%2==1&&(e=e.slice(0,-1))):e[0]==="\xFF"&&e[1]==="\xFE"?(s="utf-16le",e.length%2==1&&(e=e.slice(0,-1))):e[0]==="\xEF"&&e[1]==="\xBB"&&e[2]==="\xBF"&&(s="utf-8"),s)try{let a=new TextDecoder(s,{fatal:!0}),i=be(e),o=a.decode(i);return t||!o.includes("\x1B")?o:o.replaceAll(/\x1b[^\x1b]*(?:\x1b|$)/g,"")}catch(a){M(`stringToPDFString: "${a}".`)}}let n=[];for(let s=0,a=e.length;s<a;s++){let i=e.charCodeAt(s);if(!t&&i===27){for(;++s<a&&e.charCodeAt(s)!==27;);continue}let o=W5[i];n.push(o?String.fromCharCode(o):e.charAt(s))}return n.join("")}var z9=/^[1-9]\.\d$/,m2=2**31-1,Hn=[1,0,0,1,0,0],Sc=["ColorSpace","ExtGState","Font","Pattern","Properties","Shading","XObject"],Ac=["ExtGState","Font","Properties","XObject"];function ye(e){let t;return function(){return e&&(t=Object.create(null),e(t),e=null),t}}var le=class extends ln{constructor(t,n){super(`Missing data [${t}, ${n})`,"MissingDataException"),this.begin=t,this.end=n}},ar=class extends ln{constructor(t){super(t,"ParserEOFException")}},ts=class extends ln{constructor(t){super(t,"XRefEntryException")}},ws=class extends ln{constructor(t){super(t,"XRefParseException")}};function D9(e){let t=e.length;if(t===0)return new Uint8Array(0);if(t===1)return new Uint8Array(e[0]);let n=0;for(let i=0;i<t;i++)n+=e[i].byteLength;let s=new Uint8Array(n),a=0;for(let i=0;i<t;i++){let o=new Uint8Array(e[i]);s.set(o,a),a+=o.byteLength}return s}async function Ic(e){let t=await fetch(e);if(!t.ok)throw new Error(`Failed to fetch file "${e}" with "${t.statusText}".`);return t.bytes()}function Ee({dict:e,key:t,getArray:n=!1,stopWhenFound:s=!0}){let a,i=new oe;for(;e instanceof F&&(!e.objId||!i.has(e.objId));){e.objId&&i.put(e.objId);let o=n?e.getArray(t):e.get(t);if(o!==void 0){if(s)return o;(a||=[]).push(o)}e=e.get("Parent")}return a}function Cc(e,t){if(e===t)return!0;if(e instanceof rt&&t instanceof rt)return ii(e,t);if(e instanceof at&&t instanceof at)return e.name===t.name;if(e instanceof F&&t instanceof F){if(e.size!==t.size)return!1;for(let[n,s]of e.getRawEntries()){let a=t.getRaw(n);if(a===void 0||!Cc(s,a))return!1}return!0}if(Array.isArray(e)&&Array.isArray(t)){if(e.length!==t.length)return!1;for(let n=0,s=e.length;n<s;n++)if(!Cc(e[n],t[n]))return!1;return!0}return!1}var Bf=["","C","CC","CCC","CD","D","DC","DCC","DCCC","CM","","X","XX","XXX","XL","L","LX","LXX","LXXX","XC","","I","II","III","IV","V","VI","VII","VIII","IX"];function K5(e,t=!1){de(Number.isInteger(e)&&e>0,"The number should be a positive integer.");let n="M".repeat(e/1e3|0)+Bf[e%1e3/100|0]+Bf[10+(e%100/10|0)]+Bf[20+e%10];return t?n.toLowerCase():n}function Tn(e){return e===32||e===9||e===13||e===10}function qe(e,t){return Array.isArray(e)?(t===null||e.length===t)&&e.every(n=>typeof n=="number"):ArrayBuffer.isView(e)&&!(e instanceof BigInt64Array||e instanceof BigUint64Array)&&(t===null||e.length===t)}function gs(e,t){return qe(e,6)?e:t}function ir(e,t){return qe(e,4)?e:t}function is(e,t){return qe(e,4)?Yt.normalizeRect(e):t}function O9(e){let t=/(.+)\[(\d+)\]$/;return e.split(".").map(n=>{let s=n.match(t);return s?{name:s[1],pos:parseInt(s[2],10)}:{name:n,pos:0}})}function Ag(e){let t=[],n=0;for(let s=0,a=e.length;s<a;s++){let i=e.charCodeAt(s);(i<33||i>126||i===35||i===40||i===41||i===60||i===62||i===91||i===93||i===123||i===125||i===47||i===37)&&(n<s&&t.push(e.substring(n,s)),t.push(`#${i.toString(16).padStart(2,"0")}`),n=s+1)}return t.length===0?e:(n<e.length&&t.push(e.substring(n)),t.join(""))}function ri(e){return e.replaceAll(/([()\\\n\r])/g,t=>t===`
@@ -828,6 +956,11 @@ window.S = window.S || {};
               todos: (Array.isArray(v.todos) ? v.todos : []).slice(0, 20).map(t => ({ text: String(t?.text || '').slice(0, 120), done: !!t?.done })),
               timer: { minutes: num(v.timer?.minutes) || 25, end: 0 } } });
           }
+          if (o.id === 'matPlan' && o.value && Array.isArray(o.value.days)) {
+            const v = o.value;
+            records.meta.push({ id: o.id, value: { id: String(v.id || ''), createdAt: num(v.createdAt), title: String(v.title || 'برنامه').slice(0, 60), minutes: num(v.minutes), examNote: null,
+              days: v.days.filter(d => d && /^\d{4}-\d\d-\d\d$/.test(d.date)).slice(0, 62).map(d => ({ date: d.date, tasks: (Array.isArray(d.tasks) ? d.tasks : []).slice(0, 30).map(t => ({ id: safeId(t && t.id) ? t.id : S.uid(), kind: ['read', 'review', 'practice', 'syllabus', 'custom'].includes(t && t.kind) ? t.kind : 'custom', text: String((t && t.text) || '').slice(0, 160), topicId: safeId(t && t.topicId) ? t.topicId : undefined, count: num(t && t.count), min: num(t && t.min), done: !!(t && t.done) })) })) } });
+          }
           if (o.id === 'lastBackup') records.meta.push({ id: o.id, value: num(o.value) });
           if (o.id === 'recent') records.meta.push({ id: o.id, value: (Array.isArray(o.value) ? o.value : []).filter(r => r && safeId(r.id)).map(r => ({ id: r.id, at: num(r.at) })) });
         } else records[s].push(o);
@@ -878,7 +1011,9 @@ window.S = window.S || {};
     x: '<path d="M6 6l12 12M18 6 6 18"/>', more: '<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>',
     print: '<path d="M7 8V3h10v5M7 17H4v-8h16v8h-3M7 14h10v7H7z"/>', play: '<path d="M8 5v14l11-7z"/>', eye: '<path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
     fire: '<path d="M12 3c1 4 6 5.500 6 11a6 6 0 0 1-12 0c0-2.500 1.500-4 2.500-5 .2 2 1.200 2.800 2 3C10 9 10.500 5.500 12 3z"/>',
-    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', down: '<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>', up: '<path d="M12 16V5M7 9l5-5 5 5M5 20h14"/>'
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>', down: '<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>', up: '<path d="M12 16V5M7 9l5-5 5 5M5 20h14"/>',
+    mat: '<rect x="4" y="8" width="16" height="12" rx="5"/><path d="M12 8V4.5"/><circle cx="12" cy="3.5" r="1"/><circle cx="9" cy="13.5" r=".6"/><circle cx="15" cy="13.5" r=".6"/><path d="M9.5 16.5c.7.6 1.5.9 2.5.9s1.8-.3 2.5-.9"/>',
+    send: '<path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/>'
   };
   S.icon = (n, cls = '') => `<svg class="ic ${cls}" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n] || ''}</svg>`;
 
@@ -967,7 +1102,7 @@ window.S = window.S || {};
         ${leaf ? '<span class="twisty"></span>' : `<button type="button" class="twisty ${open.has(n.id) ? 'open' : ''}" data-tw="${n.id}" aria-label="باز و بسته کردن">‹</button>`}
         <label><input type="checkbox" data-ck="${n.id}" ${ts.length && on === ts.length ? 'checked' : ''} ${on && on < ts.length ? 'data-mixed' : ''} ${ts.length ? '' : 'disabled'}>
         <span>${S.esc(n.name)}</span><small>${S.LEVEL_NAME[n.type]}${available ? ' · ' + S.fa(total) + ' سؤال' : ''}</small></label>
-        ${perTopic && leaf && checked.has(n.id) ? `<input class="input count" inputmode="numeric" data-cnt="${n.id}" value="${S.fa(countOf(n.id))}" aria-label="تعداد سؤال">` : ''}
+        ${(typeof perTopic === 'function' ? perTopic(n.id) : perTopic) && leaf && checked.has(n.id) ? `<input class="input count" inputmode="numeric" data-cnt="${n.id}" value="${S.fa(countOf(n.id))}" aria-label="تعداد سؤال">` : ''}
       </div>${!leaf && open.has(n.id) ? `<ul>${kids.map(nodeHTML).join('') || '<li class="muted small">خالی</li>'}</ul>` : ''}</li>`;
     }
     const countOf = id => Math.min(counts.has(id) ? counts.get(id) : Math.min(5, avail(id)), avail(id));
@@ -1157,14 +1292,14 @@ window.S = window.S || {};
     });
     return out;
   }
-  const plain = canvas => ({ number: null, image: canvas.toDataURL('image/jpeg', 0.88), text: '', choices: ['', '', '', ''], lettered: false });
+  const plain = (canvas, page) => ({ number: null, page, image: canvas.toDataURL('image/jpeg', 0.88), text: '', choices: ['', '', '', ''], lettered: false });
   async function gapRun(doc, { from, to, columns, onProgress }) {
     const out = [];
     for (let p = from; p <= to; p++) {
       onProgress && onProgress(p);
       const canvas = await S.renderPage(await doc.getPage(p), WIDTH);
       const px = pixels(canvas);
-      out.push(...gapPieces(canvas, px, contentArea(px), columns).map(plain));
+      out.push(...gapPieces(canvas, px, contentArea(px), columns).map(c => plain(c, p)));
     }
     return out;
   }
@@ -1344,7 +1479,7 @@ window.S = window.S || {};
       const raw = lines.map(l => l.text).join('\n')
         .replace(/^\s*(?:(?:سؤال|سوال|پرسش|Question|Q)\s*[:.]?\s*)?[.\-–ـ]?\s*[0-9۰-۹]{0,3}\s*[.\-–ـ:)(]?\s*/i, '');
       const { stem, choices, lettered } = splitChoices(raw);
-      return { number: s.number || null, parts, rtl: blocks[s.block].rtl, text: stem, choices, lettered: !!lettered };
+      return { number: s.number || null, page: blocks[s.block].page, parts, rtl: blocks[s.block].rtl, text: stem, choices, lettered: !!lettered };
     }).filter(c => c.parts.length);
     // همهٔ برش‌ها هم‌عرض می‌شوند تا اندازهٔ قلم در نمایش و چاپ یکسان بماند
     const width = Math.max(0, ...found.flatMap(c => c.parts.map(x => x.width)));
@@ -1357,7 +1492,7 @@ window.S = window.S || {};
     for (let p = from; p <= to; p++) {
       if (numbered.has(p) || p < first) continue;
       const bl = blocks.find(b => b.page === p);
-      result.push(...gapPieces(bl.canvas, bl.px, bl.area, columns).map(plain));
+      result.push(...gapPieces(bl.canvas, bl.px, bl.area, columns).map(c => plain(c, p)));
     }
     return result;
   }
@@ -1808,10 +1943,11 @@ window.S = window.S || {};
   S.startSession = async opts => { const x = await createSession(opts); S.go('#/session/' + x.id); };
 
   S.views.exam = (view, params) => {
-    view.innerHTML = S.head('آزمون‌ساز', 'مبحث‌ها را انتخاب کن و برای هر کدام تعداد سؤال بده. فقط سؤال‌های دارای کلید وارد آزمون می‌شوند.') + `
+    view.innerHTML = S.head('آزمون‌ساز', 'مبحث‌ها را انتخاب کن و تعداد سؤال هر درس را مشخص کن. فقط سؤال‌های دارای کلید وارد آزمون می‌شوند.') + `
       <div class="two"><div>
         <section class="card"><h2>سطح دشواری</h2>${diffChecks()}</section>
         <section class="card"><h2>درس‌ها و مبحث‌ها</h2><div id="tree"></div></section>
+        <section class="card"><h2>تعداد سؤال هر درس</h2><div id="plan" class="stack"></div></section>
       </div><aside class="card stack">
         <label class="field"><span>عنوان آزمون</span><input class="input" id="title" value="آزمون ${S.date(Date.now())}"></label>
         <label class="field"><span>زمان (دقیقه، صفر یعنی بدون محدودیت)</span><input class="input" id="min" inputmode="numeric" value="${S.fa(0)}"></label>
@@ -1823,13 +1959,62 @@ window.S = window.S || {};
       <section class="paper" style="padding-top:12px"><h2 style="padding:0 12px">آزمون‌های ساخته‌شده</h2>${st.all('sessions').filter(x => x.mode === 'exam').sort((a, b) => b.createdAt - a.createdAt).slice(0, 8).map(S.sessionLine).join('') || '<p class="empty">هنوز آزمونی نساخته‌ای.</p>'}</section>`;
     let diffs = [1, 2, 3, 4], pool = usable(diffs);
     const byTopic = id => pool.filter(q => q.topicId === id);
-    const sum = t => view.querySelector('#sum').textContent = `مجموع: ${S.fa(t.selected.reduce((n, id) => n + t.count(id), 0))} سؤال از ${S.fa(t.selected.length)} مبحث`;
-    const tree = S.topicTree(view.querySelector('#tree'), { available: id => byTopic(id).length, perTopic: true, onChange: sum });
-    sum(tree);
-    view.querySelectorAll('[name=diff]').forEach(i => i.onchange = () => { diffs = readDiffs(view); pool = usable(diffs); tree.refresh(); sum(tree); });
+    // تنظیم هر درس: کل درس، به تفکیک سطح، یا به تفکیک مبحث
+    const plans = new Map();
+    const subjectOf = id => st.path(id)[0].id;
+    const planOf = sid => { if (!plans.has(sid)) plans.set(sid, { mode: 'total', total: null, levels: {} }); return plans.get(sid); };
+    const groups = () => {
+      const g = new Map(st.children(null).map(n => [n.id, []]));
+      tree.selected.filter(id => st.get('nodes', id).type === 'topic').forEach(id => g.get(subjectOf(id))?.push(id));
+      return [...g].filter(([, ids]) => ids.length);
+    };
+    const poolOf = ids => ids.flatMap(byTopic);
+    const atLevel = (ids, d) => poolOf(ids).filter(q => q.difficulty === d);
+    const totalOf = (p, ids) => Math.min(p.total ?? ids.reduce((n, id) => n + Math.min(5, byTopic(id).length), 0), poolOf(ids).length);
+    const levelOf = (p, ids, d) => Math.min(p.levels[d] || 0, atLevel(ids, d).length);
+    const countFor = (sid, ids) => {
+      const p = planOf(sid);
+      if (p.mode === 'total') return totalOf(p, ids);
+      if (p.mode === 'level') return Object.keys(S.DIFF).reduce((n, d) => n + levelOf(p, ids, +d), 0);
+      return ids.reduce((n, id) => n + tree.count(id), 0);
+    };
+    const pick = (sid, ids) => {
+      const p = planOf(sid), take = (list, n) => S.shuffle(list).slice(0, n);
+      if (p.mode === 'topic') return ids.flatMap(id => take(byTopic(id), tree.count(id)));
+      const list = p.mode === 'total' ? take(poolOf(ids), totalOf(p, ids))
+        : Object.keys(S.DIFF).flatMap(d => take(atLevel(ids, +d), levelOf(p, ids, +d)));
+      return list.sort((a, b) => ids.indexOf(a.topicId) - ids.indexOf(b.topicId));
+    };
+    const sum = () => {
+      const g = groups();
+      view.querySelector('#sum').textContent = `مجموع: ${S.fa(g.reduce((n, [sid, ids]) => n + countFor(sid, ids), 0))} سؤال از ${S.fa(g.length)} درس`;
+    };
+    const num = (key, value, label, max) => `<label class="field"><span>${label} (موجود: ${S.fa(max)})</span><input class="input" inputmode="numeric" data-n="${key}" value="${S.fa(value)}" ${max ? '' : 'disabled'}></label>`;
+    function drawPlan() {
+      view.querySelector('#plan').innerHTML = groups().map(([sid, ids]) => {
+        const p = planOf(sid);
+        return `<div class="stack" data-sid="${sid}"><label class="field"><span><b>${S.esc(st.get('nodes', sid).name)}</b></span><select class="input" data-mode>${[['total', 'تعداد کل درس'], ['level', 'تعداد هر سطح سختی'], ['topic', 'تعداد هر مبحث']].map(([k, l]) => `<option value="${k}" ${p.mode === k ? 'selected' : ''}>${l}</option>`).join('')}</select></label>
+          ${p.mode === 'total' ? num('total', totalOf(p, ids), 'تعداد سؤال', poolOf(ids).length)
+            : p.mode === 'level' ? Object.entries(S.DIFF).filter(([d]) => diffs.includes(+d)).map(([d, l]) => num(d, levelOf(p, ids, +d), l, atLevel(ids, +d).length)).join('')
+            : '<p class="muted small">تعداد را کنار هر مبحث در فهرست بالا بنویس (درس را باز کن).</p>'}</div>`;
+      }).join('') || '<p class="muted">اول از فهرست بالا درس یا مبحث انتخاب کن.</p>';
+      sum();
+    }
+    const tree = S.topicTree(view.querySelector('#tree'), { available: id => byTopic(id).length, perTopic: id => planOf(subjectOf(id)).mode === 'topic', onChange: () => drawPlan() });
+    view.querySelector('#plan').onchange = e => {
+      const el = e.target, sid = el.closest('[data-sid]').dataset.sid, p = planOf(sid);
+      if (el.dataset.mode !== undefined) { p.mode = el.value; tree.refresh(); return drawPlan(); }
+      const ids = groups().find(g => g[0] === sid)[1], key = el.dataset.n;
+      const max = key === 'total' ? poolOf(ids).length : atLevel(ids, +key).length;
+      const n = Math.max(0, Math.min(max, S.toInt(el.value)));
+      if (key === 'total') p.total = n; else p.levels[key] = n;
+      el.value = S.fa(n); sum();
+    };
+    drawPlan();
+    view.querySelectorAll('[name=diff]').forEach(i => i.onchange = () => { diffs = readDiffs(view); pool = usable(diffs); tree.refresh(); drawPlan(); });
     async function make(status) {
       let qids = [];
-      tree.selected.forEach(id => qids.push(...S.shuffle(byTopic(id)).slice(0, tree.count(id)).map(q => q.id)));
+      groups().forEach(([sid, ids]) => qids.push(...pick(sid, ids).map(q => q.id)));
       if (!qids.length) { S.toast('سؤالی انتخاب نشده؛ مبحث، سطح و تعداد را بررسی کن', 'bad'); return null; }
       if (view.querySelector('#mix').checked) qids = S.shuffle(qids);
       return createSession({ title: view.querySelector('#title').value.trim() || 'آزمون', mode: 'exam', qids, minutes: Math.max(0, S.toInt(view.querySelector('#min').value)), status });
@@ -1870,40 +2055,148 @@ window.S = window.S || {};
     };
   };
 
-  /* نسخهٔ چاپی: چاپ مرورگر بهترین رندر فارسی را می‌دهد (Save as PDF) */
+  /* نسخهٔ چاپی: صفحه‌های A4 طبق قالب آزمون آزمایشی؛ چاپ مرورگر بهترین رندر فارسی را می‌دهد (Save as PDF) */
   const prefs = { omr: true, key: false, exp: false };
+  const LOGO = 'data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAQDAwMDAgQDAwMEBAQFBgoGBgUFBgwICQcKDgwPDg4MDQ0PERYTDxAVEQ0NExoTFRcYGRkZDxIbHRsYHRYYGRj/2wBDAQQEBAYFBgsGBgsYEA0QGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBgYGBj/wAARCADAAMADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD4vooorubscSTbsgo/GinBayc29jZU0twCinbVoApwHFTdsdkJtX0pfLX0pwHFOAqlcWgzyk9KXyo/SpAtLtp6k6EflJ/dFL5Sf3RUm2jbRcRH5Sf3RSGKP+7Uu2grQBCYo/Sk8pPSpttNK0ajViLy1HQUm1fSpSKYVqdSlYZtXtTCo7GpCMU3FK7HZMZRSkYNJVKfRkyp9gooorUxEJxSUMeaBmsZu7sb042VxwFO59aQHinAHNSW2OAp4FNHWngZqrGbYoBp4FAp1UTcMUY96WlAqkibiUfgadg0YPrRYXMN/OinYPrRj2osHMMx70hBpxFHtQ0NMjIphBqU00ipKuREUwjHIqQ/SmnpUtFpkZphFPPFNPNTYtMaKdTDmnKcitIS6GVSPUZnJNPGBUa9aePU1ma3HjrUg60wCnqKpIhseBUgFMUCpAKozbFpw69DU+nadfatqtvpml2k15e3Mgigt4ULvI5OAoA6mvuX4N/sUaLYWFvrvxcY6lfMA66FBKVt4PaZ15kb1AIUe9O9ibXPhq0tbm+n8iytZ7qX/nnBG0jfkoJrXHg7xgRkeEtfx/2Dpv8A4mv180Lw54d8L6clh4b0LTtItkGFisbZIQP++Rz+NavmN/ff/vo0uZ9h8i7n44f8Ib4v/wChS1//AMF0/wD8TS/8Ib4v7+E9e/8ABdP/APEV+xvmt/ff/vo0hlf++/8A30afM+wuWPc/HP8A4Q3xh/0KWvf+C6f/AOIpP+EN8X/9Clr/AP4Lpv8A4mv2M85/77/99Gk85/8Ano//AH0ad32FZdz8cz4M8Yf9Cjr5/wC4dN/8TTT4M8Yf9Cjr/wD4Lpv/AImv2N85/wDno/8A30aaZn/56P8A99GjUPdR+OJ8G+MR/wAyjr//AILZ/wD4mql/4e8QaZa/adS0DVbKDIXzbqzliTJ6DcygZr9mPOf/AJ6P/wB9GvOPj4sd1+zD48iuFEyDRZ3CyfMAwGQcHuCAQaTTGpI/Jo+9RkVKRUbCkWmRmoz1qQimEVDRaYxqRT82KU+1NUfvKFuVLWLEFPApg6mnigGSLUoFRLUoqkZtjwKeM00Vp+H9JfXvFul6HHndf3kNoMf7bhf61SM2z7k/Yy+DFrovhGP4ra/aK+q6kpGlrIufs1v0Mg9Gfnnsv1r623iszS7C10bRLPSLGNYrWzgS3hRRgKqKFA/IVb3irUCHMnL0nmVAXppeq5Cecn30hf3qDfSF/emoE85PvpC/vVfzBSGSnyE85PvpN9QGQ0m81XILnJ/Mrz346v8A8Y0ePP8AsCXP/oNd0X9689+Oj/8AGNPjv/sCXH/oNKUdAjPVH5UGmEVIaYa52dSZEw4qM9alaom61LNExhHNNX74pTTV++KlblvYQdaeKjU4p4NCBky1KvSoVqYVaM5EgNdl8J54rb48eDLicjyk1q0LZ/66gVxgqzZ3k2nX8GoW7bZbaVZ0I7MjBh/KritTKXkfsqZOT9aTefSuW8FeLbLxj8P9J8TWMivFfWySnBztbHzA/Q5rdNwK7PZvY4Paot7zTS/vVM3A9aYbgetUqTJdVF4uPWm+YvrWebj3phuOvNWqLIdZGkZgO9MM49azTce9MNx71aoEOujSNx7003PNZhuOvNRm596tUCHiDTNz715/8cLjP7N/jkZ66NP/ACFdUbgc81wPxrnB/Z18bDPXR5x+goqULQYoV7zSPzMamGnseajJGK8do9xDGqJulStULVDNERtSKfnAoY4NIpzIKS3LewgIpw61EvepAecUkNky9KlBqFfWpQatGTJQeKeOeO1RrUgq0Zs+mf2VfjhF4VaXwH4kudunh90MrH/Ug9H/AN3s3pwa+3UvY5YUlikV43AZWU5DA9CD3FfkLItzFcRX2nzNBeW53RyKcfga96+E37TureHIY9H1OaNY1ODZXhIhJ9Y36xk+nSvWwtWFRKE3aX4P/gnj4ujUpt1KavHr3X/APv8ANz71Gbn3rxnSP2gvB2oWyPfQ31gxHJCCeP8ABlP9K1/+F0fD4/8AMcf/AMBpP8K9JYWXY8t4uPc9Ma596YbnnOa80Pxn+H/bXG/8BpP8KYfjL4Ax/wAhxv8AwGk/wq1hX2IeKXc9LNz70w3PPWvNT8ZPAB/5jjf+A0n+FN/4XF4CP/Mbb/wHk/wq1hn2IeJXc9JNz70w3PvXm5+MHgE/8xxv/AeT/Ck/4W94BP8AzHG/8B5P8KtYd9jN4jzPRTc89a4T4zXG79nvxmuf+YTN/Sqn/C3fAH/Qbb/wHk/wri/i18U/B1/8EfE+nadqMl1dXVg8EcawsvLEDJJAAAqK1G1OWnQuhWvUjr1R8PN1NRtT2OWNRtXyDPtEMY1Ex54qRjULcHFSzRDG60LjzRSE0if65alblvYYp+Y08HBqFT8xqQHjNShsmU1MpqurVKrVaM2Tqa6DwV4dbxh8R9C8Krci2OqX8Nn55Xd5YdgC2O+BniucU8V33wWfb+0Z4Gb01u2/9Dq0ZM+xV/Ya+GaoA3ifxQxHU74Rk+uNtQ3P7CPwoul/feIvE+4dGEkIP/oFfSrXYyeaha7HrXasLdanC8VZ6HzfafsOfDnT8Cy8c+NbcDtHcRAfltq8f2OvBw/5qL45/wDAmH/4ivfmux61E12PWt4YeUVaLf3swniYyd5JP5I8DP7H3g8f81F8c/8AgTD/APEU3/hkHweP+aieOf8AwJh/+Ir3hrsetRNdj1rZUJ/zP72YPEQ/lX3I8JP7InhAf81D8cf+BMX/AMRTT+yP4QH/ADULxx/4Exf/ABFe5tdjFRNdj1rRYeT+0/vZk8VFdF9y/wAjwmf9kfws8LLD8R/G8T9nM0LY/DZXmfjT9kj4m2EEl14E+JraztGRZaj/AKLK3sHGUJ+uK+vWux61E12PWreDlJfE182Sscov4U/kj8s9ftvij4X12bRvEN5qem38Jw9vcsVYe445B7EcGspr/wAT3TJFqWszz24YM0bSEhsdOK/Sn4lfD7wz8TvCr6Rr0AW4jUmz1GNR51o/qp7r6oeD7Hmvz18Y+FNX8EeNL7wzrkQS7tHxvX7kqHlZEPdWHI/LtXmYqjWo6Sk2n5nqYTEUa+sYpNeRhk8VGTTmNRMec1wnoIaxqJjT2aoWaoZqhKSP/XignikiObhfxqVuU9iEH5jUqnNVwfmNSqfepRTJQalVqgzzmnqwz1q0yGiwpruvg4+39oPwU3prNsf/AB+uCDe9dr8I32/Hnwcc9NYt/wD0OtafxIwqaRbP1Fa85PNRNd+9Y7XYyRmomu/9qvro4Y+MlizYa7461E1371jtdj+9ULXY9a2jhjF4o2WvPeomvPesZrwf3qha9H96tY4YxeKZtNd+9RNef7VYrXo9aha+960WHRk8Qzba796ia8x3rCa+/wBqoWvufvVqqCMnXZute+9fPH7VXhaDVfA9j40toh9s0uZba4YDl7eQ4Gf918f99mvZHvR/eri/io8d78EvFdtIQQdMlcZ7FcMD+aiubH4VTw812V/uOvLsU6eJg+7t958Ks1RsaGbk0xm96+EZ+gxQjNUZPNBPNNyB1qGzRIRmogOblfxqNj7063P+lL+P8qlbop7MgzzT1NQn7x+tOBqUWWVPFOyM1ApqQGqTIZMGrsfhY+z44eEX9NWtz/4/XFZrq/ho+34yeFmz01SA/wDj9bUX78fVGFbSnL0Z+jb33PWoWvuOtYLXvXmoGvv9qv0pUT8ulV1N974/3qge+4+9WC97/tVA16P71aKkQ6pvvff7VQtff7VYD3o/vVC19/tVaokOqbz33vULX3+1WC17/tVA16M/eq1SIdQ33vv9qoWvv9qsBr4f3qha+HqatUiHUN5r7/arh/i1rcdj8FvETO4BuLYWie7SOFH6bvyrTe+9Ca8F+PHjJL67sfCdnMGSCQ3N0VOQXAwo/DP55rzs3qxw+Fm3u1ZfM9PJqMsRi4JbJ3fyPHi3JqNmppPvSE1+atn6ckGRTGNDGoyalstAxp9qc3afj/KoGNSWn/H4n4/ypJ6oqWzICTuP1oBpZhsuHXHQ0zNS9xolDVIrVXDU8NTTE0WAeK6X4fSeX8V/DbZxjUoT/wCPiuVD1YtL2Sxv4b6MtvgkWVdpwcqc8H8K1pS5ZqT7mNWDlBxXVH3699yfmqFr7/ar5VX486jtGdS1POO8cZ/Wg/He/P8AzEdS/wC/UdfoKz7B/wAx+ePh7G/yn1G9+P71RNf/AO1XzB/wvS+PXUNS/wC/UdJ/wvK8P/L/AKj/AN+o6tZ/g/5iXw7jex9Mtf8A+1ULX3+1XzWfjhdd73UP+/UdIfjdcH/l71D/AL9R01xBg/5if9XMb2Po9r7/AGqga+GfvV87f8LsnPW71D/v1HSf8Lql/wCfm+P/AGyjqlxFgu5P+reN7H0I98P71Qy3wSMyuwRB1djgD8TXz/J8aZth23F+T6COMfrXOat8S9Z1XK20UhJ6SXMhkI+g6Coq8TYSEbx1ZrR4Wxc5Wnoj2Hxv8UbLRNLkjsJt87gqsi8E+yf/ABXbtXz7LdXN9ey394xM0x3H/ZHYVA5uLm6N3fzvPOx6sc4p+418ZmWaVcdO8tlsj7TLcrpYGHLDVvdjiaaWppaoy9eWz1EhzMaYWpC1MLVLZaQuamsyftifj/Kq+as2HzXefQGiG6FLZj9Qiw4mHQ8GqORW5LGssRRhkGsSWNoZTG/Ud/WrqRs7k05XVhMinBqZRWRoShqeGFQA04GncViULF3Rfyp2yL/nmn5VEDTg1UmS0SbIv+eaflS7Iv8Anmn5UzdSg+tO6FYeEi/55r+VGyH+4n5U3IoyKNBWHbIf+eaflSbIf+eaflSZFGRRoFhdkWeEX8qMgdBimE+lIWpXHYk3DFNLioy1NJobGkPLCmlhTCabnNTcpIeWpuRSUUhi5rS0+PbEZD/EcD6VQgiaeYIv4n0raVQkYVRgAYFa0o9TKrLSw6q9zbJcR4PDDo3pViitmrmKdjAlieGTZIMH+dMrekiSVNsihhWfNpjgkwsG/wBlutYSptbG8aie5Rop729yhw0LfgM0zZL/AM83/wC+TUWZd0KGxTt1M2yf3G/I0bZP7j/98mizC6JN3vS7qi2yf3H/AO+TS4k/uP8AkaeoaEm40u6o8Sf3H/75NGJP7j/98mjUWhJupNxpmJP7j/8AfJpMSf3H/I0BoSbqQt70zbJ/cf8AI0m2T+4//fJpaj0HbqTNJtk/uN/3yaNsn9xvyNFmF0FFGyU/8s3/ACNSJbXL/dhb6niizC6I6fFDJNJsjGfU9hVyHTGJzM+B/dX/ABrQjiSJNqKFFaRpt7kSqJbEdtbpbx7RyT1PrU9FFbpWOdu5/9k=';
   S.views.print = (view, params, id) => {
     const x = st.get('sessions', id);
     if (!x) return S.go('#/exam');
     const qs = x.qids.map(i => st.get('questions', i)).filter(Boolean);
     // سؤال‌های تصویری معمولاً به پهنای کل صفحه‌اند و در دو ستون ریز می‌شوند
     const opts = { cols: !qs.some(q => q.image), ...prefs };
-    const omr = key => `<div class="omr">${qs.map((q, i) => `<div><b>${S.fa(i + 1)}.</b>${[0, 1, 2, 3].map(c => `<i class="${key && q.correct === c ? 'k' : ''}">${S.fa(c + 1)}</i>`).join('')}</div>`).join('')}</div>`;
+    const fa = S.fa, mins = n => n ? fa(n) : '[--]';
+    let run = 0;
+
+    // بخش‌ها: سؤال‌های پشت‌سرهمِ یک درس؛ در ترتیب تصادفی همه در یک بخش
+    const subject = q => { let n = st.get('nodes', q.topicId); while (n && n.parentId) n = st.get('nodes', n.parentId); return n?.name || 'سؤال‌ها'; };
+    let sections = [];
+    qs.forEach((q, i) => {
+      const name = subject(q), last = sections[sections.length - 1];
+      if (last && last.name === name) last.to = i; else sections.push({ name, from: i, to: i });
+    });
+    if (sections.length > new Set(sections.map(s => s.name)).size) sections = [{ name: 'دروس ترکیبی', from: 0, to: qs.length - 1 }];
+    let used = 0, done = 0;
+    sections.forEach(s => { done += s.to - s.from + 1; const upto = Math.round(x.minutes * done / qs.length); s.time = upto - used; used = upto; });
+
+    const brand = sub => `<header class="a4-top"><div class="a4-brand"><img src="${LOGO}" alt=""><b>Studious</b><span>آزمون آزمایشی کنکور${sub}</span></div><em>دفترچه ${fa(1)}</em></header>`;
+    const field = (label, span) => `<div class="a4-field" style="grid-column:span ${span}">${label}</div>`;
+
+    const cover = () => {
+      const stat = (label, value) => `<div><small>${label}</small><b>${value}</b></div>`;
+      return `<section class="pg a4-cover">
+        <div class="a4-hero"><div class="a4-logo"><img src="${LOGO}" alt=""><div><b>Studious</b><span>یادت باشد چرا شروع کردی...</span></div></div><div class="a4-book">دفترچه<b>${fa(1)}</b></div></div>
+        <div class="a4-pad">
+          <h2>${S.esc(x.title)}</h2><p class="a4-wish">با آرزوی موفقیت...</p>
+          <div class="a4-stats">${stat('مدت آزمون', x.minutes ? fa(x.minutes) + ' دقیقه' : 'آزاد')}${stat('تعداد سؤال', fa(qs.length))}${stat('نمرهٔ کل', fa(100))}${stat('تاریخ آزمون', S.date(x.createdAt, { month: 'long', day: 'numeric' }))}</div>
+          <h3>مشخصات داوطلب</h3>
+          <div class="a4-fields">${field('نام و نام خانوادگی', 4)}${field('شمارهٔ داوطلبی', 2)}${field('شمارهٔ صندلی', 2)}${field('حوزهٔ آزمون', 2)}${field('امضا', 2)}</div>
+          <h3>دروس آزمون</h3>
+          <table><thead><tr><th>ردیف</th><th>درس</th><th>سؤالات</th><th>زمان</th></tr></thead><tbody>${sections.map((s, i) => `<tr><td>${fa(i + 1)}</td><td>${S.esc(s.name)}</td><td>${fa(s.from + 1)} تا ${fa(s.to + 1)}</td><td>${mins(s.time)} دقیقه</td></tr>`).join('')}</tbody></table>
+        </div>
+        <footer><span>آزمون<br>آزمایشی<br>Studious</span><span>موفق باشید</span></footer>
+      </section>`;
+    };
+
     const choices = q => {
       if (q.choices.every(c => !c)) return '';   // گزینه‌ها داخل تصویرند
       const long = q.choices.some(c => c.length > 28);
-      return `<div class="p-choices ${long ? 'one' : ''}">${q.choices.map((c, i) => `<div><b>${S.fa(i + 1)})</b><span dir="auto">${S.esc(c)}</span></div>`).join('')}</div>`;
+      return `<div class="p-choices ${long ? 'one' : ''}">${q.choices.map((c, i) => `<div><b>${fa(i + 1)})</b><span dir="auto">${S.esc(c)}</span></div>`).join('')}</div>`;
     };
+    const question = (q, i) => `<div class="p-q"><b>${fa(i + 1)}. </b>${q.text ? `<div class="q-text" dir="auto">${S.esc(q.text)}</div>` : ''}${q.image ? `<img src="${S.esc(q.image)}" alt="سؤال ${fa(i + 1)}">` : ''}${choices(q)}</div>`;
+    const banner = (title, note) => `<div class="a4-band"><b>${title}</b><span>${note}</span></div>`;
+
+    // چیدن بلوک‌ها در صفحه‌ها؛ بلوکی که جا نشود به ستون یا صفحهٔ بعد می‌رود
+    function flow(root, groups, sub, two) {
+      let body, cols, c;
+      const page = () => {
+        root.insertAdjacentHTML('beforeend', `<section class="pg">${brand(sub)}<div class="a4-body"></div><div class="a4-num"></div></section>`);
+        body = root.lastElementChild.querySelector('.a4-body');
+        cols = null;
+      };
+      const columns = () => {
+        body.insertAdjacentHTML('beforeend', `<div class="a4-cols ${two ? 'two' : ''}"><div></div>${two ? '<div></div>' : ''}</div>`);
+        cols = body.lastElementChild; c = 0;
+      };
+      const over = () => { const col = cols.children[c]; return col.scrollHeight > col.clientHeight + 1; };
+      page();
+      groups.forEach(g => {
+        if (cols && body.clientHeight - cols.offsetTop - Math.max(...[...cols.children].map(d => d.lastElementChild ? d.lastElementChild.offsetTop + d.lastElementChild.offsetHeight - cols.offsetTop : 0)) < 260) page();
+        else if (cols) { cols.style.flex = 'none'; cols = null; }
+        body.insertAdjacentHTML('beforeend', g.head);
+        columns();
+        g.blocks.forEach(html => {
+          const t = document.createElement('template'); t.innerHTML = html.trim();
+          const el = t.content.firstChild;
+          cols.children[c].append(el);
+          if (!over()) return;
+          if (cols.children[c].children.length > 1) {
+            el.remove();
+            if (c + 1 < cols.children.length) c++; else { page(); columns(); }
+            cols.children[c].append(el);
+          }
+          for (let z = .95; over() && z > .3; z -= .05) el.style.zoom = z;   // سؤالِ بلندتر از یک ستون
+        });
+      });
+    }
+
+    function answers(key) {
+      let html = '';
+      for (let p = 0; p < qs.length; p += 120) {
+        const cells = qs.slice(p, p + 120);
+        const col = n => `<div>${cells.slice(n * 30, n * 30 + 30).map((q, i) => `<p><b>${fa(p + n * 30 + i + 1)}</b>${[0, 1, 2, 3].map(k => `<i class="${key && q.correct === k ? 'k' : ''}">${fa(k + 1)}</i>`).join('')}</p>`).join('')}</div>`;
+        const title = key ? 'کلید آزمون' : 'پاسخ‌برگ';
+        html += `<section class="pg">${brand(' · ' + title)}<h2>${title}</h2>
+          ${key ? '' : `<div class="a4-fields">${field('نام و نام خانوادگی', 3)}${field('شمارهٔ داوطلبی', 2)}${field('کد دفترچه', 1)}</div>
+          <div class="a4-hint"><span>فقط یک دایره را کامل پر کنید. برای تغییر پاسخ، خوب پاک کنید.</span><span>درست ● &nbsp; نادرست ⊗</span></div>`}
+          <div class="a4-omr">${[0, 1, 2, 3].filter(n => n * 30 < cells.length).map(col).join('')}</div><div class="a4-num"></div></section>`;
+      }
+      return html;
+    }
+
+    async function layout() {
+      const token = ++run, root = view.querySelector('#a4');
+      if (document.fonts) await Promise.all([400, 700, 800].map(w => document.fonts.load(w + ' 14px Vazirmatn', 'آزمون').catch(() => {})));
+      await Promise.all(qs.flatMap(q => [q.image, ...(opts.exp ? q.explanation?.images || [] : [])]).filter(Boolean).map(src => { const i = new Image(); i.src = src; return i.decode().catch(() => {}); }));
+      if (token !== run || !root.isConnected) return false;
+      root.style.zoom = 1;
+      root.innerHTML = cover();
+      flow(root, sections.map((s, n) => ({
+        head: banner(`بخش ${fa(n + 1)} · ${S.esc(s.name)}`, `سؤالات ${fa(s.from + 1)} تا ${fa(s.to + 1)} · زمان پیشنهادی ${mins(s.time)} دقیقه`),
+        blocks: qs.slice(s.from, s.to + 1).map((q, i) => question(q, s.from + i))
+      })), '', opts.cols);
+      if (opts.omr) root.insertAdjacentHTML('beforeend', answers(false));
+      if (opts.key) root.insertAdjacentHTML('beforeend', answers(true));
+      if (opts.exp) flow(root, [{ head: banner('پاسخ تشریحی', `${fa(qs.length)} سؤال`), blocks: qs.flatMap((q, i) => [
+        `<div class="p-q"><b>${fa(i + 1)}) ${q.correct === null ? 'بدون کلید' : 'گزینهٔ ' + fa(q.correct + 1)}</b></div>`,
+        ...(q.explanation?.text || '').split(/\n+/).filter(t => t.trim()).map(t => `<div class="p-q note-text" dir="auto">${S.esc(t)}</div>`),
+        ...(q.explanation?.images || []).map(src => `<div class="p-q"><img src="${S.esc(src)}" alt="نمودار حل"></div>`)
+      ]) }], ' · پاسخ تشریحی', opts.cols);
+      await Promise.all([...root.querySelectorAll('img')].map(i => i.decode().catch(() => {})));
+      root.querySelectorAll('.a4-num').forEach((n, i) => n.textContent = fa(i + 1));
+      fit();
+      return true;
+    }
+    function fit() {   // پیش‌نمایش روی صفحهٔ کوچک؛ در چاپ همیشه اندازهٔ واقعی است
+      const root = view.querySelector('#a4');
+      if (root) root.style.zoom = Math.min(1, root.parentElement.clientWidth / 794);
+    }
+
     function draw() {
-      view.innerHTML = `<div class="noprint">${S.head('نسخهٔ چاپی', 'دکمهٔ چاپ را بزن و در پنجرهٔ چاپ «Save as PDF» را انتخاب کن.',
+      view.innerHTML = `<div class="noprint">${S.head('نسخهٔ چاپی', 'دکمهٔ چاپ را بزن، «Save as PDF» و اندازهٔ کاغذ A4 را انتخاب کن.',
         `<button class="btn primary" id="print">${S.icon('print')} چاپ / ذخیرهٔ PDF</button><button class="btn" id="take">${S.icon('play')} حل در برنامه</button>`)}
         <div class="checks card">${[['cols', 'دو ستونه'], ['omr', 'پاسخ‌برگ'], ['key', 'کلید'], ['exp', 'پاسخ تشریحی']].map(([k, l]) => `<label class="check"><input type="checkbox" data-o="${k}" ${opts[k] ? 'checked' : ''}>${l}</label>`).join('')}</div></div>
-      <article class="sheet-a4">
-        <header class="p-head"><h2>${S.esc(x.title)}</h2><span>نام و نام خانوادگی: ........................</span><span>تعداد سؤال: ${S.fa(qs.length)}</span><span>زمان: ${x.minutes ? S.fa(x.minutes) + ' دقیقه' : '..........'}</span><span>تاریخ: ${S.date(x.createdAt)}</span></header>
-        <div class="p-cols ${opts.cols ? 'two-col' : ''}">${qs.map((q, i) => `<div class="p-q"><b>${S.fa(i + 1)}. </b>${q.text ? `<div class="q-text" dir="auto">${S.esc(q.text)}</div>` : ''}${q.image ? `<img src="${S.esc(q.image)}" alt="سؤال ${S.fa(i + 1)}">` : ''}${choices(q)}</div>`).join('')}</div>
-        ${opts.omr ? `<section class="p-break"><h2>پاسخ‌برگ</h2>${omr(false)}</section>` : ''}
-        ${opts.key ? `<section class="p-break"><h2>کلید آزمون</h2>${omr(true)}</section>` : ''}
-        ${opts.exp ? `<section class="p-break"><h2>پاسخ تشریحی</h2>${qs.map((q, i) => `<div class="p-q"><b>${S.fa(i + 1)}) گزینهٔ ${S.fa(q.correct + 1)}</b>${q.explanation?.text ? `<div class="note-text">${S.esc(q.explanation.text)}</div>` : ''}${(q.explanation?.images || []).map(s => `<img src="${S.esc(s)}" alt="نمودار حل">`).join('')}</div>`).join('')}</section>` : ''}
-      </article>`;
+      <div class="a4-wrap"><div id="a4"></div></div>`;
       view.querySelectorAll('[data-o]').forEach(i => i.onchange = () => { opts[i.dataset.o] = i.checked; if (i.dataset.o !== 'cols') prefs[i.dataset.o] = i.checked; draw(); });
+      const ready = layout();
       view.querySelector('#print').onclick = async () => {
-        await Promise.all([...view.querySelectorAll('.sheet-a4 img')].map(i => i.decode().catch(() => {})));
+        await ready;
         const old = document.title; document.title = x.title; window.print(); document.title = old;
       };
       view.querySelector('#take').onclick = async () => {
         if (x.status === 'ready') { await st.put('sessions', { ...x, status: 'active', startedAt: Date.now() }); S.go('#/session/' + x.id); }
         else S.startSession({ title: x.title, mode: x.mode, qids: x.qids, minutes: x.minutes });
       };
+      window.onresize = fit;
     }
     draw();
   };
@@ -2255,12 +2548,21 @@ window.S = window.S || {};
 (function (S) {
   const st = S.store;
   let doc = null, fileName = '', pageNo = 1, topicId = null;
-  const draft = () => st.meta('importDraft', []);
+  const draft = () => { const x = st.meta('importDraft', []); return Array.isArray(x) ? x : []; };
   const setDraft = list => st.setMeta('importDraft', list);
-  const entry = c => ({
-    id: S.uid(), include: true, mode: c.lettered && c.text && c.choices.every(Boolean) ? 'text' : 'image', lettered: !!c.lettered, image: c.image || null, text: c.text || '',
-    choices: c.choices || ['', '', '', ''], correct: null, difficulty: 2, explanation: '', expImages: [], number: c.number || null
+  const learning = () => st.meta('importLearning', {});
+  const preferredEngine = () => {
+    const stats = learning();
+    const ranked = Object.entries(stats).filter(([, v]) => (v.accepted || 0) + (v.rejected || 0) >= 3)
+      .sort((a, b) => ((b[1].accepted || 0) / ((b[1].accepted || 0) + (b[1].rejected || 0))) - ((a[1].accepted || 0) / ((a[1].accepted || 0) + (a[1].rejected || 0))));
+    return ranked[0]?.[0] || 'layout';
+  };
+  const entry = (c, engine = 'manual') => ({
+    id: S.uid(), include: true, touched: false, sourceEngine: engine, sourcePage: c.page || null,
+    mode: c.lettered && c.text && c.choices?.length === 4 && c.choices.every(Boolean) ? 'text' : 'image', lettered: !!c.lettered, image: c.image || null, text: c.text || '',
+    choices: Array.isArray(c.choices) && c.choices.length === 4 ? c.choices : ['', '', '', ''], correct: null, difficulty: 2, explanation: '', expImages: [], number: c.number || null
   });
+  const fingerprint = d => { const image = d.image || '', mid = Math.floor(image.length / 2); return [d.sourcePage || '', d.number || '', S.norm(d.text || ''), image.length, image.slice(100, 180), image.slice(mid, mid + 80), image.slice(-100)].join('|'); };
 
   S.views.import = view => {
     view.innerHTML = S.head('ورود سؤال از PDF', 'سؤال‌ها جدا می‌شوند؛ تو بازبینی می‌کنی و پاسخ درست و توضیح را وارد می‌کنی.') + `
@@ -2272,7 +2574,7 @@ window.S = window.S || {};
             <label class="row">از صفحهٔ <input class="input count" id="from" inputmode="numeric"></label>
             <label class="row">تا <input class="input count" id="to" inputmode="numeric"></label>
             <select class="input auto" id="cols"><option value="0">تعداد ستون: خودکار</option><option value="1">یک ستونه</option><option value="2">دو ستونه</option></select>
-            <select class="input auto" id="engine">${S.recognizers.map(r => `<option value="${r.id}">${S.esc(r.name)}</option>`).join('')}</select>
+            <select class="input auto" id="engine">${S.recognizers.map(r => `<option value="${r.id}" ${r.id === preferredEngine() ? 'selected' : ''}>${S.esc(r.name)}</option>`).join('')}</select>
             <button class="btn primary" id="detect">تشخیص سؤال‌ها</button>
           </div>
           <p class="muted small" id="status">اگر نتیجه درست نبود یا PDF اسکن‌شده است، روش «فاصلهٔ سفید» یا برش دستی را امتحان کن.</p>
@@ -2305,7 +2607,7 @@ window.S = window.S || {};
     function cropButtons() { $('#addcrop').disabled = !rect; $('#joincrop').disabled = !rect || !draft().length; }
     const cut = () => S.cropCanvas(canvas, rect.x, rect.y, rect.w, rect.h);
     function reset() { rect = null; const b = view.querySelector('.cropper .sel'); if (b) b.hidden = true; cropButtons(); }
-    $('#addcrop').onclick = async () => { const image = cut().toDataURL('image/jpeg', 0.9); reset(); await setDraft([...draft(), entry({ image })]); review(); S.toast('سؤال به فهرست بازبینی اضافه شد', 'good'); };
+    $('#addcrop').onclick = async () => { const image = cut().toDataURL('image/jpeg', 0.9); reset(); await setDraft([...draft(), entry({ image, page: pageNo }, 'manual')]); review(); S.toast('سؤال به فهرست بازبینی اضافه شد', 'good'); };
     $('#joincrop').onclick = async () => {
       const piece = cut(), list = draft(), last = list[list.length - 1]; reset();
       const prev = last.image ? await S.loadImage(last.image) : { width: 0, height: 0 };
@@ -2321,6 +2623,8 @@ window.S = window.S || {};
     };
     $('#pdf').onchange = async e => {
       const f = e.target.files[0]; if (!f) return;
+      if (f.type !== 'application/pdf' && !/\.pdf$/i.test(f.name)) { S.toast('لطفاً یک فایل PDF معتبر انتخاب کن', 'bad'); e.target.value = ''; return; }
+      if (f.size > 150 * 1024 * 1024) { S.toast('حجم فایل بیش از ۱۵۰ مگابایت است؛ فایل کوچک‌تری انتخاب کن', 'bad'); e.target.value = ''; return; }
       try {
         if (doc) doc.loadingTask.destroy();
         $('#fname').textContent = 'در حال بازکردن…';
@@ -2335,17 +2639,26 @@ window.S = window.S || {};
       const from = Math.max(1, S.toInt($('#from').value, 1)), to = Math.min(doc.numPages, S.toInt($('#to').value, doc.numPages));
       if (from > to) return S.toast('بازهٔ صفحه‌ها درست نیست', 'bad');
       btn.disabled = true;
+      const engine = S.recognizers.find(r => r.id === $('#engine').value);
       try {
-        const engine = S.recognizers.find(r => r.id === $('#engine').value);
+        if (!engine || !doc) throw new Error('موتور تشخیص یا فایل PDF در دسترس نیست');
         const found = await engine.run(doc, { from, to, columns: +$('#cols').value, onProgress: p => status.textContent = `در حال بررسی صفحهٔ ${S.fa(p)}…` });
-        if (!found.length) status.textContent = 'سؤالی تشخیص داده نشد (احتمالاً PDF اسکن‌شده است یا شماره‌گذاری ندارد). از برش دستی استفاده کن.';
+        const existing = draft(), seen = new Set(existing.map(fingerprint));
+        const additions = [];
+        for (const candidate of (Array.isArray(found) ? found : [])) {
+          if (!candidate || (!candidate.image && !String(candidate.text || '').trim())) continue;
+          const d = entry(candidate, engine.id), key = fingerprint(d);
+          if (seen.has(key)) continue;
+          seen.add(key); additions.push(d);
+        }
+        if (!additions.length) status.textContent = found?.length ? 'سؤال تازه‌ای پیدا نشد؛ نتیجه‌های تکراری یا خالی نادیده گرفته شدند.' : 'سؤالی تشخیص داده نشد (احتمالاً PDF اسکن‌شده است یا شماره‌گذاری ندارد). از برش دستی استفاده کن.';
         else {
-          await setDraft([...draft(), ...found.map(entry)]);
-          status.textContent = `${S.fa(found.length)} سؤال جدا شد. پایین صفحه بازبینی کن.`;
+          await setDraft([...existing, ...additions]);
+          status.textContent = `${S.fa(additions.length)} سؤال تازه جدا شد${additions.length !== found.length ? `؛ ${S.fa(found.length - additions.length)} مورد تکراری یا خالی کنار گذاشته شد` : ''}. پایین صفحه بازبینی کن.`;
           review();
         }
-      } catch (err) { console.error(err); status.textContent = 'پردازش ناموفق بود. بازهٔ کوتاه‌تری امتحان کن یا برش دستی را به‌کار ببر.'; }
-      btn.disabled = false;
+      } catch (err) { console.error(err); status.textContent = err?.message || 'پردازش ناموفق بود. بازهٔ کوتاه‌تری امتحان کن یا برش دستی را به‌کار ببر.'; }
+      finally { btn.disabled = false; }
     };
 
     /* فهرست بازبینی — در پایگاه داده می‌ماند تا با رفرش از بین نرود */
@@ -2353,12 +2666,12 @@ window.S = window.S || {};
       const list = draft(), host = $('#review');
       if (!list.length) { host.innerHTML = ''; return; }
       host.innerHTML = `<section class="card"><div class="row between wrap"><h2>بازبینی ${S.fa(list.length)} سؤال</h2><button class="btn small danger" id="clear">دورریختن همه</button></div>
-          <p class="muted small">در حالت «تصویری» ظاهر اصلی سؤال و نمودارها حفظ می‌شود. حالت «متنی» را فقط وقتی انتخاب کن که متن استخراج‌شده درست باشد.</p><div id="dcat"></div>
+          <p class="muted small">در حالت «تصویری» ظاهر اصلی سؤال و نمودارها حفظ می‌شود. حالت «متنی» را فقط وقتی انتخاب کن که متن استخراج‌شده درست باشد. انتخاب و ردکردن دستی سؤال‌ها برای بهبود پیشنهاد تشخیص‌های بعدی ذخیره می‌شود.</p><div class="row wrap"><button class="btn small" id="selectall">انتخاب همه</button><button class="btn small" id="selectnone">لغو انتخاب همه</button><span class="muted small">انتخاب‌شده: <b id="selectedcount">0</b></span></div><div id="dcat"></div>
           <h3 style="margin-top:14px">وارد کردن یکجای کلیدها</h3>
           <p class="muted small">کلید سؤال‌ها را پشت‌سرهم بنویس (مثلاً ۳۱۴۲۲۱۴۳) و دکمه را بزن. کلید به‌ترتیب روی سؤال‌های زیر اعمال می‌شود. فقط ارقام ۱ تا ۴؛ فاصله و خط تیره نادیده گرفته می‌شود.</p>
           <div class="row wrap"><textarea class="input" id="keys" rows="2" dir="ltr" inputmode="numeric" placeholder="3142214..." style="flex:1;min-width:220px"></textarea><button class="btn primary" id="applykeys">اعمال کلیدها</button></div></section>` +
         list.map((d, i) => `<article class="card" data-d="${d.id}">
-          <div class="q-meta"><label class="row"><input type="checkbox" data-k="include" ${d.include ? 'checked' : ''}><b>سؤال ${S.fa(d.number || i + 1)}</b></label>
+          <div class="q-meta"><label class="row"><input type="checkbox" data-k="include" ${d.include ? 'checked' : ''}><b>سؤال ${S.fa(d.number || i + 1)}</b></label><span class="badge">${d.sourceEngine === 'manual' ? 'برش دستی' : d.sourceEngine === 'gaps' ? 'فاصلهٔ سفید' : 'چیدمان'}${d.sourcePage ? ` · صفحه ${S.fa(d.sourcePage)}` : ''}</span>
             <select class="input auto" data-k="mode"><option value="image" ${d.mode === 'image' ? 'selected' : ''}>تصویری</option><option value="text" ${d.mode === 'text' ? 'selected' : ''}>متنی</option></select>
             <select class="input auto" data-k="difficulty">${Object.entries(S.DIFF).map(([v, l]) => `<option value="${v}" ${d.difficulty === +v ? 'selected' : ''}>${l}</option>`).join('')}</select>
             <span style="flex:1"></span><button class="iconbtn" data-drop title="حذف">${S.icon('trash')}</button></div>
@@ -2373,6 +2686,8 @@ window.S = window.S || {};
           <label class="btn small">${S.icon('up')} افزودن عکس پاسخ<input type="file" data-expadd accept="image/*" multiple hidden></label></article>`).join('') +
         '<div class="sticky-actions"><button class="btn primary" id="saveall">افزودن انتخاب‌شده‌ها به بانک</button><span class="muted small">سؤال بدون کلید ذخیره می‌شود ولی وارد آزمون نمی‌شود.</span></div>';
       const picker = S.catPicker(host.querySelector('#dcat'), { value: topicId, onChange: v => topicId = v });
+      const updateSelected = () => { const n = host.querySelector('#selectedcount'); if (n) n.textContent = S.fa(list.filter(x => x.include).length); };
+      updateSelected();
       const find = el => list.find(d => d.id === el.closest('[data-d]').dataset.d);
       host.onchange = async e => {
         const t = e.target; if (!t.closest('[data-d]')) return;
@@ -2383,13 +2698,14 @@ window.S = window.S || {};
           await setDraft(list); review(); return;
         }
         if (t.dataset.ch !== undefined) d.choices[+t.dataset.ch] = t.value;
-        else if (k === 'include') d.include = t.checked;
+        else if (k === 'include') { d.include = t.checked; d.touched = true; updateSelected(); }
         else if (k === 'difficulty') d.difficulty = +t.value;
         else if (k) d[k] = t.value;
         setDraft(list); if (k === 'mode') review();
       };
       host.onclick = async e => {
         const b = e.target.closest('button'); if (!b) return;
+        if (b.id === 'selectall' || b.id === 'selectnone') { list.forEach(d => { d.include = b.id === 'selectall'; d.touched = true; }); await setDraft(list); review(); return; }
         if (b.id === 'applykeys') {
           const raw = S.en(host.querySelector('#keys').value).replace(/[\s,،;\-–ـ.]+/g, '');
           if (!raw) return S.toast('کلیدها را بنویس', 'bad');
@@ -2412,13 +2728,21 @@ window.S = window.S || {};
           if (!chosen.length) return S.toast('سؤالی انتخاب نشده', 'bad');
           if (chosen.some(d => d.mode === 'text' ? !d.text.trim() || d.choices.some(c => !c.trim()) : !d.image)) return S.toast('در سؤال‌های متنی، صورت سؤال و هر چهار گزینه لازم است', 'bad');
           b.disabled = true;
-          const now = Date.now();
-          await st.batch(chosen.map((d, i) => ({ store: 'questions', put: {
-            id: S.uid() + i, topicId: picker.value, type: d.mode, text: d.mode === 'text' ? d.text.trim() : '', image: d.mode === 'image' ? d.image : null,
-            choices: d.mode === 'text' ? d.choices.map(c => c.trim()) : ['', '', '', ''], correct: d.correct, difficulty: d.difficulty,
-            explanation: { text: d.explanation.trim(), images: d.expImages || [] }, note: '', bookmarked: false, createdAt: now + i, updatedAt: now } })));
-          await setDraft(list.filter(d => !d.include));
-          S.toast(`${S.fa(chosen.length)} سؤال به بانک اضافه شد`, 'good'); review();
+          try {
+            const now = Date.now(), stats = learning();
+            list.filter(d => d.touched && d.sourceEngine && d.sourceEngine !== 'manual').forEach(d => {
+              const v = stats[d.sourceEngine] || (stats[d.sourceEngine] = { accepted: 0, rejected: 0 });
+              if (d.include) v.accepted = (v.accepted || 0) + 1; else v.rejected = (v.rejected || 0) + 1;
+            });
+            const operations = chosen.map((d, i) => ({ store: 'questions', put: {
+              id: S.uid() + i, topicId: picker.value, type: d.mode, text: d.mode === 'text' ? d.text.trim() : '', image: d.mode === 'image' ? d.image : null,
+              choices: d.mode === 'text' ? d.choices.map(c => c.trim()) : ['', '', '', ''], correct: d.correct, difficulty: d.difficulty,
+              explanation: { text: d.explanation.trim(), images: d.expImages || [] }, note: '', bookmarked: false, createdAt: now + i, updatedAt: now } }));
+            await st.batch(operations);
+            await st.setMeta('importLearning', stats);
+            await setDraft(list.filter(d => !d.include));
+            S.toast(`${S.fa(chosen.length)} سؤال به بانک اضافه شد`, 'good'); review();
+          } catch (err) { console.error(err); S.toast('ذخیرهٔ سؤال‌ها انجام نشد؛ پیش‌نویس‌ها حفظ شدند. دوباره تلاش کن.', 'bad'); b.disabled = false; }
         }
       };
     }
@@ -3948,13 +4272,749 @@ window.S = window.S || {};
 })(window.S);
 </script>
   <script>
+/* مت — دستیار مطالعهٔ Studious: برنامه‌ریزی، راهنمایی و گفتگو.
+   بدون اینترنت با «مغز آفلاین» کار می‌کند؛ اگر کلید هوش مصنوعی بدهی، گفتگوی آزاد هم دارد.
+   کلید فقط در localStorage همین دستگاه می‌ماند و در پشتیبان‌گیری نمی‌آید. */
+(function (S) {
+  const st = S.store, DAY = 86400000;
+  const AVATAR = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 8V4.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/><circle cx="16" cy="3.6" r="1.7" fill="currentColor"/><rect x="5" y="8" width="22" height="18" rx="8" fill="#ffffff55" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="16" r="2" fill="currentColor"/><circle cx="20" cy="16" r="2" fill="currentColor"/><path d="M12.5 21c1 1 2.200 1.500 3.500 1.500s2.500-.5 3.500-1.500" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+  S.matAvatar = AVATAR;
+
+  /* ── ابزارهای کوچک ── */
+  const ls = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* حالت خصوصی */ } },
+    del(k) { try { localStorage.removeItem(k); } catch (e) { /* */ } }
+  };
+  const norm = v => S.norm(v).replace(/ؤ/g, 'و').replace(/[أإآ]/g, 'ا').replace(/ئ/g, 'ی').replace(/ة/g, 'ه').replace(/[ً-ٟـ]/g, '')
+    .replace(/[?؟!,،:;؛()«»"'‹›]/g, ' ').replace(/\s+/g, ' ').trim();
+  const any = (t, list) => list.some(w => t.includes(norm(w)));
+  const iso = t => { const d = new Date(t); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+  const today = () => iso(Date.now());
+  const addDays = (s, n) => { const d = new Date(s + 'T12:00'); d.setDate(d.getDate() + n); return iso(d); };
+  const dayDiff = (a, b) => Math.round((new Date(b + 'T12:00') - new Date(a + 'T12:00')) / DAY);
+  const dateFa = (s, o) => S.date(new Date(s + 'T12:00'), o || { weekday: 'long', day: 'numeric', month: 'long' });
+  const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
+  const widgets = () => ({ goal: 20, exam: { title: '', date: '' }, todos: [], ...st.meta('widgets', {}) });
+  const who = () => ((st.meta('profile', null) || {}).name || '').split(' ')[0];
+  const shortName = id => st.path(id).slice(-2).map(n => n.name).join(' ‹ ') || '—';
+  const KIND = { read: 'مطالعه', review: 'مرور', practice: 'تمرین', syllabus: 'سرفصل', custom: 'یادآوری' };
+  const NUMW = { یک: 1, یه: 1, دو: 2, سه: 3, چهار: 4, پنج: 5, شش: 6, هفت: 7, هشت: 8, نه: 9, ده: 10, پانزده: 15, بیست: 20, سی: 30, نیم: 0.5 };
+  const numPat = '(\\d+(?:\\.\\d+)?|' + Object.keys(NUMW).join('|') + ')';
+  const numOf = s => NUMW[s] !== undefined ? NUMW[s] : parseFloat(s);
+  const findNum = (t, units) => { const m = t.match(new RegExp(numPat + '\\s*(?:تا\\s*)?(?:' + units + ')')); return m ? numOf(m[1]) : null; };
+
+  /* ── داده‌ها ── */
+  const streak = () => {
+    const days = new Set(st.all('attempts').map(a => S.dayKey(a.at)));
+    let t = new Date().setHours(12, 0, 0, 0), n = 0;
+    if (!days.has(S.dayKey(t))) t -= DAY;
+    while (days.has(S.dayKey(t))) { n++; t -= DAY; }
+    return n;
+  };
+  const answeredToday = () => st.all('attempts').filter(a => a.result !== 'u' && S.dayKey(a.at) === S.dayKey(Date.now())).length;
+  const usableQs = id => st.all('questions').filter(q => q.topicId === id && q.correct !== null);
+  const matCount = id => { const chain = new Set(st.path(id).map(n => n.id)); return st.all('materials').filter(m => chain.has(m.nodeId)).length; };
+  const priority = t => (t.mastery === null ? 60 : 100 - t.mastery) + Math.min(40, t.lastAt ? (Date.now() - t.lastAt) / DAY * 4 : 20);
+  function topicRows() {
+    return S.topicStats().map(t => ({ ...t, usable: usableQs(t.id).length, mats: matCount(t.id), path: st.pathText(t.id) }))
+      .filter(t => t.total || t.mats).sort((a, b) => priority(b) - priority(a));
+  }
+  const daysAgo = t => t.lastAt ? Math.floor((Date.now() - t.lastAt) / DAY) : null;
+  const getPlan = () => st.meta('matPlan', null);
+  const setPlan = p => p ? st.setMeta('matPlan', p) : st.del('meta', 'matPlan');
+  const todayTasks = () => { const p = getPlan(); const d = p && p.days.find(x => x.date === today()); return d ? d.tasks : []; };
+  const overdue = () => { const p = getPlan(), t0 = today(); return p ? p.days.filter(d => d.date < t0).flatMap(d => d.tasks.filter(t => !t.done)) : []; };
+
+  function pickQuestions(topicIds, n) {
+    const ids = new Set(topicIds.flatMap(id => st.topicsUnder(id)));
+    const last = st.lastResults(), seen = new Map();
+    st.all('attempts').forEach(a => seen.set(a.qid, Math.max(a.at, seen.get(a.qid) || 0)));
+    const rank = q => last.get(q.id) === 'w' ? 0 : !seen.has(q.id) ? 1 : 2;
+    const pool = S.shuffle(st.all('questions').filter(q => ids.has(q.topicId) && q.correct !== null))
+      .sort((a, b) => rank(a) - rank(b) || (seen.get(a.id) || 0) - (seen.get(b.id) || 0));
+    return { list: pool.slice(0, n), wrong: pool.filter(q => rank(q) === 0).length };
+  }
+  async function startPractice(topicIds, n, title) {
+    const { list } = pickQuestions(topicIds, clamp(n || 10, 1, 100));
+    if (!list.length) return S.toast('برای این مبحث سؤالِ دارای کلید پاسخ پیدا نشد', 'bad');
+    const names = [...new Set(topicIds.map(i => (st.get('nodes', i) || {}).name).filter(Boolean))];
+    await S.startSession({ title: title || 'تمرین ' + names.slice(0, 2).join('، ') + (names.length > 2 ? ' و…' : ''), mode: 'practice', qids: S.shuffle(list).map(q => q.id), minutes: 0 });
+  }
+
+  /* ── برنامه‌ساز ── */
+  function buildPlan({ days = 7, minutes = 120, focus = null } = {}) {
+    const start = today(), w = widgets();
+    let horizon = clamp(Math.round(days), 1, 31), examNote = null;
+    if (w.exam.date) { const left = dayDiff(start, w.exam.date); if (left >= 1 && left <= horizon) { horizon = left; examNote = { title: w.exam.title, left }; } }
+    minutes = clamp(Math.round(minutes), 30, 600);
+    let rows = topicRows();
+    if (focus && focus.length) { const set = new Set(focus.flatMap(id => st.topicsUnder(id))); rows = rows.filter(r => set.has(r.id)); }
+    const plan = Array.from({ length: horizon }, (_, i) => ({ date: addDays(start, i), tasks: [], used: 0 }));
+
+    /* سرفصل‌های ناتمام: روزی یک مورد */
+    const syl = st.meta('syllabi', []).flatMap(s => s.items.filter(i => !i.done).map(i => ({ s, i })));
+    plan.forEach((d, k) => {
+      const x = syl[k]; if (!x) return;
+      d.tasks.push({ id: S.uid() + k, kind: 'syllabus', text: `سرفصل ${x.s.title}: ${x.i.text}`, min: 25, done: false }); d.used += 25;
+    });
+
+    const jobs = [];
+    rows.slice(0, Math.max(3, horizon * 3)).forEach((r, rank) => {
+      const slots = r.mastery === null || r.mastery < 50 ? clamp(Math.ceil(horizon / 2), 1, 6) : r.mastery < 75 ? clamp(Math.ceil(horizon / 3), 1, 4) : clamp(Math.ceil(horizon / 5), 1, 2);
+      for (let k = 0; k < slots; k++) jobs.push({ r, k, rank });
+    });
+    jobs.sort((a, b) => a.k - b.k || priority(b.r) - priority(a.r));
+    const lastDay = new Map();
+    jobs.forEach(({ r, k, rank }) => {
+      let kind;
+      if (k === 0) kind = r.mastery === null ? (r.mats ? 'read' : 'practice') : r.mastery < 75 ? 'review' : 'practice';
+      else kind = k % 2 ? 'practice' : 'review';
+      if (kind === 'practice' && !r.usable) kind = r.mats ? 'read' : null;
+      if (kind === 'review' && !r.total && !r.mats) kind = null;
+      if (!kind) return;
+      const n = clamp(r.usable, 5, 15), min = kind === 'read' ? 25 : kind === 'review' ? 20 : Math.ceil(Math.min(n, r.usable) * 1.5);
+      const from = lastDay.has(r.id) ? lastDay.get(r.id) + 2 : Math.min(rank, 2, horizon - 1);
+      for (let d = from; d < horizon; d++) {
+        const day = plan[d];
+        if (day.tasks.some(t => t.topicId === r.id)) continue;
+        if (day.used + min > minutes && day.tasks.length) continue;
+        const name = shortName(r.id);
+        const text = kind === 'read' ? `مطالعهٔ جزوهٔ «${name}»` : kind === 'review' ? `مرور هوشمند «${name}»`
+          : `حل ${S.fa(Math.min(n, r.usable))} سؤال از «${name}»` + (r.mastery !== null && r.mastery < 75 ? ' (اول غلط‌ها)' : '');
+        day.tasks.push({ id: S.uid() + d + k, kind, text, topicId: r.id, count: Math.min(n, r.usable), min, done: false });
+        day.used += min; lastDay.set(r.id, d);
+        return;
+      }
+    });
+    if (examNote && horizon >= 3) {
+      const d = plan[horizon - 1];
+      d.tasks.push({ id: S.uid() + 'x', kind: 'custom', text: 'مرور سبک خلاصه‌ها، آماده‌کردن وسایل و خواب کافی', min: 0, done: false });
+    }
+    const out = plan.map(d => ({ date: d.date, tasks: d.tasks }));
+    const count = out.reduce((s, d) => s + d.tasks.length, 0);
+    return { id: S.uid(), createdAt: Date.now(), title: `برنامهٔ ${S.fa(horizon)} روزه`, minutes, examNote, days: out, empty: !count };
+  }
+  const planMinutes = p => p.days.reduce((s, d) => s + d.tasks.reduce((a, t) => a + (t.min || 0), 0), 0);
+  const planTotals = p => { const all = p.days.flatMap(d => d.tasks); return { n: all.length, done: all.filter(t => t.done).length }; };
+  async function runTask(t) {
+    if (t.kind === 'review' && st.get('nodes', t.topicId)) return S.go('#/review?topic=' + t.topicId);
+    if (t.kind === 'practice' && st.get('nodes', t.topicId)) return startPractice([t.topicId], t.count || 10);
+    if (t.kind === 'read' && st.get('nodes', t.topicId)) return S.go('#/materials?node=' + t.topicId);
+    if (t.kind === 'syllabus') return S.go('#/syllabus');
+  }
+  async function toggleTask(id) {
+    const p = getPlan(); if (!p) return;
+    let flipped = null;
+    p.days.forEach(d => d.tasks.forEach(t => { if (t.id === id) { t.done = !t.done; flipped = t; } }));
+    await setPlan(p);
+    if (flipped && flipped.done && todayTasks().length && todayTasks().every(t => t.done)) S.toast('همهٔ کارهای امروز انجام شد. آفرین!', 'good');
+  }
+  async function carryOver() {
+    const p = getPlan(); if (!p) return 0;
+    const t0 = today(), day = p.days.find(d => d.date === t0); if (!day) return 0;
+    let n = 0;
+    p.days.filter(d => d.date < t0).forEach(d => { const keep = []; d.tasks.forEach(t => { if (t.done) keep.push(t); else { day.tasks.push(t); n++; } }); d.tasks = keep; });
+    await setPlan(p); return n;
+  }
+
+  /* ── ابزارهایی که هم مغز آفلاین و هم هوش مصنوعی استفاده می‌کنند ── */
+  async function addTodo(text) {
+    text = String(text || '').trim().slice(0, 120); if (!text) return false;
+    const w = widgets(); await st.setMeta('widgets', { ...st.meta('widgets', {}), todos: [...w.todos, { text, done: false }] }); return true;
+  }
+  async function setGoal(n) { n = clamp(Math.round(n), 1, 500); await st.setMeta('widgets', { ...st.meta('widgets', {}), goal: n }); return n; }
+  async function setExam(date, title) {
+    if (!/^\d{4}-\d\d-\d\d$/.test(date || '')) return false;
+    await st.setMeta('widgets', { ...st.meta('widgets', {}), exam: { title: String(title || '').slice(0, 40), date } }); return true;
+  }
+  const PAGES = { dashboard: ['', 'داشبورد'], bank: ['bank', 'بانک سؤال'], exam: ['exam', 'آزمون‌ساز'], practice: ['practice', 'تمرین'], review: ['review', 'مرور هوشمند'], classroom: ['classroom', 'کلاس درس'],
+    materials: ['materials', 'منابع'], syllabus: ['syllabus', 'سرفصل‌ها'], stats: ['stats', 'آمار'], settings: ['settings', 'تنظیمات و پشتیبان'], categories: ['categories', 'دسته‌بندی‌ها'], import: ['import', 'ورود سؤال از PDF'], profile: ['profile', 'پروفایل'] };
+
+  /* ── راهنمای برنامه ── */
+  const GUIDE = [
+    { k: ['سوال جدید', 'اضافه کردن سوال', 'افزودن سوال', 'سوال اضافه', 'ثبت سوال', 'سوال بسازم', 'وارد کردن سوال', 'ویرایشگر'], t: 'افزودن سؤال',
+      a: 'از «بانک سؤال» دکمهٔ «سؤال جدید» را بزن. متن یا عکس سؤال، چهار گزینهٔ ۱ تا ۴، گزینهٔ درست، سطح دشواری و پاسخ تشریحی را وارد کن و مبحثش را انتخاب کن (اگر دسته‌ای نداری همان‌جا با دکمهٔ + می‌سازی).', l: ['#/question/new', 'سؤال جدید'] },
+    { k: ['pdf', 'پی دی اف', 'فایل سوال', 'عکس سوال', 'اسکن', 'تشخیص سوال', 'ورود از'], t: 'ورود سؤال از PDF',
+      a: 'در «ورود سؤال از PDF» فایل را انتخاب کن. برنامه سؤال‌ها را خودکار تشخیص می‌دهد و اگر درست نبود می‌توانی دستی برش بدهی. بعد بازبینی می‌کنی و پاسخ درست و توضیح را وارد می‌کنی.', l: ['#/import', 'ورود از PDF'] },
+    { k: ['ازمون ساز', 'ساخت ازمون', 'ازمون بسازم', 'نسخه چاپی', 'چاپ', 'پاسخنامه', 'omr', 'پرینت'], t: 'آزمون‌ساز و نسخهٔ چاپی',
+      a: 'در «آزمون‌ساز» مبحث‌ها را تیک بزن و برای هرکدام تعداد سؤال بده، زمان بگذار و بعد یا همان لحظه شروع کن یا آزمون را «آماده» نگه دار. از نسخهٔ چاپی هم می‌توانی با «Save as PDF» خروجی بگیری.', l: ['#/exam', 'آزمون‌ساز'] },
+    { k: ['تمرین', 'ازمون تمرینی', 'تست زدن', 'نمره', 'کنکور', 'نمره منفی', 'درصد'], t: 'تمرین و نمره‌دهی کنکور',
+      a: 'در «تمرین» مبحث‌ها، سطح دشواری، تعداد، زمان و نوع سؤال‌ها (همه، حل‌نشده، غلط‌های آخر…) را انتخاب می‌کنی. نمره‌دهی کنکوری است: درصد = (درست − غلط÷۳) ÷ کل × ۱۰۰ و نزدن نمرهٔ منفی ندارد.', l: ['#/practice', 'شروع تمرین'] },
+    { k: ['مرور هوشمند', 'مرور', 'review'], t: 'مرور هوشمند',
+      a: 'برای هر مبحث اول منابعش (جزوه، عکس، PDF) را می‌بینی و بعد از هر سطح دشواری، از آسان تا خیلی سخت، یک سؤال حل می‌کنی. سؤال‌های غلط قبلی اولویت دارند.', l: ['#/review', 'مرور هوشمند'] },
+    { k: ['جزوه', 'منابع', 'منبع', 'یادداشت', 'فایل مطالعه'], t: 'منابع و جزوه‌ها',
+      a: 'در «منابع» برای هر درس، پایه، فصل یا مبحث می‌توانی یادداشت، عکس یا PDF ذخیره کنی. این منابع در مرور هوشمند هم نشان داده می‌شوند.', l: ['#/materials', 'منابع'] },
+    { k: ['سرفصل', 'فهرست مطالب', 'تیک بزنم'], t: 'سرفصل‌ها',
+      a: 'در «سرفصل‌ها» فهرست مبحث‌های هر درس را (هر خط یک مورد) می‌نویسی و با خواندن هر مورد تیکش را می‌زنی. می‌توانی فایل سرفصل را هم پیوست کنی. مت هم از سرفصل‌های ناتمام برای برنامه‌ریزی استفاده می‌کند.', l: ['#/syllabus', 'سرفصل‌ها'] },
+    { k: ['دسته', 'درس و پایه', 'فصل', 'مبحث بسازم', 'درخت'], t: 'دسته‌بندی‌ها',
+      a: 'سؤال‌ها در درختی از درس ‹ پایه ‹ فصل ‹ مبحث ذخیره می‌شوند. از «دسته‌بندی‌ها» می‌توانی این درخت را بسازی و ویرایش کنی.', l: ['#/categories', 'دسته‌بندی‌ها'] },
+    { k: ['کلاس', 'دوستان', 'میکروفون', 'تخته', 'اشتراک صفحه', 'دعوت', 'گروهی'], t: 'کلاس درس',
+      a: 'در «کلاس درس» یک اتاق می‌سازی و با لینک دوستانت را دعوت می‌کنی. روی یک سؤال اول هر کس خودش فکر می‌کند و بعد پاسخ‌ها رو می‌شود. میکروفون، هم‌رسانی صفحه، تخته و گفتگو هم هست. سازندهٔ اتاق میزبان است و به هر عضو دسترسی می‌دهد.', l: ['#/classroom', 'کلاس درس'] },
+    { k: ['پشتیبان', 'بکاپ', 'backup', 'انتقال داده', 'خروجی بگیرم', 'بازیابی', 'گوشی و کامپیوتر'], t: 'پشتیبان‌گیری و انتقال داده',
+      a: 'در «تنظیمات» دکمهٔ «دریافت فایل پشتیبان» یک فایل JSON می‌دهد. روی دستگاه دیگر همان فایل را «ادغام» یا «جایگزینی کامل» کن. پیشنهاد می‌کنم هفته‌ای یک بار پشتیبان بگیری.', l: ['#/settings', 'تنظیمات'] },
+    { k: ['نصب', 'pwa', 'صفحه اصلی', 'add to home'], t: 'نصب به‌صورت برنامه',
+      a: 'در اندروید و ویندوز (Chrome یا Edge) از «Install app» استفاده کن. در آیفون از Safari دکمهٔ Share و بعد «Add to Home Screen». نصب فقط از نشانی https یا localhost ممکن است.', l: ['#/settings', 'تنظیمات'] },
+    { k: ['تیره', 'روشن', 'دارک', 'ظاهر', 'حالت شب'], t: 'حالت تیره و روشن',
+      a: 'دکمهٔ ماه/خورشید بالای صفحه (یا «ظاهر» در تنظیمات) بین حالت تیره و روشن جابه‌جا می‌کند.', l: ['#/settings', 'تنظیمات'] },
+    { k: ['پروفایل', 'حساب', 'رمز', 'ورود', 'عکس پروفایل'], t: 'پروفایل و رمز',
+      a: 'حساب فقط روی همین دستگاه است. رمز عبور فقط قفل صفحه است و داده‌ها را رمزنگاری نمی‌کند، پس پشتیبان‌ها را جای امنی نگه دار.', l: ['#/profile', 'پروفایل'] },
+    { k: ['ویجت', 'تقویم', 'تایمر', 'زمان سنج', 'شمارش معکوس', 'کارهای امروز'], t: 'ویجت‌های داشبورد',
+      a: 'پایین داشبورد ویجت‌های تقویم، کارهای امروز، هدف روزانه، شمارش معکوس آزمون و زمان‌سنج مطالعه هست. با «چیدمان» می‌توانی آن‌ها را روشن، خاموش و جابه‌جا کنی. من هم می‌توانم هدف روزانه، تاریخ آزمون و کارهای امروز را برایت تنظیم کنم.', l: ['#/', 'داشبورد'] },
+    { k: ['نشان', 'بوکمارک', 'دشوار', 'سخت ها'], t: 'نشان‌شده‌ها و دشوارها',
+      a: 'روی داشبورد دو میان‌بر هست: «نشان‌شده‌ها» و «مجموعهٔ دشوارها» که سؤال‌های سخت و غلط‌های آخر را جمع می‌کند.', l: ['#/bank?state=hard', 'مجموعهٔ دشوارها'] },
+    { k: ['هوش مصنوعی', 'api', 'کلید', 'مدل', 'gpt', 'gemini', 'claude', 'چت'], t: 'وصل‌کردن مت به هوش مصنوعی',
+      a: 'مت بدون اینترنت هم کار می‌کند، اما اگر کلید API یک سرویس هوش مصنوعی را بدهی (مثل OpenAI، Gemini، OpenRouter یا Claude) می‌توانی آزاد با من گفتگو کنی و ازم بخواهی سؤال‌ها را توضیح بدهم. کلید فقط روی همین دستگاه می‌ماند.', act: 'aiSettings', actLabel: 'تنظیم هوش مصنوعی' }
+  ];
+
+  const TIPS = ['۲۵ دقیقه تمرکز کامل، ۵ دقیقه استراحت. چهار دور که شد یک استراحت ۲۰ دقیقه‌ای (ویجت «زمان‌سنج مطالعه» داشبورد همین را دارد).',
+    'گوشی را از دسترس دور کن و فقط یک مبحث را هدف بگیر؛ هدف کوچک و مشخص، شروع را آسان می‌کند.',
+    'به‌جای دوباره‌خواندن، از خودت سؤال بپرس. تمرین با سؤال‌های غلط قبلی بهترین بازده را دارد.',
+    'مباحث سخت را در اوج انرژی بخوان و مرور سبک را برای ساعت‌های کم‌انرژی بگذار.',
+    'اگر خسته‌ای ۱۰ دقیقه راه برو یا آب بخور و بعد فقط ۱۰ سؤال آسان حل کن. شروعِ کوچک معمولاً کافی است.'];
+
+  /* ── مغز آفلاین ── */
+  const CHIPS = ['برنامهٔ امروزم چیه؟', 'برای یک هفته برنامه بریز', 'ضعیف‌ترین مبحث‌هایم کدام‌اند؟', 'یک تمرین از مبحث‌های ضعیفم بساز', 'آمارم چطوره؟', 'چطور سؤال را از PDF وارد کنم؟'];
+  const fmtMin = m => m >= 60 ? S.fa(Math.round(m / 6) / 10).replace('.', '٫') + ' ساعت' : S.fa(m) + ' دقیقه';
+
+  function mentioned(t) {
+    const nodes = st.all('nodes').map(n => ({ n, k: norm(n.name.replace(/\(.*?\)/g, '')) })).filter(x => x.k.length >= 2 && t.includes(x.k));
+    const ids = new Set(nodes.map(x => x.n.id));
+    return nodes.filter(x => !st.descendants(x.n.id).some(d => d !== x.n.id && ids.has(d))).map(x => x.n);
+  }
+  const rowsFor = ids => { const set = new Set(ids); return topicRows().filter(r => set.has(r.id)); };
+  const topicsBlock = rows => ({ t: 'topics', rows: rows.map(r => ({ id: r.id, name: shortName(r.id), mastery: r.mastery, total: r.total, solved: r.solved, usable: r.usable, ago: daysAgo(r) })) });
+  const acts = (...items) => ({ t: 'actions', items });
+  const noData = () => ({
+    text: 'هنوز مبحث یا سؤالی ثبت نکرده‌ای، برای همین چیزی ندارم که بر اساسش برنامه بریزم. اول یک درس و مبحث بساز و چند سؤال یا جزوه اضافه کن. اگر فقط می‌خواهی ببینی برنامه چطور کار می‌کند، دادهٔ نمونه را اضافه کن.',
+    blocks: [acts({ label: 'ساخت دسته‌بندی', href: '#/categories', primary: true }, { label: 'ورود سؤال از PDF', href: '#/import' }, { label: 'افزودن دادهٔ نمونه', act: 'sample' })]
+  });
+
+  function replyGreet() {
+    const rows = topicRows(), tasks = todayTasks(), w = widgets(), bits = [];
+    const n = who();
+    bits.push(`سلام${n ? ' ' + n : ''}! من «مت» هستم، دستیار مطالعهٔ تو در Studious.`);
+    if (w.exam.date) { const left = dayDiff(today(), w.exam.date); if (left >= 0) bits.push(`تا ${w.exam.title || 'آزمون'} ${S.fa(left)} روز مانده.`); }
+    if (tasks.length) bits.push(`امروز ${S.fa(tasks.length)} کار در برنامه‌ات داری و ${S.fa(tasks.filter(x => x.done).length)} تایش انجام شده.`);
+    else if (rows.length) bits.push('برنامه‌ای برای امروز ثبت نشده. اگر بخواهی برایت یک برنامهٔ هفتگی می‌چینم.');
+    else bits.push('هنوز دادهٔ زیادی نداری. می‌توانم راهنمایی‌ات کنم از کجا شروع کنی.');
+    bits.push('برنامه‌ریزی، تحلیل نقطه‌ضعف‌ها، ساخت تمرین و راهنمای برنامه کار من است.');
+    return { text: bits.join('\n\n'), blocks: [{ t: 'chips', items: CHIPS }] };
+  }
+
+  function replyToday() {
+    const rows = topicRows();
+    if (!rows.length && !getPlan()) return noData();
+    const tasks = todayTasks(), late = overdue();
+    if (tasks.length) {
+      return { text: `امروز این‌ها در برنامه‌ات هست:` + (late.length ? `\n\n${S.fa(late.length)} کار از روزهای قبل هم عقب مانده.` : ''),
+        blocks: [{ t: 'tasks', ids: tasks.map(x => x.id) }, ...(late.length ? [acts({ label: 'انتقال کارهای عقب‌افتاده به امروز', act: 'carry' })] : [])] };
+    }
+    const top = rows.slice(0, 3);
+    return { text: (getPlan() ? 'برنامهٔ فعلی‌ات امروز را پوشش نمی‌دهد. ' : 'برنامهٔ ثبت‌شده‌ای نداری. ') + 'بر اساس وضعیتت این سه مبحث برای امروز بیشترین نفع را دارند:',
+      blocks: [topicsBlock(top), acts({ label: 'برایم برنامهٔ هفتگی بساز', act: 'send', args: { text: 'برای یک هفته برنامه بریز' }, primary: true })] };
+  }
+
+  function parsePlanReq(t) {
+    let days = 7, minutes = 120, assumed = true;
+    const w = widgets();
+    const d = findNum(t, 'روز'), wk = findNum(t, 'هفته'), mo = findNum(t, 'ماه');
+    if (d) days = d; else if (wk) days = wk * 7; else if (mo) days = mo * 30;
+    else if (any(t, ['دو هفته'])) days = 14; else if (any(t, ['ماهانه', 'یک ماه', 'یه ماه'])) days = 30;
+    else if (any(t, ['هفتگی', 'هفته'])) days = 7; else if (any(t, ['فردا', 'امروز', 'روزانه'])) days = 1;
+    if (any(t, ['تا ازمون', 'تا کنکور', 'تا امتحان']) && w.exam.date) days = Math.max(1, dayDiff(today(), w.exam.date));
+    const h = findNum(t, 'ساعت'), m = findNum(t, 'دقیقه');
+    if (h) { minutes = h * 60 + (/ساعت و نیم/.test(t) ? 30 : 0); assumed = false; } else if (m) { minutes = m; assumed = false; }
+    return { days: clamp(Math.round(days), 1, 31), minutes: clamp(Math.round(minutes), 30, 600), assumed };
+  }
+  function replyPlan(t) {
+    if (!topicRows().length && !st.meta('syllabi', []).length) return noData();
+    const req = parsePlanReq(t), found = mentioned(t);
+    const plan = buildPlan({ days: req.days, minutes: req.minutes, focus: found.length ? found.map(n => n.id) : null });
+    if (plan.empty) return { text: 'با دادهٔ فعلی نتوانستم برنامه بچینم. مبحث‌ها سؤالِ دارای کلید پاسخ یا جزوه ندارند.', blocks: [acts({ label: 'بانک سؤال', href: '#/bank' }, { label: 'منابع', href: '#/materials' })] };
+    const T = planTotals(plan);
+    const lines = [`برنامهٔ ${S.fa(plan.days.length)} روزه با ${S.fa(T.n)} کار و حدود ${fmtMin(planMinutes(plan))} مطالعه آماده شد.`,
+      'مبحث‌های ضعیف‌تر و قدیمی‌تر زودتر و چندبار با فاصله (مرور فاصله‌دار) آمده‌اند.'];
+    if (plan.examNote) lines.push(`چون تا آزمون ${S.fa(plan.examNote.left)} روز مانده، برنامه را تا همان روز بستم.`);
+    if (req.assumed) lines.push(`فرض کردم روزی حدود ${fmtMin(req.minutes)} وقت داری. اگر بیشتر یا کمتر است بگو (مثلاً «روزی ۳ ساعت برای ۵ روز برنامه بریز»).`);
+    return { text: lines.join('\n\n'), blocks: [{ t: 'plan', plan }] };
+  }
+
+  function replyWeak() {
+    const rows = topicRows();
+    if (!rows.length) return noData();
+    const withData = rows.filter(r => r.mastery !== null && r.mastery < 75).sort((a, b) => a.mastery - b.mastery).slice(0, 5);
+    if (withData.length) return { text: 'این مبحث‌ها کمترین تسلط را دارند (بر اساس آخرین پاسخ هر سؤال):', blocks: [topicsBlock(withData), acts({ label: 'از این‌ها تمرین بساز', act: 'send', args: { text: 'یک تمرین از مبحث‌های ضعیفم بساز' }, primary: true })] };
+    const fresh = rows.filter(r => r.mastery === null).slice(0, 5);
+    if (fresh.length) return { text: 'مبحث ضعیفِ مشخصی ثبت نشده، چون هنوز به بیشترشان سؤال نزده‌ای. از این‌ها شروع کن:', blocks: [topicsBlock(fresh)] };
+    return { text: 'همهٔ مبحث‌هایی که تمرین کرده‌ای بالای ۷۵٪ هستند. دست مریزاد! برای نگه‌داشتن سطحت، سؤال‌های سخت‌تر را امتحان کن.', blocks: [acts({ label: 'مجموعهٔ دشوارها', href: '#/bank?state=hard' })] };
+  }
+
+  function replyStats() {
+    const att = st.all('attempts'), s = st.attemptStats(att), w = widgets(), rows = topicRows();
+    const figs = [['سؤال‌های بانک', S.fa(st.all('questions').length)], ['دقت پاسخ‌ها', s.accuracy === null ? '—' : S.pct(Math.round(s.accuracy))],
+      ['روزهای پیاپی', S.fa(streak())], ['امروز', S.fa(answeredToday()) + ' از ' + S.fa(w.goal)]];
+    const ranked = rows.filter(r => r.mastery !== null).sort((a, b) => b.mastery - a.mastery);
+    const lines = [];
+    if (s.accuracy !== null) lines.push(S.verdict(s.accuracy).d);
+    if (ranked.length > 1) lines.push(`قوی‌ترین مبحث: «${shortName(ranked[0].id)}» (${S.pct(Math.round(ranked[0].mastery))}). ضعیف‌ترین: «${shortName(ranked[ranked.length - 1].id)}» (${S.pct(Math.round(ranked[ranked.length - 1].mastery))}).`);
+    if (w.exam.date) { const left = dayDiff(today(), w.exam.date); if (left >= 0) lines.push(`تا ${w.exam.title || 'آزمون'} ${S.fa(left)} روز مانده.`); }
+    if (!att.length) lines.push('هنوز پاسخی ثبت نشده. با یک تمرین کوتاه شروع کن تا آمار بسازیم.');
+    return { text: lines.join('\n\n') || 'این وضعیت فعلی توست:', blocks: [{ t: 'figs', figs }, acts({ label: 'آمار کامل', href: '#/stats' }, { label: 'نقطه‌ضعف‌هایم', act: 'send', args: { text: 'ضعیف‌ترین مبحث‌هایم کدام‌اند؟' } })] };
+  }
+
+  function replyPractice(t) {
+    const found = mentioned(t);
+    const n = clamp(Math.round(findNum(t, 'سوال|تست|پرسش') || 10), 1, 100);
+    let ids, why;
+    if (found.length) { ids = found.flatMap(x => st.topicsUnder(x.id)); why = found.map(x => x.name).join('، '); }
+    else {
+      const rows = topicRows().filter(r => r.usable);
+      const weak = rows.filter(r => r.mastery === null || r.mastery < 75).slice(0, 3);
+      const use = weak.length ? weak : rows.slice(0, 3);
+      ids = use.map(r => r.id); why = use.map(r => shortName(r.id)).join('، ');
+    }
+    ids = ids.filter(id => usableQs(id).length);
+    if (!ids.length) return { text: 'برای ساخت تمرین سؤالِ دارای کلید پاسخ لازم است و در این مبحث‌ها چنین سؤالی پیدا نکردم.', blocks: [acts({ label: 'سؤال جدید', href: '#/question/new' }, { label: 'ورود از PDF', href: '#/import' })] };
+    const { list, wrong } = pickQuestions(ids, n);
+    return { text: `یک تمرین ${S.fa(list.length)} سؤالی از «${why}» آماده است` + (wrong ? ` و ${S.fa(Math.min(wrong, list.length))} سؤالش از غلط‌های قبلی توست.` : '.') + ' بعدش کارنامهٔ کنکوری می‌گیری.',
+      blocks: [{ t: 'practice', ids, count: n, title: 'تمرین مت: ' + why.slice(0, 40), n: list.length }] };
+  }
+
+  function replyTopic(nodes) {
+    const ids = [...new Set(nodes.flatMap(n => st.topicsUnder(n.id)))];
+    const rows = rowsFor(ids);
+    if (!rows.length) return { text: `«${nodes[0].name}» هنوز سؤال یا جزوه‌ای ندارد.`, blocks: [acts({ label: 'افزودن سؤال', href: '#/question/new' }, { label: 'افزودن جزوه', href: '#/materials?node=' + nodes[0].id })] };
+    const lines = [`وضعیت «${nodes.map(n => n.name).join('، ')}»:`];
+    const known = rows.filter(r => r.mastery !== null);
+    if (known.length) lines.push(`میانگین تسلط ${S.pct(Math.round(known.reduce((s, r) => s + r.mastery, 0) / known.length))} روی ${S.fa(rows.reduce((s, r) => s + r.solved, 0))} سؤال حل‌شده از ${S.fa(rows.reduce((s, r) => s + r.total, 0))}.`);
+    return { text: lines.join('\n\n'), blocks: [topicsBlock(rows.slice(0, 6)), acts({ label: 'تمرین این مبحث', act: 'practice', args: { ids, count: 10 }, primary: true }, { label: 'برنامه برایش بچین', act: 'send', args: { text: 'برای یک هفته برنامه بریز ' + nodes.map(n => n.name).join(' ') } })] };
+  }
+
+  function replyGuide(t) {
+    let best = null, score = 0;
+    GUIDE.forEach(g => { const s = g.k.filter(w => t.includes(norm(w))).length; if (s > score) { score = s; best = g; } });
+    if (best) return { text: `**${best.t}**\n\n${best.a}`, blocks: [acts(best.l ? { label: best.l[1], href: best.l[0], primary: true } : { label: best.actLabel, act: best.act, primary: true })] };
+    return { text: 'این کارها را می‌توانم انجام بدهم:\n\n- ریختن برنامهٔ روزانه یا هفتگی و پیگیری انجام‌شدن کارها\n- نشان‌دادن مبحث‌های ضعیف و پیشنهاد کار امروز\n- ساخت تمرین از غلط‌ها یا هر مبحث\n- ثبت هدف روزانه، تاریخ آزمون و کارهای امروز\n- راهنمای بخش‌های برنامه (PDF، آزمون‌ساز، پشتیبان‌گیری و…)\n\nیک چیز را بپرس یا از پیشنهادهای زیر شروع کن.', blocks: [{ t: 'chips', items: CHIPS }] };
+  }
+
+  function replyExam(t) {
+    const w = widgets();
+    const set = any(t, ['تنظیم', 'ثبت', 'بذار', 'عوض', 'تغییر', 'تعیین', 'میخوام', 'می خوام']);
+    if (!set && w.exam.date) { const left = dayDiff(today(), w.exam.date); return { text: left >= 0 ? `تا ${w.exam.title || 'آزمون'} (${dateFa(w.exam.date, { day: 'numeric', month: 'long', year: 'numeric' })}) ${S.fa(left)} روز مانده.` : 'تاریخ آزمونی که ثبت کرده بودی گذشته است. تاریخ جدید بده.', blocks: [{ t: 'examform', title: w.exam.title, date: w.exam.date }] }; }
+    return { text: 'نام و تاریخ آزمون را وارد کن تا شمارش معکوس داشبورد و برنامه‌ریزی من با آن هماهنگ شود.', blocks: [{ t: 'examform', title: w.exam.title, date: w.exam.date }] };
+  }
+
+  async function replyGoal(t) {
+    const n = findNum(t, 'سوال|تست|تا') || (t.match(/\b(\d{1,3})\b/) || [])[1];
+    if (!n) return { text: `هدف روزانه‌ات الان ${S.fa(widgets().goal)} سؤال است. عدد جدید را بگو، مثلاً «هدف روزانه را ۳۰ کن».` };
+    const v = await setGoal(+n);
+    return { text: `هدف روزانه شد ${S.fa(v)} سؤال. امروز ${S.fa(answeredToday())} سؤال حل کرده‌ای.`, blocks: [acts({ label: 'داشبورد', href: '#/' })] };
+  }
+
+  async function replyTodo(raw) {
+    let text = null, m;
+    if ((m = raw.match(/^(.+?)\s*(?:را|رو)?\s*(?:به|تو|توی)\s*(?:لیست\s*)?کار(?:ها|های)(?:م|\s*امروز)?\s*(?:اضافه|بذار|بنویس)/))) text = m[1];
+    else if ((m = raw.match(/(?:به کارها(?:م)?|به لیست کارها(?:م)?|به کارهای امروز|یادم بنداز|یادآوری کن|یادآوری|کار جدید|todo)\s*[:：\-]?\s*(.+)/i))) text = m[1];
+    if (text) text = text.replace(/\s*(?:را |رو )?(?:اضافه کن|اضافه|بنویس|بذار)\s*$/, '').trim();
+    if (!text) return { text: 'چه کاری را به «کارهای امروز» اضافه کنم؟ مثلاً: «به کارهام اضافه کن: حل ۱۰ سؤال فیزیک».' };
+    await addTodo(text);
+    return { text: `«${text}» به کارهای امروز اضافه شد.`, blocks: [acts({ label: 'نمایش در داشبورد', href: '#/' })] };
+  }
+
+  async function localReply(raw) {
+    const t = norm(raw);
+    if (/^(سلام|درود|hi|hello|صبح بخیر|عصر بخیر|شب بخیر|وقت بخیر)(?:\s|$)/.test(t) && t.split(' ').length <= 4) return replyGreet();
+    if (any(t, ['ممنون', 'مرسی', 'دستت درد', 'تشکر', 'thanks'])) return { text: 'خواهش می‌کنم! هر وقت خواستی من اینجا هستم. موفق باشی.' };
+    if (any(t, ['به کارها', 'به لیست کارها', 'یادم بنداز', 'یادآوری کن', 'کار جدید', 'todo']) && any(t, ['اضافه', 'بنویس', 'بذار', 'یادم', 'یادآوری', 'کار جدید', 'todo'])) return replyTodo(raw);
+    if (any(t, ['هدف روزانه', 'هدف امروز', 'هدف هر روز'])) return replyGoal(t);
+    if (any(t, ['تاریخ ازمون', 'تاریخ کنکور', 'ازمونم', 'کنکورم', 'امتحانم', 'چند روز مونده', 'چند روز مانده', 'تا ازمون', 'تا کنکور', 'شمارش معکوس']) && !any(t, ['برنامه'])) return replyExam(t);
+    if (any(t, ['عقب افتاده', 'عقب مونده']) && getPlan()) { const n = await carryOver(); return { text: n ? `${S.fa(n)} کار عقب‌افتاده را به امروز منتقل کردم.` : 'کار عقب‌افتاده‌ای نداری یا امروز در برنامه‌ات نیست.' }; }
+    const planWord = any(t, ['برنامه', 'پلن', 'جدول مطالعه', 'plan']);
+    if (planWord && any(t, ['بریز', 'بساز', 'بچین', 'بده', 'میخوام', 'می خوام', 'طراحی', 'هفتگی', 'ماهانه', 'تنظیم', 'پیشنهاد', 'جدید'])) return replyPlan(t);
+    if (any(t, ['امروز', 'الان', 'از کجا شروع', 'چی بخونم', 'چه بخونم', 'چی بخوانم', 'شروع کنم']) && any(t, ['چی', 'چه', 'کدوم', 'بخون', 'کار', 'برنامه', 'شروع', 'اولویت'])) return replyToday();
+    if (planWord) return replyToday();
+    if (any(t, ['ازمون', 'امتحان', 'تمرین', 'تست', 'سوال', 'پرسش']) && any(t, ['بساز', 'بده', 'بگیر', 'شروع', 'بزن', 'ایجاد', 'میخوام', 'می خوام', 'بپرس', 'از من', 'درست کن'])) return replyPractice(t);
+    if (any(t, ['ضعیف', 'ضعف', 'بدترین', 'کم ترین', 'کمترین تسلط', 'نیاز به تمرین', 'پایین ترین'])) return replyWeak();
+    if (any(t, ['اماره', 'امار', 'پیشرفت', 'وضعیت', 'عملکرد', 'دقت', 'درصد', 'استریک', 'روزهای پیاپی', 'چطور پیش', 'چطوره']) && !any(t, ['چطور وارد', 'چطور ثبت'])) return replyStats();
+    if (any(t, ['خسته', 'حوصله', 'انگیزه', 'تمرکز', 'استرس', 'اضطراب', 'نمیتونم بخونم', 'نمی تونم', 'حواسم', 'تنبل', 'پشت کنکور'])) return { text: 'کاملاً طبیعی است که گاهی انرژی پایین بیاید. چند پیشنهاد کوچک:\n\n' + S.shuffle(TIPS).slice(0, 3).map(x => '- ' + x).join('\n') + '\n\nاگر این حال چند هفته ادامه داشت، با یک نفر مورد اعتمادت یا یک مشاور صحبت کن.', blocks: [acts({ label: 'یک تمرین ۱۰ سؤالیِ آسان', act: 'send', args: { text: 'یک تمرین ۱۰ سؤالی بساز' } })] };
+    if (any(t, ['چطور', 'چگونه', 'چه جوری', 'چجوری', 'راهنما', 'کمک', 'چیکار', 'چه کار', 'اموزش', 'کجاست', 'کجا میتونم', 'چه کاری', 'قابلیت', 'میتونی', 'می تونی', 'میتونم'])) return replyGuide(t);
+    const found = mentioned(t);
+    if (found.length) return replyTopic(found);
+    const g = GUIDE.filter(x => x.k.some(w => t.includes(norm(w))));
+    if (g.length) return replyGuide(t);
+    return { text: 'متوجه نشدم دقیقاً چه می‌خواهی. بدون اتصال به هوش مصنوعی فقط درخواست‌های برنامه‌ریزی، آمار، نقطه‌ضعف، ساخت تمرین و راهنمای برنامه را می‌فهمم. اگر می‌خواهی آزاد گفتگو کنیم یا سؤال‌ها را توضیح بدهم، از دکمهٔ «تنظیم هوش مصنوعی» بالای صفحه استفاده کن.', blocks: [{ t: 'chips', items: CHIPS }] };
+  }
+
+  /* ── اتصال اختیاری به هوش مصنوعی ── */
+  const AI_KEY = 'studious-mat-ai';
+  const PROVIDERS = {
+    openai: { name: 'OpenAI', kind: 'openai', base: 'https://api.openai.com/v1', model: 'gpt-4o-mini' },
+    gemini: { name: 'Google Gemini', kind: 'openai', base: 'https://generativelanguage.googleapis.com/v1beta/openai', model: 'gemini-2.0-flash' },
+    openrouter: { name: 'OpenRouter', kind: 'openai', base: 'https://openrouter.ai/api/v1', model: 'openai/gpt-4o-mini' },
+    anthropic: { name: 'Anthropic (Claude)', kind: 'anthropic', base: 'https://api.anthropic.com', model: 'claude-haiku-5-5' },
+    custom: { name: 'سرویس سازگار با OpenAI (یا مدل محلی)', kind: 'openai', base: '', model: '' }
+  };
+  const aiCfg = () => ls.get(AI_KEY, null);
+  const aiOn = () => { const c = aiCfg(); return !!(c && c.enabled !== false && c.base && c.model && (c.key || c.provider === 'custom')); };
+  const kindOf = c => (PROVIDERS[c.provider] || PROVIDERS.custom).kind;
+
+  const TOOLS = [
+    { name: 'get_overview', description: 'Overview of the student: question count, accuracy, streak, answers today vs daily goal, exam countdown, todo list, and today\'s plan tasks.', parameters: { type: 'object', properties: {} } },
+    { name: 'list_topics', description: 'Topics with id, path, question count, solved count, mastery percent (null if never solved), days since last study and number of study materials, sorted by study priority (highest first).', parameters: { type: 'object', properties: { limit: { type: 'integer', description: 'default 30' } } } },
+    { name: 'get_syllabus', description: 'Syllabus lists with their unfinished and finished items.', parameters: { type: 'object', properties: {} } },
+    { name: 'get_topic_notes', description: 'Text notes the student saved for a topic (and its ancestors).', parameters: { type: 'object', properties: { topic_id: { type: 'string' }, max_chars: { type: 'integer' } }, required: ['topic_id'] } },
+    { name: 'get_questions', description: 'Up to 5 questions of a topic with choices, correct option number (1-4) and explanation. Use to explain, quiz or analyse mistakes.', parameters: { type: 'object', properties: { topic_id: { type: 'string' }, only_wrong: { type: 'boolean', description: 'only questions whose last answer was wrong' }, limit: { type: 'integer' } }, required: ['topic_id'] } },
+    { name: 'make_study_plan', description: 'Build a day-by-day study plan from the student\'s data. The student sees a preview and must tap save, so do not claim it is saved.', parameters: { type: 'object', properties: { days: { type: 'integer', description: '1-31' }, minutes_per_day: { type: 'integer', description: '30-600' }, topic_ids: { type: 'array', items: { type: 'string' }, description: 'optional focus topics or categories' } }, required: ['days'] } },
+    { name: 'start_practice', description: 'Prepare a practice test. The student taps a button to begin it.', parameters: { type: 'object', properties: { topic_ids: { type: 'array', items: { type: 'string' } }, count: { type: 'integer' }, title: { type: 'string' } }, required: ['topic_ids'] } },
+    { name: 'add_todo', description: 'Add an item to the dashboard todo list. Only when the user asks.', parameters: { type: 'object', properties: { text: { type: 'string' } }, required: ['text'] } },
+    { name: 'set_daily_goal', description: 'Set the daily question goal. Only when the user asks.', parameters: { type: 'object', properties: { questions: { type: 'integer' } }, required: ['questions'] } },
+    { name: 'set_exam_date', description: 'Set the exam name and date for the countdown. Only when the user asks.', parameters: { type: 'object', properties: { date: { type: 'string', description: 'YYYY-MM-DD Gregorian' }, title: { type: 'string' } }, required: ['date'] } },
+    { name: 'open_page', description: 'Offer the user a button that opens a section of the app.', parameters: { type: 'object', properties: { page: { type: 'string', enum: Object.keys(PAGES) } }, required: ['page'] } }
+  ];
+
+  async function runTool(name, a, blocks) {
+    a = a || {};
+    switch (name) {
+      case 'get_overview': {
+        const s = st.attemptStats(st.all('attempts')), w = widgets();
+        return { questions: st.all('questions').length, answered: s.n, accuracy_percent: s.accuracy === null ? null : Math.round(s.accuracy), streak_days: streak(), answered_today: answeredToday(), daily_goal: w.goal,
+          exam: w.exam.date ? { title: w.exam.title, date: w.exam.date, days_left: dayDiff(today(), w.exam.date) } : null, todos: w.todos.map(t => ({ text: t.text, done: t.done })),
+          today_plan: todayTasks().map(t => ({ text: t.text, kind: t.kind, done: t.done })), overdue_tasks: overdue().length, has_plan: !!getPlan() };
+      }
+      case 'list_topics': return topicRows().slice(0, clamp(a.limit || 30, 1, 80)).map(r => ({ id: r.id, path: r.path, questions: r.total, with_answer_key: r.usable, solved: r.solved, mastery_percent: r.mastery === null ? null : Math.round(r.mastery), days_since_study: daysAgo(r), materials: r.mats }));
+      case 'get_syllabus': return st.meta('syllabi', []).map(s => ({ title: s.title, unfinished: s.items.filter(i => !i.done).map(i => i.text), finished: s.items.filter(i => i.done).length }));
+      case 'get_topic_notes': {
+        if (!st.get('nodes', a.topic_id)) return { error: 'unknown topic_id' };
+        const chain = new Set(st.path(a.topic_id).map(n => n.id)), mats = st.all('materials').filter(m => chain.has(m.nodeId));
+        let left = clamp(a.max_chars || 3000, 200, 6000);
+        return mats.map(m => { const text = (m.text || '').slice(0, left); left = Math.max(0, left - text.length); return { title: m.title, type: m.type, text }; });
+      }
+      case 'get_questions': {
+        if (!st.get('nodes', a.topic_id)) return { error: 'unknown topic_id' };
+        const last = st.lastResults(), ids = new Set(st.topicsUnder(a.topic_id));
+        let qs = st.all('questions').filter(q => ids.has(q.topicId) && q.correct !== null);
+        if (a.only_wrong) qs = qs.filter(q => last.get(q.id) === 'w');
+        return S.shuffle(qs).slice(0, clamp(a.limit || 3, 1, 5)).map(q => ({ text: q.text || '(image-only question)', choices: q.choices, correct_option: q.correct + 1, difficulty: S.DIFF[q.difficulty], explanation: (q.explanation && q.explanation.text) || '', last_result: last.get(q.id) || 'unseen' }));
+      }
+      case 'make_study_plan': {
+        const focus = Array.isArray(a.topic_ids) ? a.topic_ids.filter(id => st.get('nodes', id)) : null;
+        const plan = buildPlan({ days: a.days || 7, minutes: a.minutes_per_day || 120, focus });
+        if (plan.empty) return { error: 'no topics with questions or notes to plan from' };
+        blocks.push({ t: 'plan', plan });
+        return { status: 'draft shown to the student with a save button', days: plan.days.length, tasks: planTotals(plan).n, total_minutes: planMinutes(plan), exam_adjusted: !!plan.examNote, sample_day: plan.days[0].tasks.map(t => t.text) };
+      }
+      case 'start_practice': {
+        const ids = (a.topic_ids || []).filter(id => st.get('nodes', id)).flatMap(id => st.topicsUnder(id)).filter(id => usableQs(id).length);
+        if (!ids.length) return { error: 'no questions with answer key in those topics' };
+        const { list, wrong } = pickQuestions(ids, clamp(a.count || 10, 1, 100));
+        blocks.push({ t: 'practice', ids, count: clamp(a.count || 10, 1, 100), title: a.title || '', n: list.length });
+        return { status: 'practice card shown with a start button', questions: list.length, from_previous_mistakes: wrong };
+      }
+      case 'add_todo': return { ok: await addTodo(a.text) };
+      case 'set_daily_goal': return { ok: true, goal: await setGoal(+a.questions || 20) };
+      case 'set_exam_date': return { ok: await setExam(a.date, a.title) };
+      case 'open_page': { const p = PAGES[a.page]; if (!p) return { error: 'unknown page' }; blocks.push(acts({ label: p[1], href: '#/' + p[0], primary: true })); return { ok: true }; }
+      default: return { error: 'unknown tool' };
+    }
+  }
+
+  function systemPrompt() {
+    const w = widgets();
+    return `You are "Mat" (مت), the built-in study assistant of Studious, a personal Persian (Farsi) question-bank and exam-prep web app for Iranian students (Konkur).
+Rules:
+- Reply in Persian by default; use the user's language only if they clearly write in another one. Be warm, concise and practical: short paragraphs, light markdown (**bold**, "- " bullets). No tables, no HTML.
+- Use Persian digits in prose. Answer choices are always numbered ۱ ۲ ۳ ۴, never A B C D.
+- Konkur scoring: percent = (correct − wrong/3) / total × 100; unanswered questions cost nothing.
+- Never invent the student's data. Call the tools to read stats, topics, syllabus, notes and questions. If a tool returns nothing, say so honestly.
+- make_study_plan shows a preview that the student must save; start_practice shows a start button; use add_todo, set_daily_goal and set_exam_date only when the student clearly asks; use open_page to offer a button to a screen.
+- When explaining a question, reason step by step and name the correct option number.
+- You only see text of notes and questions, not images or PDFs. If a question is image-only, ask the student to type it.
+- Features of Studious you can explain: question bank and editor, PDF question import, exam builder with printable version, practice tests with Konkur scoring, smart review (materials then one question per difficulty), materials, syllabus checklists, categories tree, classroom (voice, screen share, whiteboard, chat), backup/import in Settings, dashboard widgets.
+Today: ${today()} (${S.date(Date.now(), { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}). Exam: ${w.exam.date ? `${w.exam.title || 'exam'} on ${w.exam.date}` : 'not set'}. Student name: ${who() || 'unknown'}.`;
+  }
+
+  async function post(cfg, path, body) {
+    const base = cfg.base.replace(/\/+$/, '').replace(cfg.kindIsAnthropic ? /\/v1$/ : /$^/, '');
+    const headers = cfg.kindIsAnthropic ? { 'content-type': 'application/json', 'x-api-key': cfg.key, 'anthropic-version': '2023-06-01', 'anthropic-dangerous-direct-browser-access': 'true' }
+      : { 'content-type': 'application/json', ...(cfg.key ? { authorization: 'Bearer ' + cfg.key } : {}) };
+    const ctl = new AbortController(), to = setTimeout(() => ctl.abort(), 60000);
+    try {
+      const res = await fetch(base + path, { method: 'POST', headers, body: JSON.stringify(body), signal: ctl.signal });
+      const txt = await res.text(); let j = null; try { j = JSON.parse(txt); } catch (e) { /* */ }
+      if (!res.ok) { const e = new Error((j && ((j.error && (j.error.message || j.error)) || j.message)) || txt.slice(0, 160) || 'HTTP ' + res.status); e.status = res.status; throw e; }
+      return j;
+    } catch (e) { if (e.name === 'AbortError') { e.message = 'timeout'; e.timeout = true; } throw e; } finally { clearTimeout(to); }
+  }
+  const friendlyError = e => e.status === 401 || e.status === 403 ? 'کلید API نادرست است یا اجازهٔ استفاده از این مدل را ندارد.'
+    : e.status === 404 ? 'نشانی یا نام مدل درست نیست (۴۰۴). تنظیمات را بررسی کن.'
+    : e.status === 429 ? 'سقف درخواست یا اعتبار سرویس تمام شده است.'
+    : e.timeout ? 'سرویس به‌موقع پاسخ نداد.'
+    : e instanceof TypeError ? 'اتصال به سرویس برقرار نشد. اینترنت، فیلترشکن یا اجازهٔ دسترسی مرورگر (CORS) را بررسی کن.'
+    : 'خطای سرویس: ' + String(e.message).slice(0, 140);
+
+  function history() {
+    const out = [];
+    chat.slice(-18).forEach(m => {
+      const role = m.role === 'me' ? 'user' : 'assistant', text = (m.text || '').trim() || '(نمایش کارت)';
+      if (!out.length && role === 'assistant') return;
+      if (out.length && out[out.length - 1].role === role) out[out.length - 1].content += '\n\n' + text; else out.push({ role, content: text });
+    });
+    return out;
+  }
+  async function askAI() {
+    const c = aiCfg(), anth = kindOf(c) === 'anthropic', cfg = { ...c, kindIsAnthropic: anth }, blocks = [], sys = systemPrompt();
+    const hist = history();
+    if (anth) {
+      const msgs = hist;
+      for (let i = 0; i < 6; i++) {
+        const r = await post(cfg, '/v1/messages', { model: c.model, max_tokens: 1500, system: sys, messages: msgs, tools: TOOLS.map(t => ({ name: t.name, description: t.description, input_schema: t.parameters })) });
+        const content = r.content || []; msgs.push({ role: 'assistant', content });
+        const uses = content.filter(b => b.type === 'tool_use');
+        if (uses.length && r.stop_reason === 'tool_use') {
+          const results = [];
+          for (const u of uses) results.push({ type: 'tool_result', tool_use_id: u.id, content: JSON.stringify(await runTool(u.name, u.input, blocks)) });
+          msgs.push({ role: 'user', content: results }); continue;
+        }
+        return { text: content.filter(b => b.type === 'text').map(b => b.text).join('\n').trim(), blocks };
+      }
+    } else {
+      const msgs = [{ role: 'system', content: sys }, ...hist];
+      let tools = TOOLS.map(t => ({ type: 'function', function: t }));
+      for (let i = 0; i < 6; i++) {
+        let r;
+        try { r = await post(cfg, '/chat/completions', { model: c.model, messages: msgs, ...(tools ? { tools } : {}), temperature: 0.4 }); }
+        catch (e) { if (e.status === 400 && tools) { tools = null; i--; continue; } throw e; }
+        const m = r.choices && r.choices[0] && r.choices[0].message; if (!m) throw new Error('پاسخ خالی');
+        msgs.push(m);
+        if (m.tool_calls && m.tool_calls.length) {
+          for (const call of m.tool_calls) {
+            let args = {}; try { args = JSON.parse(call.function.arguments || '{}'); } catch (e) { /* */ }
+            msgs.push({ role: 'tool', tool_call_id: call.id, content: JSON.stringify(await runTool(call.function.name, args, blocks)) });
+          }
+          continue;
+        }
+        return { text: (m.content || '').trim(), blocks };
+      }
+    }
+    return { text: 'نتوانستم به نتیجه برسم. دوباره بپرس.', blocks };
+  }
+
+  function aiSettings() {
+    const cur = aiCfg() || { provider: 'openai', ...PROVIDERS.openai, enabled: true };
+    return S.modal({
+      title: 'اتصال مت به هوش مصنوعی', ok: 'ذخیره', cancel: 'بستن',
+      body: `<div class="stack">
+        <p class="muted small">بدون این بخش هم مت کار می‌کند (برنامه‌ریزی، آمار، تمرین و راهنما). با اتصال، گفتگوی آزاد و توضیح سؤال‌ها هم اضافه می‌شود.</p>
+        <label class="field"><span>سرویس</span><select class="input" id="ai-p">${Object.entries(PROVIDERS).map(([k, v]) => `<option value="${k}" ${cur.provider === k ? 'selected' : ''}>${S.esc(v.name)}</option>`).join('')}</select></label>
+        <label class="field"><span>نشانی سرویس (Base URL)</span><input class="input" id="ai-b" dir="ltr" value="${S.esc(cur.base || '')}" autocapitalize="off"></label>
+        <label class="field"><span>نام مدل (اگر قدیمی شده، به‌روز کن)</span><input class="input" id="ai-m" dir="ltr" value="${S.esc(cur.model || '')}" autocapitalize="off"></label>
+        <label class="field"><span>کلید API</span><input class="input" id="ai-k" type="password" dir="ltr" value="${S.esc(cur.key || '')}" autocomplete="off" placeholder="sk-…"></label>
+        <label class="row"><input type="checkbox" id="ai-e" ${cur.enabled !== false ? 'checked' : ''}> استفاده از هوش مصنوعی فعال باشد</label>
+        <div class="row wrap"><button class="btn small" id="ai-t" type="button">آزمایش اتصال</button><button class="btn small danger" id="ai-d" type="button">حذف کلید و اتصال</button></div>
+        <p class="small" id="ai-r" aria-live="polite"></p>
+        <p class="muted small">حریم خصوصی: کلید فقط در همین مرورگر ذخیره می‌شود و در فایل پشتیبان نمی‌آید. با هر پیام، متن گفتگو به سرویسی که انتخاب کرده‌ای فرستاده می‌شود. مت فقط وقتی لازم باشد خلاصهٔ آمار، نام مبحث‌ها و در صورت نیاز متن سؤال یا جزوهٔ همان مبحث را می‌فرستد. سرویس‌ها هزینهٔ مصرف خودشان را دارند.</p></div>`,
+      onOpen: w => {
+        const $ = s => w.querySelector(s);
+        $('#ai-p').onchange = () => { const p = PROVIDERS[$('#ai-p').value]; $('#ai-b').value = p.base; $('#ai-m').value = p.model; };
+        const read = () => ({ provider: $('#ai-p').value, base: $('#ai-b').value.trim(), model: $('#ai-m').value.trim(), key: $('#ai-k').value.trim(), enabled: $('#ai-e').checked });
+        $('#ai-t').onclick = async () => {
+          const c = read(), out = $('#ai-r'); out.className = 'small muted'; out.textContent = 'در حال آزمایش…';
+          if (!c.base || !c.model) { out.textContent = 'نشانی و نام مدل را وارد کن.'; return; }
+          try {
+            const anth = kindOf(c) === 'anthropic', cfg = { ...c, kindIsAnthropic: anth };
+            if (anth) await post(cfg, '/v1/messages', { model: c.model, max_tokens: 8, messages: [{ role: 'user', content: 'ping' }] });
+            else await post(cfg, '/chat/completions', { model: c.model, max_tokens: 8, messages: [{ role: 'user', content: 'ping' }] });
+            out.className = 'small'; out.style.color = 'var(--good)'; out.textContent = 'اتصال برقرار است.';
+          } catch (e) { out.className = 'small'; out.style.color = 'var(--bad)'; out.textContent = friendlyError(e); }
+        };
+        $('#ai-d').onclick = () => { ls.del(AI_KEY); S.toast('اتصال حذف شد'); w.closeModal(true); S.render(); };
+        w.readCfg = read;
+      },
+      onOk: w => { const c = w.readCfg(); if (c.key || c.provider === 'custom') { if (!c.base || !c.model) { S.toast('نشانی و نام مدل را وارد کن', 'bad'); return false; } } ls.set(AI_KEY, c); S.toast('تنظیمات ذخیره شد', 'good'); S.render(); return true; }
+    });
+  }
+
+  /* ── گفتگو ── */
+  let chat = null, busy = false;
+  const loadChat = () => chat || (chat = st.meta('matChat', []).slice(-80));
+  const saveChat = () => st.setMeta('matChat', chat.slice(-80));
+
+  /* مارک‌داون امن و کوچک: همه‌چیز اول escape می‌شود */
+  function md(src) {
+    const inline = s => S.esc(s).split(/`([^`]+)`/).map((p, i) => i % 2 ? `<code dir="ltr">${p}</code>` : S.fa(p).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')).join('');
+    let html = '', list = null;
+    const close = () => { if (list) { html += `</${list}>`; list = null; } };
+    String(src || '').replace(/\r/g, '').split('\n').forEach(line => {
+      let m;
+      if ((m = line.match(/^\s*[-*•]\s+(.*)/))) { if (list !== 'ul') { close(); html += '<ul>'; list = 'ul'; } html += `<li>${inline(m[1])}</li>`; }
+      else if ((m = line.match(/^\s*(?:\d+|[۰-۹]+)[.)]\s+(.*)/))) { if (list !== 'ol') { close(); html += '<ol>'; list = 'ol'; } html += `<li>${inline(m[1])}</li>`; }
+      else if ((m = line.match(/^#{1,4}\s+(.*)/))) { close(); html += `<h4>${inline(m[1])}</h4>`; }
+      else if (!line.trim()) close();
+      else { close(); html += `<p>${inline(line)}</p>`; }
+    });
+    close(); return html;
+  }
+
+  const taskLine = (t, withActions) => `<div class="mtask ${t.done ? 'done' : ''}" data-tid="${t.id}">
+    ${withActions ? `<input type="checkbox" data-tick="${t.id}" ${t.done ? 'checked' : ''} aria-label="انجام شد">` : `<i class="mk mk-${t.kind}"></i>`}
+    <span class="mt-text" dir="auto"><b class="mt-kind">${KIND[t.kind] || ''}</b> ${S.esc(t.text)}${t.min ? `<small>${S.fa(t.min)} دقیقه</small>` : ''}</span>
+    ${withActions && t.kind !== 'custom' ? `<button class="btn small" data-run="${t.id}">شروع</button>` : ''}</div>`;
+  const findTask = id => { const p = getPlan(); let r = null; if (p) p.days.forEach(d => d.tasks.forEach(t => { if (t.id === id) r = t; })); return r; };
+
+  const BLOCK = {
+    chips: b => `<div class="mchips">${b.items.map(x => `<button class="mchip" data-send="${S.esc(x)}">${S.esc(x)}</button>`).join('')}</div>`,
+    actions: b => `<div class="row wrap mact">${b.items.map(a => a.href ? `<a class="btn small ${a.primary ? 'primary' : ''}" href="${S.esc(a.href)}">${S.esc(a.label)}</a>`
+      : `<button class="btn small ${a.primary ? 'primary' : ''}" data-act="${S.esc(a.act)}" data-args="${S.esc(JSON.stringify(a.args || {}))}">${S.esc(a.label)}</button>`).join('')}</div>`,
+    figs: b => `<div class="mfigs">${b.figs.map(([l, v]) => `<div><small>${S.esc(l)}</small><b>${v}</b></div>`).join('')}</div>`,
+    topics: b => `<div class="mtopics">${b.rows.filter(r => st.get('nodes', r.id)).map(r => `<div class="trow"><div class="tmain"><b dir="auto">${S.esc(r.name)}</b>
+        <small>${r.mastery === null ? 'هنوز حل نشده' : 'تسلط ' + S.pct(Math.round(r.mastery))} · ${S.fa(r.solved)} از ${S.fa(r.total)} سؤال${r.ago !== null && r.ago !== undefined ? ' · ' + (r.ago ? S.fa(r.ago) + ' روز پیش' : 'امروز') : ''}</small>
+        <div class="bar"><i style="width:${r.mastery === null ? 0 : Math.round(r.mastery)}%"></i></div></div>
+        <div class="row"><a class="btn small" href="#/review?topic=${r.id}">مرور</a>${r.usable ? `<button class="btn small" data-act="practice" data-args="${S.esc(JSON.stringify({ ids: [r.id], count: 10 }))}">تمرین</button>` : ''}</div></div>`).join('')}</div>`,
+    tasks: b => `<div class="mtasks">${b.ids.map(findTask).filter(Boolean).map(t => taskLine(t, true)).join('')}</div>`,
+    practice: b => `<div class="mcard"><div class="row between wrap"><b>${S.fa(b.n)} سؤال</b><button class="btn primary small" data-act="practice" data-args="${S.esc(JSON.stringify({ ids: b.ids, count: b.count, title: b.title }))}">${S.icon('play')} شروع تمرین</button></div></div>`,
+    examform: b => `<div class="mcard stack"><label class="field"><span>نام آزمون</span><input class="input" data-ex="title" maxlength="40" dir="auto" value="${S.esc(b.title || '')}" placeholder="مثلاً کنکور"></label>
+      <label class="field"><span>تاریخ آزمون</span><input class="input" type="date" data-ex="date" value="${S.esc(b.date || '')}"></label><button class="btn primary small" data-act="saveExam">ثبت</button></div>`,
+    plan: (b, m) => {
+      const p = b.plan, T = planTotals(p);
+      return `<div class="mcard"><div class="row between wrap"><b>${S.esc(p.title)}</b><span class="badge">${S.fa(T.n)} کار · ${fmtMin(planMinutes(p))}</span></div>
+        ${p.days.map((d, i) => `<details ${i < 2 ? 'open' : ''}><summary>${dateFa(d.date)}<small>${S.fa(d.tasks.length)} کار</small></summary>${d.tasks.map(t => taskLine(t, false)).join('') || '<p class="muted small">روز استراحت</p>'}</details>`).join('')}
+        <div class="row wrap" style="margin-top:8px">${b.saved ? `<span class="badge">ذخیره شد</span><a class="btn small" href="#/mat">برنامهٔ من</a>` : `<button class="btn primary small" data-act="savePlan" data-mid="${m.id}">ذخیره به‌عنوان برنامهٔ من</button>`}</div>
+        ${getPlan() && !b.saved ? '<p class="muted small">با ذخیره، برنامهٔ قبلی‌ات جایگزین می‌شود.</p>' : ''}</div>`;
+    }
+  };
+  const msgHTML = m => m.role === 'me'
+    ? `<div class="mm usr"><div class="mbub" dir="auto">${S.esc(m.text).replace(/\n/g, '<br>')}</div></div>`
+    : `<div class="mm bot"><span class="mat-av sm">${AVATAR}</span><div class="mbody">${m.text ? `<div class="mbub">${md(m.text)}</div>` : ''}${(m.blocks || []).map(b => (BLOCK[b.t] || (() => ''))(b, m)).join('')}</div></div>`;
+
+  /* ── اجرای کنش‌های دکمه‌ها ── */
+  const ACTS = {
+    async practice(a) { await startPractice(a.ids || [], a.count, a.title); },
+    async sample() { await S.loadSample(); S.toast('دادهٔ نمونه اضافه شد', 'good'); },
+    async carry() { const n = await carryOver(); S.toast(n ? `${S.fa(n)} کار به امروز منتقل شد` : 'چیزی برای انتقال نبود'); },
+    aiSettings() { return aiSettings(); },
+    async savePlan(a, el, ctx) {
+      const m = chat.find(x => x.id === el.dataset.mid), b = m && (m.blocks || []).find(x => x.t === 'plan'); if (!b) return;
+      if (getPlan() && !await S.confirm('جایگزینی برنامه', 'برنامهٔ فعلی با این برنامه عوض شود؟', 'جایگزین کن')) return;
+      const p = { ...b.plan }; delete p.empty; await setPlan(p); b.saved = true; await saveChat(); S.toast('برنامه ذخیره شد', 'good'); ctx.redraw();
+    },
+    async saveExam(a, el, ctx) {
+      const box = el.closest('.mcard'), date = box.querySelector('[data-ex=date]').value, title = box.querySelector('[data-ex=title]').value;
+      if (!date) return S.toast('تاریخ را انتخاب کن', 'bad');
+      await setExam(date, title); const left = dayDiff(today(), date);
+      S.toast('ثبت شد', 'good'); await ctx.say({ text: `ثبت شد: ${left >= 0 ? S.fa(left) + ' روز تا آزمون مانده است.' : 'این تاریخ گذشته است.'} برای هماهنگی برنامه، آن را دوباره بساز.`, blocks: [acts({ label: 'برنامه بساز', act: 'send', args: { text: 'تا آزمون برنامه بریز' }, primary: true })] });
+    }
+  };
+
+  /* ── صفحهٔ مت ── */
+  let pane = 'chat';
+  S.views.mat = async (view, params) => {
+    loadChat();
+    const ai = aiOn(), cfg = aiCfg();
+    view.innerHTML = S.head('مت', 'دستیار مطالعه: برنامه‌ریزی، راهنمایی و گفتگو',
+      `<button class="btn small" id="aibtn">${S.icon('gear')} ${ai ? 'هوش مصنوعی: ' + S.esc(cfg.model) : 'تنظیم هوش مصنوعی'}</button><button class="btn small ghost" id="clear" title="پاک‌کردن گفتگو">${S.icon('trash')}</button>`) + `
+      <div class="seg mat-tabs"><button data-pane="chat">گفتگو</button><button data-pane="plan">برنامهٔ من</button></div>
+      <div class="mat-grid" data-pane="${pane}">
+        <section class="card mat-chat"><div class="mat-log" id="log" aria-live="polite"></div>
+          <form class="mat-compose" id="form"><textarea class="input" id="inp" rows="1" maxlength="1500" dir="auto" placeholder="از مت بپرس: «برای یک هفته برنامه بریز»"></textarea><button class="btn primary" id="send" aria-label="ارسال">${S.icon('send')}</button></form></section>
+        <aside class="mat-side" id="side"></aside></div>`;
+    const $ = s => view.querySelector(s), log = $('#log');
+    const showPane = () => { view.querySelector('.mat-grid').dataset.pane = pane; view.querySelectorAll('.mat-tabs button').forEach(b => b.classList.toggle('on', b.dataset.pane === pane)); };
+
+    const redraw = () => {
+      log.innerHTML = chat.map(msgHTML).join('') + (busy ? '<div class="mm bot"><span class="mat-av sm">' + AVATAR + '</span><div class="mbub typing"><i></i><i></i><i></i></div></div>' : '');
+      log.scrollTop = log.scrollHeight; side();
+    };
+    const push = async (role, text, blocks) => { chat.push({ id: S.uid(), role, text, blocks: blocks || [], at: Date.now() }); await saveChat(); };
+    const say = async r => { await push('mat', r.text || '', r.blocks); if (view.isConnected) redraw(); };
+
+    function side() {
+      const plan = getPlan(), w = widgets(), box = $('#side'); if (!box) return;
+      const tasks = todayTasks(), late = overdue(), exam = w.exam.date ? dayDiff(today(), w.exam.date) : null;
+      let html = '';
+      if (plan) {
+        const T = planTotals(plan), pct = T.n ? Math.round(T.done / T.n * 100) : 0;
+        html += `<section class="card"><div class="row between wrap"><h2>${S.esc(plan.title)}</h2><span class="badge">${S.fa(pct)}٪</span></div>
+          <div class="bar" style="margin-bottom:12px"><i style="width:${pct}%"></i></div>
+          <h4>امروز</h4>${tasks.length ? `<div class="mtasks">${tasks.map(t => taskLine(t, true)).join('')}</div>` : '<p class="muted small">برای امروز کاری در برنامه نیست.</p>'}
+          ${late.length ? `<div class="row between wrap mlate"><span class="small">${S.fa(late.length)} کار عقب‌افتاده</span><button class="btn small" data-act="carry">انتقال به امروز</button></div>` : ''}
+          <details style="margin-top:10px"><summary>همهٔ روزها</summary>${plan.days.map(d => `<div class="mday ${d.date === today() ? 'now' : ''}"><b>${dateFa(d.date)}</b>${d.tasks.map(t => taskLine(t, true)).join('') || '<p class="muted small">استراحت</p>'}</div>`).join('')}</details>
+          <div class="row wrap" style="margin-top:12px"><button class="btn small" data-send="برای یک هفته برنامه بریز">برنامهٔ تازه</button><button class="btn small danger" data-act="delPlan">حذف برنامه</button></div></section>`;
+      } else {
+        html += `<section class="card">${S.empty('check', 'هنوز برنامه‌ای نداری', 'مت از روی ضعف‌ها، سرفصل‌ها و تاریخ آزمونت برنامه می‌چیند.', '<button class="btn primary small" data-send="برای یک هفته برنامه بریز">ساخت برنامهٔ هفتگی</button>')}</section>`;
+      }
+      html += `<section class="card"><h2>پیشنهاد سریع</h2><div class="mchips">${CHIPS.map(x => `<button class="mchip" data-send="${S.esc(x)}">${S.esc(x)}</button>`).join('')}</div>
+        ${exam !== null && exam >= 0 ? `<p class="muted small" style="margin-top:10px">تا ${S.esc(w.exam.title || 'آزمون')} ${S.fa(exam)} روز مانده.</p>` : ''}</section>`;
+      box.innerHTML = html;
+    }
+
+    async function send(text) {
+      text = String(text || '').trim(); if (!text || busy) return;
+      pane = 'chat'; showPane();
+      await push('me', text); busy = true; redraw();
+      let r;
+      try {
+        if (aiOn()) {
+          try { r = await askAI(); if (!r.text && !r.blocks.length) r.text = 'پاسخی نگرفتم. دوباره بپرس.'; }
+          catch (e) { console.warn(e); const fb = await localReply(text); r = { text: '**اتصال به هوش مصنوعی ناموفق بود.** ' + friendlyError(e) + '\n\nاین هم پاسخ آفلاین من:\n\n' + fb.text, blocks: fb.blocks }; }
+        } else r = await localReply(text);
+      } catch (e) { console.error(e); r = { text: 'یک خطای غیرمنتظره پیش آمد: ' + e.message }; }
+      busy = false; await push('mat', r.text || '', r.blocks); if (view.isConnected) redraw();
+    }
+    const ctx = { redraw, say, send };
+
+    view.onclick = async e => {
+      const sb = e.target.closest('[data-send]'); if (sb) return send(sb.dataset.send);
+      const tab = e.target.closest('.mat-tabs [data-pane]'); if (tab) { pane = tab.dataset.pane; return showPane(); }
+      const run = e.target.closest('[data-run]'); if (run) { const t = findTask(run.dataset.run); if (t) await runTask(t); return; }
+      const ab = e.target.closest('[data-act]'); if (!ab || ab.disabled) return;
+      let args = {}; try { args = JSON.parse(ab.dataset.args || '{}'); } catch (er) { /* */ }
+      if (ab.dataset.act === 'send') return send(args.text);
+      if (ab.dataset.act === 'delPlan') { if (await S.confirm('حذف برنامه', 'برنامهٔ فعلی و تیک‌هایش حذف شود؟')) { await setPlan(null); side(); } return; }
+      const fn = ACTS[ab.dataset.act]; if (!fn) return;
+      try { await fn(args, ab, ctx); if (ab.dataset.act === 'carry') redraw(); } catch (er) { console.error(er); S.toast(er.message || 'خطا', 'bad'); }
+    };
+    view.onchange = async e => { const c = e.target.closest('[data-tick]'); if (c) { await toggleTask(c.dataset.tick); redraw(); } };
+    $('#aibtn').onclick = async () => { await aiSettings(); };
+    $('#clear').onclick = async () => { if (await S.confirm('پاک‌کردن گفتگو', 'همهٔ پیام‌های این گفتگو پاک شود؟ برنامه و داده‌هایت می‌مانند.', 'پاک کن')) { chat = []; await saveChat(); await say(replyGreet()); } };
+    const inp = $('#inp');
+    inp.oninput = () => { inp.style.height = 'auto'; inp.style.height = Math.min(140, inp.scrollHeight) + 'px'; };
+    inp.onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); $('#form').requestSubmit(); } };
+    $('#form').onsubmit = e => { e.preventDefault(); const v = inp.value; inp.value = ''; inp.style.height = 'auto'; send(v); };
+
+    showPane();
+    if (!chat.length) await push('mat', replyGreet().text, replyGreet().blocks);
+    redraw();
+    const q = params && params.get('q');
+    if (q) { history.replaceState(null, '', '#/mat'); send(q); }
+  };
+
+  /* ── کارت مت در داشبورد ── */
+  const dashboard = S.views.dashboard;
+  S.views.dashboard = function (view) {
+    const r = dashboard.apply(this, arguments);
+    try {
+      const tasks = todayTasks(), done = tasks.filter(t => t.done).length, late = overdue().length;
+      const msg = tasks.length ? `امروز ${S.fa(tasks.length)} کار در برنامه‌ات داری. ${done ? S.fa(done) + ' تایش انجام شده.' : 'شروعش کن!'}` : getPlan() ? 'امروز برنامه‌ای نداری. من یک برنامهٔ تازه برایت می‌چینم؟' : 'من مت هستم. می‌توانم برایت برنامهٔ مطالعه بریزم و نقطه‌ضعف‌هایت را پیدا کنم.';
+      const el = document.createElement('a'); el.className = 'card mat-dash row between wrap'; el.href = '#/mat';
+      el.innerHTML = `<span class="row"><span class="mat-av">${AVATAR}</span><span><b>مت، دستیار مطالعه</b><br><small class="muted">${msg}${late ? ' ' + S.fa(late) + ' کار عقب مانده.' : ''}</small></span></span><span class="btn small primary">گفتگو با مت</span>`;
+      const head = view.querySelector('.page-head'); (head ? head.after(el) : view.prepend(el));
+    } catch (e) { console.warn(e); }
+    return r;
+  };
+
+  S.mat = { ask: text => S.go('#/mat?q=' + encodeURIComponent(text)), buildPlan, aiSettings };
+})(window.S);
+
+</script>
+  <script>
 /* راه‌اندازی، مسیریابی و پوسته */
 (function (S) {
   const NAV = [
-    ['', 'داشبورد', 'home'], ['bank', 'بانک سؤال', 'bank'], ['exam', 'آزمون‌ساز', 'exam'], ['practice', 'تمرین', 'practice'],
+    ['', 'داشبورد', 'home'], ['mat', 'مت، دستیار', 'mat'], ['bank', 'بانک سؤال', 'bank'], ['exam', 'آزمون‌ساز', 'exam'], ['practice', 'تمرین', 'practice'],
     ['review', 'مرور', 'review'], ['classroom', 'کلاس درس', 'users'], ['materials', 'منابع', 'book'], ['syllabus', 'سرفصل‌ها', 'check'], ['stats', 'آمار', 'chart']
   ];
-  const MORE = [['profile', 'پروفایل و ورود', 'user'], ['exam', 'آزمون‌ساز', 'exam'], ['materials', 'منابع و جزوه‌ها', 'book'], ['syllabus', 'سرفصل‌ها', 'check'], ['categories', 'دسته‌بندی‌ها', 'tree'], ['import', 'ورود سؤال از PDF', 'scan'], ['stats', 'آمار و تاریخچه', 'chart'], ['settings', 'تنظیمات و پشتیبان', 'gear']];
+  const MORE = [['mat', 'مت، دستیار مطالعه', 'mat'], ['profile', 'پروفایل و ورود', 'user'], ['exam', 'آزمون‌ساز', 'exam'], ['materials', 'منابع و جزوه‌ها', 'book'], ['syllabus', 'سرفصل‌ها', 'check'], ['categories', 'دسته‌بندی‌ها', 'tree'], ['import', 'ورود سؤال از PDF', 'scan'], ['stats', 'آمار و تاریخچه', 'chart'], ['settings', 'تنظیمات و پشتیبان', 'gear']];
   const ALIAS = { question: 'bank', categories: 'bank', import: 'bank', session: 'practice', result: 'practice', print: 'exam' };
   const LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="23" cy="9" r="7.2" fill="#8fb0d2"/><circle cx="9" cy="23" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="23" cy="23" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>';
 
@@ -3978,7 +5038,8 @@ window.S = window.S || {};
           <button class="iconbtn" id="themebtn" title="حالت روشن و تیره" aria-label="تغییر تم"></button>
           <a class="iconbtn" href="#/settings" title="تنظیمات" aria-label="تنظیمات">${S.icon('gear')}</a></div></header>
       <main id="main"></main>
-      <nav class="tabbar">${[['', 'خانه', 'home'], ['bank', 'بانک', 'bank'], ['practice', 'تمرین', 'practice'], ['review', 'مرور', 'review'], ['classroom', 'کلاس', 'users']].map(([r, l, i]) => `<a href="#/${r}" data-nav="${r}">${S.icon(i)}${l}</a>`).join('')}<button id="morebtn">${S.icon('more')}بیشتر</button></nav>`;
+      <nav class="tabbar">${[['', 'خانه', 'home'], ['bank', 'بانک', 'bank'], ['practice', 'تمرین', 'practice'], ['review', 'مرور', 'review'], ['classroom', 'کلاس', 'users']].map(([r, l, i]) => `<a href="#/${r}" data-nav="${r}">${S.icon(i)}${l}</a>`).join('')}<button id="morebtn">${S.icon('more')}بیشتر</button></nav>
+      <a class="mat-fab" href="#/mat" aria-label="گفتگو با مت" title="مت، دستیار مطالعه">${S.matAvatar}</a>`;
     document.getElementById('themebtn').onclick = () => S.theme(S.theme() === 'dark' ? 'light' : 'dark');
     document.getElementById('morebtn').onclick = () => S.modal({
       title: 'بخش‌های دیگر',
@@ -3999,6 +5060,7 @@ window.S = window.S || {};
     document.getElementById('main').replaceChildren(view);
     const active = ALIAS[name] || name;
     document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('on', a.dataset.nav === active));
+    document.body.dataset.route = active || 'home';
     const locked = S.account.locked();
     document.body.classList.toggle('locked', locked);
     S.account.badge();
